@@ -338,7 +338,10 @@ button { font: inherit; color: inherit; }
     color: var(--text-2);
     max-width: 520px;
     margin: 0 0 34px;
+    text-wrap: pretty; /* bez jedne reči same u poslednjem redu */
 }
+
+.page-head .hero-lead { max-width: 680px; }
 
 .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
 

@@ -85,7 +85,20 @@
 
 .score-foot div { padding-right: 10px; }
 .score-foot div + div { padding-left: 16px; border-left: 1px solid var(--line); }
-.score-foot b { display: block; font-size: 1.7rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; }
+.score-foot b { display: block; font-size: 1.7rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; white-space: nowrap; }
+
+.price-value {
+    margin: var(--sp-3) 0 0;
+    padding: var(--sp-3) var(--sp-4);
+    border-radius: var(--r-md);
+    border: 1px solid var(--line);
+    background: var(--bg-2);
+    font-size: var(--fs-sm);
+    color: var(--text-2);
+}
+
+.price-value i { color: var(--amber); margin-right: var(--sp-1); }
+.price-value b { color: var(--text); }
 .score-foot span { font-size: 0.8rem; color: var(--text-3); }
 
 @media (max-width: 1040px) {
@@ -95,6 +108,6 @@
 @media (max-width: 720px) {
     .score-card { padding: 22px; }
     .score-bar > div { font-size: 1.35rem; padding: 0 14px; }
-    .score-foot b { font-size: 1.4rem; }
+    .score-foot b { font-size: var(--fs-lg); }
     .score-foot div + div { padding-left: 10px; }
 }

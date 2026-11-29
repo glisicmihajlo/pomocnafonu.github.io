@@ -67,12 +67,12 @@
 
                 <form id="registerForm" novalidate>
                     <div class="field">
-                        <label for="email">Studentski email</label>
+                        <label for="email" id="emailLabel">Studentski email</label>
                         <div class="input-wrap">
                             <i class="far fa-envelope"></i>
                             <input type="email" id="email" autocomplete="email" placeholder="mg20240050@student.fon.bg.ac.rs" required>
                         </div>
-                        <p class="hint">Registracija je moguća samo studentskim FON mejlom (<code>@student.fon.bg.ac.rs</code>).</p>
+                        <p class="hint" id="emailHint">Registracija je moguća samo studentskim FON mejlom (<code>@student.fon.bg.ac.rs</code>).</p>
                     </div>
 
                     <div class="field">
@@ -122,6 +122,14 @@
         // Regex dozvoljava oblik poput mg20240050@student.fon.bg.ac.rs
         const studentEmailRegex = /^[a-z]{2}\d{8}@student\.fon\.bg\.ac\.rs$/;
 
+        // Kupci kursa za prijemni su srednjoškolci i nemaju FON mejl: /register/?kurs=prijemni
+        const zaPrijemni = new URLSearchParams(location.search).get("kurs") === "prijemni";
+        if (zaPrijemni) {
+            document.getElementById("emailLabel").textContent = "Email";
+            emailEl.placeholder = "ime.prezime@gmail.com";
+            document.getElementById("emailHint").textContent = "Za kurs za prijemni možeš da koristiš bilo koji mejl. Njime ćeš se prijavljivati i gledati kurs.";
+        }
+
         function show(text) {
             msg.className = "msg is-error";
             msg.innerHTML = '<i class="fas fa-circle-exclamation"></i><span></span>';
@@ -155,7 +163,7 @@
             }
 
             // Provera studentskog emaila
-            if (!studentEmailRegex.test(email)) {
+            if (!zaPrijemni && !studentEmailRegex.test(email)) {
                 emailEl.setAttribute("aria-invalid", "true");
                 show("Možeš se registrovati samo studentskim FON emailom!");
                 return;
@@ -173,7 +181,7 @@
                     kursevi: []
                 });
 
-                window.location.href = "/kursevi/";
+                window.location.href = zaPrijemni ? "/prijemni#cena" : "/kursevi/";
             } catch (err) {
                 busy(false);
                 if (err.code === "auth/email-already-in-use") show("Ovaj email je već registrovan. Prijavi se umesto toga.");

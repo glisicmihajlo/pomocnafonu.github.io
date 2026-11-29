@@ -25,10 +25,10 @@ const lessons = [
     { id: "p16", title: "13. Planimetrija", vdoId: "e8bf037bfc26407583c0862ebde5e360" },
     { id: "p17", title: "14. Stereometrija", vdoId: "c5033f2987e54cb484899b7020ad40b3" },
     { id: "p18", title: "15. Analitička geometrija", vdoId: "d33c30010ad84817b97741a8ec58d5c5" },
-    { id: "p19", title: "16. Nizovi", vdoId: "" },
-    { id: "p20", title: "17. Kombinatorika", vdoId: "" },
-    { id: "p21", title: "18. Binomna formula", vdoId: "" },
-    { id: "p22", title: "19. Primena izvoda", vdoId: "" },
+    { id: "p19", title: "16. Nizovi", vdoId: "863449563125411e88abb7aa0d3a3dfc" },
+    { id: "p20", title: "17. Kombinatorika", vdoId: "047af524165b458f82e0192bb94241b8" },
+    { id: "p21", title: "18. Binomna formula", vdoId: "4cafb45d3a33447a947ec89251da6711" },
+    { id: "p22", title: "19. Primena izvoda", vdoId: "3565277a3b6f4d6791bbb7f4f2437b7b" },
 ];
 
 startPlayer({

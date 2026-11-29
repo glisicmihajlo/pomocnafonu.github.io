@@ -177,7 +177,22 @@ const courseData = [
         ]
     },
     {
-        moduleTitle: "07. Ispravka koda",
+        moduleTitle: "07. GUI",
+        lessons: [
+            { 
+                id: "o1",
+                title: "Uvod",
+                vdoId: ""
+            },
+            { 
+                id: "o2",
+                title: "Pokretanje GUI klase",
+                vdoId: "0206f719b6864974ab626572ad104eec"
+            },
+        ]
+    },
+    {
+        moduleTitle: "08. Ispravka koda",
         lessons: [
             { 
                 id: "u1",

@@ -235,32 +235,32 @@ const courseData = [
                 vdoId: "3f84383df90d4677b172352dc64ce816"
             },
             { 
-                id: "f1", 
+                id: "f2", 
                 title: "Stepeni", 
                 vdoId: "b857b0eed91b4c5e97edba260b92e4ed"
             },
             { 
-                id: "f1", 
+                id: "f3", 
                 title: "Zbir elemenata", 
                 vdoId: "c7f24723cbe44b1695d2a479119bb778"
             },
             { 
-                id: "f1", 
+                id: "f4", 
                 title: "Broj puteva", 
                 vdoId: "4f3be4bc8e044a57838102f5a154bd77"
             },
             { 
-                id: "f1", 
+                id: "f5", 
                 title: "Podgraf", 
                 vdoId: "f7f0314c249c42048f9057aeaf78e24f"
             },
             { 
-                id: "f1", 
+                id: "f6", 
                 title: "Putevi konture", 
                 vdoId: "473f27c4bc6445e7b5e7ba49896006fa"
             },
             { 
-                id: "f1", 
+                id: "f7", 
                 title: "Matrica rastojanja", 
                 vdoId: "0121751c4b8a47789c43442e8e29658d"
             },
@@ -275,49 +275,99 @@ const courseData = [
                 vdoId: "ef59688502364da786010ff6047a6d1f"
             },
             { 
-                id: "g1", 
+                id: "g2", 
                 title: "Kodiranje", 
                 vdoId: "853a312cd8104d7d91624fe6c44180ef"
             },
             { 
-                id: "g1", 
+                id: "g3", 
                 title: "Dekodiranje", 
                 vdoId: "63179da220ca4b98b53f07d1dd215b0b"
             },
             { 
-                id: "g1", 
+                id: "g4", 
                 title: "LKD", 
                 vdoId: "7affcd43a49347e1a045973e16956468"
             },
             { 
-                id: "g1", 
+                id: "g5", 
                 title: "KLD", 
                 vdoId: "e1896c1627f54add80aeba3c582613b6"
             },
             { 
-                id: "g1", 
+                id: "g6", 
                 title: "LDK", 
                 vdoId: "2950b1d5bfe04fd9ab7f40f6ba11acc9"
             },
             { 
-                id: "g1", 
+                id: "g7", 
                 title: "Sortiranje", 
                 vdoId: "8dcafd25edc74db89404f4cc4d06e8a0"
             },
             { 
-                id: "g1", 
+                id: "g8", 
                 title: "Nivoi", 
                 vdoId: "78b148ce191c4f41b0562c8122e41e7f"
             },
             { 
-                id: "g1", 
+                id: "g9", 
                 title: "Kodiranje 2", 
                 vdoId: "f6aaad0c83e64b879f433b3a9bd34c82"
             },
             { 
-                id: "g1", 
+                id: "g10", 
                 title: "Prolaz", 
                 vdoId: "ee7b8cf582a0429d9635ae6fb269a144"
+            },
+        ]
+    },
+    {
+        moduleTitle: "08. Automati",
+        lessons: [
+            { 
+                id: "h1", 
+                title: "Zadatak 1", 
+                vdoId: "25e38eccbc9b4d4da5eec23539744fd7"
+            },
+            { 
+                id: "h2", 
+                title: "Zadatak 2", 
+                vdoId: "2c46c072ab1544138a04c904fc4ee3d8"
+            },
+            { 
+                id: "h3", 
+                title: "Zadatak 3", 
+                vdoId: "e5a83405409e4144838276bae22c05e6"
+            },
+            { 
+                id: "h4", 
+                title: "Zadatak 4", 
+                vdoId: "a9055cc0152e4b23a1de9982cf7d5c7c"
+            },
+            { 
+                id: "h5", 
+                title: "Zadatak 5", 
+                vdoId: "adda601aa90342e19f3c6e5b230885b8"
+            },
+            { 
+                id: "h6", 
+                title: "Spajanje automata", 
+                vdoId: "4ef4049b5fc84eecb26f5ffd520d1be5"
+            },
+            { 
+                id: "h7", 
+                title: "Minimalni automat", 
+                vdoId: "0d6719fd75da453db939a103c904d900"
+            },
+            { 
+                id: "h8", 
+                title: "Pravila", 
+                vdoId: "12d55b90ca7f42cf9f20d9aa5761eb0a"
+            },
+            { 
+                id: "h9", 
+                title: "Unija", 
+                vdoId: "ae8aa56f48f5496da3d796cdbca1cd49"
             },
         ]
     },

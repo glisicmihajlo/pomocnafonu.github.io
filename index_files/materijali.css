@@ -116,7 +116,6 @@ a.filter { text-decoration: none; }
 
 .subject-course-text { flex: 1; min-width: 0; }
 .subject-course-text b { display: block; font-size: var(--fs-md); }
-.subject-course-text small { display: block; margin-top: 2px; font-size: var(--fs-sm); color: var(--text-2); }
 
 .subject-course-cta {
     flex: none;

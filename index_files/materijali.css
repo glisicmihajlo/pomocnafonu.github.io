@@ -9,9 +9,8 @@ a.filter { text-decoration: none; }
 .mat-highlights {
     margin-top: 28px;
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); /* jedna kartica = puna širina */
     gap: 12px;
-    max-width: 860px;
 }
 
 .mat-hl {
@@ -46,7 +45,7 @@ a.filter { text-decoration: none; }
         linear-gradient(180deg, color-mix(in srgb, var(--c) 9%, transparent), transparent 140px),
         var(--bg-2);
     border: 1px solid color-mix(in srgb, var(--c) 30%, transparent);
-    scroll-margin-top: 200px;
+    scroll-margin-top: var(--sp-4); /* + scroll-padding-top iz home.css (navigacija) */
     overflow: hidden;
 }
 
@@ -86,22 +85,64 @@ a.filter { text-decoration: none; }
     background: rgba(255, 255, 255, 0.05);
 }
 
+/* Link ka video kursu: istaknut red ispod naslova predmeta, u boji predmeta */
 .subject-course {
-    margin-left: auto;
-    display: inline-flex;
+    display: flex;
     align-items: center;
-    gap: 9px;
-    padding: 10px 16px;
-    border-radius: 10px;
-    font-size: 0.88rem;
-    font-weight: 700;
-    color: #0b0a09;
-    background: var(--c);
-    transition: transform 0.15s, filter 0.15s;
+    gap: var(--sp-4);
+    margin-bottom: var(--sp-4);
+    padding: var(--sp-3) var(--sp-3) var(--sp-3) var(--sp-4);
+    border-radius: var(--r-md);
+    border: 1px solid color-mix(in srgb, var(--c) 45%, transparent);
+    background: color-mix(in srgb, var(--c) 13%, var(--surface));
+    color: var(--text);
+    text-decoration: none;
+    transition: transform 0.15s var(--ease), border-color 0.15s var(--ease), background 0.15s var(--ease);
 }
 
-.subject-course i { font-size: 0.7rem; }
-.subject-course:hover { transform: translateY(-2px); filter: brightness(1.1); }
+.subject-course-ico {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--c);
+    color: var(--bg);
+    font-size: var(--fs-sm);
+}
+
+.subject-course-ico i { margin-left: 2px; }
+
+.subject-course-text { flex: 1; min-width: 0; }
+.subject-course-text b { display: block; font-size: var(--fs-md); }
+.subject-course-text small { display: block; margin-top: 2px; font-size: var(--fs-sm); color: var(--text-2); }
+
+.subject-course-cta {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--sp-2);
+    height: var(--tap);
+    padding: 0 var(--sp-4);
+    border-radius: var(--r-md);
+    background: var(--c);
+    color: var(--bg);
+    font-size: var(--fs-sm);
+    font-weight: 700;
+}
+
+.subject-course-cta i { font-size: var(--fs-xs); transition: transform 0.15s var(--ease); }
+
+.subject-course:hover {
+    transform: translateY(-2px);
+    border-color: var(--c);
+    background: color-mix(in srgb, var(--c) 18%, var(--surface));
+}
+
+.subject-course:hover .subject-course-cta i { transform: translateX(3px); }
+.subject-course:active { transform: scale(0.98); }
+.subject-course:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
 
 .files {
     display: grid;
@@ -138,7 +179,8 @@ a.filter { text-decoration: none; }
 .file:hover .ext { opacity: 1; color: var(--c); }
 
 @media (prefers-reduced-motion: reduce) {
-    .file, .subject-course { transition: none; }
+    .file, .subject-course, .subject-course-cta i { transition: none; }
+    .subject-course:hover, .subject-course:hover .subject-course-cta i { transform: none; }
 }
 
 /* Zajednica */
@@ -211,9 +253,24 @@ a.filter { text-decoration: none; }
 }
 
 @media (max-width: 720px) {
+    /* Godine u jednom redu koji se pomera prstom */
+    .page-head .filters {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        margin-inline: -18px; /* do ivice ekrana (.wrap ima 18px) */
+        padding-inline: 18px;
+        scrollbar-width: none;
+        scroll-padding-inline: 18px;
+    }
+    .page-head .filters::-webkit-scrollbar { display: none; }
+    .page-head .filter { flex: none; height: var(--tap); }
+
     .mat-highlights { grid-template-columns: minmax(0, 1fr); }
     .subject { padding: 20px 16px 20px 20px; }
-    .subject-course { margin-left: 0; width: 100%; justify-content: center; }
+    .subject-course { flex-wrap: wrap; gap: var(--sp-3); padding: var(--sp-3); }
+    .subject-course-text { flex-basis: calc(100% - 60px); }
+    .subject-course-text b { font-size: var(--fs-base); }
+    .subject-course-cta { width: 100%; justify-content: center; }
     .files { grid-template-columns: minmax(0, 1fr); }
     .file .ext { opacity: 1; }
 }

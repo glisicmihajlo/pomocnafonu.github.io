@@ -196,11 +196,16 @@ button { font: inherit; color: inherit; }
 .ref-strip p { flex: 1; min-width: 0; margin: 0; color: var(--text-2); font-size: var(--fs-sm); }
 .ref-strip p b { display: block; color: var(--text); font-size: var(--fs-base); }
 .ref-strip .btn { flex: none; }
+.ref-strip-short { display: none; }
 
+/* Telefon: kompaktno, jedan red (tekst + dugme), da ne gura materijale nadole */
 @media (max-width: 720px) {
-    .ref-strip { flex-wrap: wrap; padding: var(--sp-4); }
-    .ref-strip p { flex-basis: calc(100% - 60px); }
-    .ref-strip .btn { width: 100%; justify-content: center; }
+    .ref-strip { gap: var(--sp-3); margin-top: var(--sp-5); padding: var(--sp-3) var(--sp-3) var(--sp-3) var(--sp-4); }
+    .ref-strip-ico { display: none; }
+    .ref-strip p b { font-size: var(--fs-sm); }
+    .ref-strip-long { display: none; }
+    .ref-strip-short { display: inline; font-size: var(--fs-xs); }
+    .ref-strip .btn { height: var(--tap); padding: 0 var(--sp-3); font-size: var(--fs-sm); }
 }
 
 .nav-dd > button i { font-size: 0.65rem; margin-left: 4px; transition: transform 0.2s; }

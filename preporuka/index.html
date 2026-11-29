@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="sr-Latn" translate="no">
+
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-C5JCE202MQ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-C5JCE202MQ');
+    </script>
+
+    <meta charset="UTF-8">
+    <script>document.documentElement.classList.add('js')</script>
+    <meta name="google" content="notranslate">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Preporuči i zaradi — Pomoć na fonu</title>
+    <meta name="description" content="Pošalji kurs za prijemni nekome ko upisuje FON: on dobija 3.000 RSD popusta, a ti 2.000 RSD za svakog ko kupi.">
+
+    <meta content="Preporuči i zaradi — Pomoć na fonu" property="og:title">
+    <meta content="Neko koga znaš upisuje FON? On dobija 3.000 RSD popusta na kurs za prijemni, a ti 2.000 RSD." property="og:description">
+    <meta content="https://pomocnafonu.com/images/pomoc-na-fonu-znak-1024.png" property="og:image">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="https://www.pomocnafonu.com/preporuka">
+
+    <link rel="icon" href="/images/favicon.ico?v=2" sizes="48x48">
+    <link rel="icon" href="/images/favicon.svg?v=2" type="image/svg+xml">
+    <link rel="icon" href="/images/favicon-96.png?v=2" sizes="96x96" type="image/png">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=2">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/index_files/tokens.css">
+    <link rel="stylesheet" href="/index_files/home.css">
+    <link rel="stylesheet" href="/index_files/course.css">
+    <link rel="stylesheet" href="/preporuka/style.css">
+</head>
+
+<body>
+
+    <!-- ============ NAVIGACIJA ============ -->
+    <nav class="site-nav" id="site-nav">
+        <div class="wrap nav-inner">
+            <a href="/" class="logo">
+                <img src="/images/pomoc-na-fonu-znak.svg" alt="Pomoć na fonu logo" width="34" height="34">
+                <span>Pomoć na <span class="brand-accent">fonu</span></span>
+            </a>
+
+            <button class="nav-burger" id="nav-burger" aria-label="Otvori meni" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <div class="nav-links">
+                <a href="/kursevi">Kursevi</a>
+                <div class="nav-dd" id="nav-dd">
+                    <button type="button" aria-expanded="false">Materijali <i class="fas fa-chevron-down"></i></button>
+                    <div class="nav-dd-menu">
+                        <a href="/materijali">1. godina</a>
+                        <a href="/materijali2">2. godina — ISIT</a>
+                        <a href="/materijali2mio">2. godina — MIO</a>
+                    </div>
+                </div>
+                <a href="/prijemni">Prijemni <span class="nav-new">Novo</span></a>
+                <a href="#pitanja">Česta pitanja</a>
+                <a href="/kupljeni-kursevi/" id="kupljeniKurseviLink" hidden>Kupljeni kursevi</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="/login" id="authBtn" class="btn btn-ghost">
+                    <i class="fas fa-user"></i> <span id="authBtnText">Prijavi se</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ============ HERO ============ -->
+        <header class="hero">
+            <div class="wrap hero-grid">
+                <div>
+                    <div class="eyebrow">Preporuči i zaradi</div>
+                    <h1>Neko koga znaš upisuje FON?<br><span class="grad-text">Zaradi 2.000 RSD.</span></h1>
+                    <p class="hero-lead">
+                        Pošalji mu svoj link za kurs za prijemni. On dobija <b>3.000 RSD popusta</b>, a ti
+                        <b>2.000 RSD</b> za svakog ko kupi. Bez ograničenja.
+                    </p>
+                    <ul class="ref-pills" aria-label="Ukratko">
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Ne moraš da imaš kupljen kurs</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Kod dobijaš odmah</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Isplata na račun</li>
+                    </ul>
+                </div>
+
+                <!-- Lični kod i link -->
+                <aside class="ref-card" aria-labelledby="ref-card-title">
+                    <div id="ref-out">
+                        <small class="ref-card-kicker">Tvoj lični link</small>
+                        <h2 id="ref-card-title">Prijavi se i uzmi svoj kod</h2>
+                        <p>Kod i link se prave sami iz tvog naloga. Ne popunjavaš ništa.</p>
+                        <div class="ref-card-ctas">
+                            <a href="/login" class="btn btn-primary">Prijavi se</a>
+                            <a href="/register/" class="btn btn-ghost">Napravi nalog</a>
+                        </div>
+                    </div>
+
+                    <div id="ref-in" hidden>
+                        <small class="ref-card-kicker">Tvoj kod</small>
+                        <div class="ref-code" id="ref-code-big"></div>
+
+                        <label for="ref-link" class="ref-label">Tvoj link</label>
+                        <div class="ref-link-row">
+                            <input type="text" id="ref-link" readonly>
+                            <button type="button" class="btn btn-ghost" id="ref-copy-link"><i class="far fa-copy" aria-hidden="true"></i> Kopiraj</button>
+                        </div>
+
+                        <div class="ref-share">
+                            <a href="#" class="btn btn-primary" id="ref-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> Pošalji na WhatsApp</a>
+                            <button type="button" class="btn btn-ghost" id="ref-native" hidden><i class="fas fa-share-nodes" aria-hidden="true"></i> Podeli (Instagram, Viber…)</button>
+                            <button type="button" class="btn btn-ghost" id="ref-copy-msg"><i class="far fa-message" aria-hidden="true"></i> Kopiraj gotovu poruku</button>
+                        </div>
+                        <p class="ref-status" id="ref-status" role="status" aria-live="polite"></p>
+                    </div>
+                </aside>
+            </div>
+        </header>
+
+        <!-- ============ NAGRADE ============ -->
+        <section class="section">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <h2>Dobijate oboje</h2>
+                    <p>Ne prodaješ ništa. Daješ drugu popust, a za to dobijaš nagradu.</p>
+                </div>
+                <div class="ref-rewards reveal">
+                    <article class="ref-reward">
+                        <span class="ref-reward-ico" aria-hidden="true"><i class="fas fa-user-graduate"></i></span>
+                        <small>Maturant koji kupi</small>
+                        <b>−3.000 RSD</b>
+                        <p>Kurs za prijemni plaća 12.000 umesto 15.000 RSD.</p>
+                    </article>
+                    <article class="ref-reward is-you">
+                        <span class="ref-reward-ico" aria-hidden="true"><i class="fas fa-wallet"></i></span>
+                        <small>Ti</small>
+                        <b>+2.000 RSD</b>
+                        <p>U novcu, na tvoj račun, za svakog ko kupi preko tvog koda.</p>
+                    </article>
+                </div>
+                <p class="ref-calc reveal">Pet drugara koji upisuju FON = <b>10.000 RSD</b> za tebe.</p>
+            </div>
+        </section>
+
+        <!-- ============ KAKO RADI ============ -->
+        <section class="section pt-0">
+            <div class="wrap">
+                <div class="buy-steps is-row reveal">
+                    <h3>Kako radi</h3>
+                    <ol>
+                        <li>
+                            <b>Uzmi svoj link</b>
+                            <span>Prijavi se na ovoj stranici. Kod i link dobijaš odmah.</span>
+                        </li>
+                        <li>
+                            <b>Pošalji ga</b>
+                            <span>Bratu, sestri, drugarima iz srednje ili đacima kojima držiš časove.</span>
+                        </li>
+                        <li>
+                            <b>On kupi jeftinije</b>
+                            <span>Otvori tvoj link ili ukuca kod i plati <b>12.000 RSD</b> umesto 15.000.</span>
+                        </li>
+                        <li>
+                            <b>Ti dobiješ 2.000 RSD</b>
+                            <span>Čim mu aktiviramo kurs, javimo ti se i isplatimo nagradu.</span>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ KOME ============ -->
+        <section class="section pt-0">
+            <div class="wrap strategy">
+                <div class="reveal">
+                    <div class="eyebrow">Kome da pošalješ</div>
+                    <h2 class="h2">Sigurno znaš bar jednog maturanta.</h2>
+                </div>
+                <div class="strategy-body reveal">
+                    <ul class="checks">
+                        <li><i class="fas fa-check"></i> Brat, sestra ili rođak koji je u 4. razredu srednje</li>
+                        <li><i class="fas fa-check"></i> Mlađi drugari iz tvoje srednje škole</li>
+                        <li><i class="fas fa-check"></i> Grupa tvog bivšeg odeljenja ili škole</li>
+                        <li><i class="fas fa-check"></i> Đaci kojima držiš časove matematike</li>
+                        <li><i class="fas fa-check"></i> Komšije i porodični prijatelji čije dete upisuje FON</li>
+                    </ul>
+                    <p>
+                        Kurs ima 427 rešenih zadataka i više od 64 sata videa, od nule do najtežih zadataka.
+                        <a href="/prijemni">Pogledaj šta preporučuješ <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ PRAVILA ============ -->
+        <section class="section pt-0" id="pitanja">
+            <div class="wrap faq-grid">
+                <div class="faq-side reveal">
+                    <h2 class="h2">Pravila i pitanja</h2>
+                    <p>Nešto nije jasno? Javi se direktno.</p>
+                    <div class="contact-lines">
+                        <a href="https://wa.me/381659752402" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> 065 975 2402</a>
+                        <a href="mailto:pomocnafonu@gmail.com"><i class="far fa-envelope"></i> pomocnafonu@gmail.com</a>
+                    </div>
+                </div>
+                <div class="faq-list reveal">
+                    <details>
+                        <summary>Kada i kako dobijam nagradu?</summary>
+                        <p>Kad maturant uplati i aktiviramo mu kurs, javimo ti se na mejl naloga. Nagradu isplaćujemo na tvoj račun u roku od 7 dana. Možeš i sam da nam pošalješ svoj kod na WhatsApp 065 975 2402.</p>
+                    </details>
+                    <details>
+                        <summary>Koliko ljudi mogu da preporučim?</summary>
+                        <p>Koliko god hoćeš. Za svakog ko kupi dobijaš 2.000 RSD.</p>
+                    </details>
+                    <details>
+                        <summary>Moram li da imam kupljen kurs?</summary>
+                        <p>Ne. Dovoljno je da imaš nalog na sajtu.</p>
+                    </details>
+                    <details>
+                        <summary>Šta ako drug zaboravi da iskoristi link?</summary>
+                        <p>Kad otvori tvoj link, kod se pamti na njegovom telefonu 60 dana. Može i da ga ukuca ručno na stranici kursa („Imaš kod preporuke?”). Kod se automatski dopisuje u poruku koju nam šalje uz uplatu. Ako ga u poruci nema, nagradu ne možemo da dodelimo.</p>
+                    </details>
+                    <details>
+                        <summary>Mogu li da iskoristim svoj kod?</summary>
+                        <p>Ne. Kod važi samo kad kupuje neko drugi.</p>
+                    </details>
+                    <details>
+                        <summary>Da li se kod sabira sa akcijama?</summary>
+                        <p>Ne. Kupac dobija veći od dva popusta. Ti nagradu dobijaš i tada, ako je kod u poruci uz uplatu.</p>
+                    </details>
+                    <details>
+                        <summary>Da li važi za druge kurseve?</summary>
+                        <p>Ne, program važi samo za kurs za prijemni iz matematike.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div>
+                    <a href="/" class="logo" aria-label="Pomoć na fonu — početna"><img src="/images/pomoc-na-fonu-znak.svg" alt="" width="34" height="34"><span>Pomoć na <span class="brand-accent">fonu</span></span></a>
+                    <p>Video kursevi i besplatni materijali za studente Fakulteta organizacionih nauka.</p>
+                </div>
+                <div class="footer-cols">
+                    <div class="footer-col">
+                        <h3>Kursevi</h3>
+                        <a href="/kursevi">Svi kursevi</a>
+                        <a href="/prijemni">Prijemni</a>
+                        <a href="/preporuka">Preporuči i zaradi</a>
+                        <a href="/kupljeni-kursevi/">Kupljeni kursevi</a>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Materijali</h3>
+                        <a href="/materijali">1. godina</a>
+                        <a href="/materijali2">2. godina — ISIT</a>
+                        <a href="/materijali2mio">2. godina — MIO</a>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Kontakt</h3>
+                        <a href="mailto:pomocnafonu@gmail.com">pomocnafonu@gmail.com</a>
+                        <a href="https://wa.me/381659752402" target="_blank" rel="noopener">WhatsApp: 065 975 2402</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; Pomoć na fonu. Sva prava zadržana.</div>
+        </div>
+    </footer>
+
+
+    <script src="/index_files/site.js"></script>
+    <script src="/index_files/referral.js"></script>
+    <script src="/preporuka/script.js"></script>
+    <script type="module" src="/index_files/site-auth.js"></script>
+</body>
+
+</html>

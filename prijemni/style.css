@@ -111,3 +111,101 @@
     .score-foot b { font-size: var(--fs-lg); }
     .score-foot div + div { padding-left: 10px; }
 }
+
+/* ---------- Kod preporuke (program /preporuka) ---------- */
+html:not(.js) .ref-box { display: none; }
+
+.ref-box {
+    margin-top: var(--sp-4);
+    padding-top: var(--sp-4);
+    border-top: 1px solid var(--line);
+    text-align: center;
+}
+
+.ref-enter summary {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--tap);
+    padding: 0 var(--sp-2);
+    border-radius: var(--r-sm);
+    font-size: var(--fs-sm);
+    font-weight: 600;
+    color: var(--amber);
+    cursor: pointer;
+    list-style: none;
+}
+
+.ref-enter summary::-webkit-details-marker { display: none; }
+.ref-enter summary:hover { color: var(--text); }
+
+.ref-form {
+    display: flex;
+    gap: var(--sp-2);
+    margin-top: var(--sp-2);
+}
+
+.ref-form input {
+    flex: 1;
+    min-width: 0;
+    height: 48px;
+    padding: 0 var(--sp-4);
+    border-radius: var(--r-md);
+    border: 1px solid var(--line-strong);
+    background: var(--bg);
+    color: var(--text);
+    font: 700 var(--fs-base) / 1 var(--font);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.ref-form input::placeholder { letter-spacing: 0; text-transform: none; font-weight: 500; color: var(--text-3); }
+.ref-form input:focus-visible { outline: 2px solid var(--amber); outline-offset: 1px; border-color: transparent; }
+.ref-form input[aria-invalid="true"] { border-color: var(--danger); }
+.ref-form .btn { flex: none; }
+
+.ref-msg { margin: var(--sp-2) 0 0; font-size: var(--fs-sm); color: var(--danger); text-align: left; }
+.ref-msg:empty { display: none; }
+
+.ref-ok {
+    margin: 0;
+    padding: var(--sp-3) var(--sp-4);
+    border-radius: var(--r-md);
+    background: var(--green-soft);
+    border: 1px solid rgba(94, 224, 160, 0.28);
+    font-size: var(--fs-sm);
+    color: var(--text-2);
+    text-align: left;
+}
+
+.ref-ok i { color: var(--green); margin-right: var(--sp-1); }
+.ref-ok b { color: var(--text); letter-spacing: 0.08em; }
+
+.ref-hero {
+    margin: 0 0 var(--sp-5);
+    padding: var(--sp-3) var(--sp-4);
+    border-radius: var(--r-md);
+    background: var(--green-soft);
+    border: 1px solid rgba(94, 224, 160, 0.28);
+    color: var(--text-2);
+    font-size: var(--fs-sm);
+}
+
+.ref-hero i { color: var(--green); margin-right: var(--sp-1); }
+.ref-hero b { color: var(--text); }
+
+.price-card .old {
+    margin-right: var(--sp-2);
+    font-size: var(--fs-md);
+    font-weight: 600;
+    color: var(--text-3);
+    text-decoration: line-through;
+    letter-spacing: 0;
+}
+
+.price-card .save {
+    display: inline-block;
+    margin-top: var(--sp-2);
+    font-size: var(--fs-sm);
+    font-weight: 700;
+    color: var(--green);
+}

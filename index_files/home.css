@@ -167,6 +167,42 @@ button { font: inherit; color: inherit; }
 
 .nav-dd { position: relative; }
 
+/* ---------------- Traka "Preporuči i zaradi" (materijali, kupljeni kursevi) ---------------- */
+
+.ref-strip {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-4);
+    margin-top: var(--sp-6);
+    padding: var(--sp-4) var(--sp-4) var(--sp-4) var(--sp-5);
+    border-radius: var(--r-lg);
+    border: 1px solid rgba(255, 176, 32, 0.3);
+    background:
+        radial-gradient(420px 160px at 0% 50%, var(--amber-soft), transparent 70%),
+        var(--surface);
+}
+
+.ref-strip-ico {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: var(--r-md);
+    background: var(--grad);
+    color: var(--on-accent);
+}
+
+.ref-strip p { flex: 1; min-width: 0; margin: 0; color: var(--text-2); font-size: var(--fs-sm); }
+.ref-strip p b { display: block; color: var(--text); font-size: var(--fs-base); }
+.ref-strip .btn { flex: none; }
+
+@media (max-width: 720px) {
+    .ref-strip { flex-wrap: wrap; padding: var(--sp-4); }
+    .ref-strip p { flex-basis: calc(100% - 60px); }
+    .ref-strip .btn { width: 100%; justify-content: center; }
+}
+
 .nav-dd > button i { font-size: 0.65rem; margin-left: 4px; transition: transform 0.2s; }
 .nav-dd.open > button i { transform: rotate(180deg); }
 

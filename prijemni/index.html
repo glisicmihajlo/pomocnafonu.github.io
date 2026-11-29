@@ -213,6 +213,18 @@
                         <i class="fas fa-receipt"></i> Prikaži podatke za uplatu
                     </button>
                     <a href="/prijemni-free-player/" class="price-alt">ili prvo pogledaj besplatnu lekciju <i class="fas fa-arrow-right"></i></a>
+                    <div class="ref-box" data-ref-box>
+                        <p class="ref-ok" role="status" hidden><i class="fas fa-gift" aria-hidden="true"></i> Kod <b></b><span></span></p>
+                        <details class="ref-enter">
+                            <summary>Imaš kod preporuke?</summary>
+                            <form class="ref-form" novalidate>
+                                <label for="ref-code" class="sr-only">Kod preporuke</label>
+                                <input type="text" id="ref-code" maxlength="6" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="npr. K7MRQ2">
+                                <button type="submit" class="btn btn-ghost">Primeni</button>
+                            </form>
+                            <p class="ref-msg" role="alert"></p>
+                        </details>
+                    </div>
                 </div>
 
                 <div class="buy-steps reveal">
@@ -305,6 +317,7 @@
                         <h3>Kursevi</h3>
                         <a href="/kursevi">Svi kursevi</a>
                         <a href="/prijemni">Prijemni</a>
+                        <a href="/preporuka">Preporuči i zaradi</a>
                         <a href="/kupljeni-kursevi/">Kupljeni kursevi</a>
                     </div>
                     <div class="footer-col">
@@ -341,6 +354,7 @@
     <script src="/index_files/course.js"></script>
     <script src="/index_files/site.js"></script>
     <script src="/index_files/promo.js" defer></script>
+    <script src="/index_files/referral.js" defer></script>
     <script type="module" src="/index_files/site-auth.js"></script>
 </body>
 

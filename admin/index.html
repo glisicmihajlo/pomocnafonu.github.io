@@ -248,7 +248,7 @@
             <div class="toolbar">
                 <div class="search">
                     <i class="fas fa-magnifying-glass"></i>
-                    <input type="search" id="search" placeholder="Pretraži po emailu..." autocomplete="off">
+                    <input type="search" id="search" placeholder="Pretraži po emailu ili kodu preporuke..." autocomplete="off">
                 </div>
                 <select id="courseFilter" aria-label="Filter po kursu"></select>
                 <select id="sortBy" aria-label="Sortiranje">
@@ -323,6 +323,7 @@
 
     <div class="toast" id="toast" hidden></div>
 
+    <script src="/index_files/referral.js"></script>
     <script type="module">
         import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
         import { getAuth, onAuthStateChanged, signInWithEmailAndPassword, signOut } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js";
@@ -488,7 +489,7 @@
             const f = $("courseFilter").value;
             const sort = $("sortBy").value;
             let list = state.users.filter(u => {
-                if (q && !u.email.toLowerCase().includes(q)) return false;
+                if (q && !u.email.toLowerCase().includes(q) && window.PNF_REF?.code(u.uid).toLowerCase() !== q) return false;
                 if (f === "__any") return u.kursevi.length > 0;
                 if (f === "__none") return u.kursevi.length === 0;
                 if (f) return u.kursevi.includes(f);
@@ -642,7 +643,7 @@
 
             const meta = $("dMeta");
             meta.innerHTML = "";
-            [["UID", u.uid], ["Napravljen", fmtDate(u.createdAt)], ["Poslednja prijava", fmtDate(u.lastSignIn)], ["Status", u.disabled ? "Blokiran" : "Aktivan"]]
+            [["UID", u.uid], ["Kod preporuke", window.PNF_REF ? window.PNF_REF.code(u.uid) : "—"], ["Napravljen", fmtDate(u.createdAt)], ["Poslednja prijava", fmtDate(u.lastSignIn)], ["Status", u.disabled ? "Blokiran" : "Aktivan"]]
                 .forEach(([k, v]) => meta.append(el("dt", null, k), el("dd", null, v)));
 
             const blockBtn = $("dToggleBlock");

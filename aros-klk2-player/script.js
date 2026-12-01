@@ -84,7 +84,11 @@ const courseData = [
                 title: "HPF",
                 vdoId: "f69b19d0b9a64d7a968819b6a9e825d4"
             },
-            // ovde ide b7
+            { 
+                id: "b7",
+                title: "Poređenje procesa",
+                vdoId: "fd5269e193954ec5a26d00373142c993"
+            },
             { 
                 id: "b8",
                 title: "FIFO",
@@ -139,6 +143,31 @@ const courseData = [
                 id: "c5",
                 title: "Veličina invertovane stranice",
                 vdoId: "d7a73fd0e1084f818a158671d2de3b51"
+            },
+            { 
+                id: "c6",
+                title: "Logička adresa",
+                vdoId: "c7137e0ccd5c46b98c192c4a456f7f7b"
+            },
+            { 
+                id: "c7",
+                title: "Offset i broj vrsta - zadatak 1",
+                vdoId: "196acf96e736417e8be9513b1acbbeed"
+            },
+            { 
+                id: "c8",
+                title: "Offset i broj vrsta - zadatak 2",
+                vdoId: "f6a25d0542184d1cb6402ef68c63ee57"
+            },
+            { 
+                id: "c9",
+                title: "Broj stranice - zadatak 1",
+                vdoId: "68250eedb9c742458a7ef5c0b90d24b9"
+            },
+            { 
+                id: "c10",
+                title: "Broj stranice - zadatak 1",
+                vdoId: "6fd5e007646642479af62456a78f8240"
             },
         ]
     },

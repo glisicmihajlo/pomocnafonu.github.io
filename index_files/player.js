@@ -282,7 +282,7 @@ export function startPlayer(cfg) {
         if (!gate.hidden || /INPUT|TEXTAREA/.test(e.target.tagName)) return;
         if (e.key === "ArrowLeft" && current > 0) select(current - 1);
         else if (e.key === "ArrowRight" && current < flat.length - 1) select(current + 1);
-        else if (e.key.toLowerCase() === "c") toggleCurrent();
+        else if (e.key.toLowerCase() === "c" && !e.ctrlKey && !e.metaKey && !e.altKey) toggleCurrent();
     });
 
     /* ---------- pokretanje ---------- */

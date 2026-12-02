@@ -7,7 +7,12 @@
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
-        gtag('config', 'G-C5JCE202MQ');
+        // 404: bez obicnog page_view, da se nepostojece putanje ne mesaju sa pravim stranicama
+        gtag('config', 'G-C5JCE202MQ', { send_page_view: false });
+        gtag('event', 'page_not_found', {
+            missing_path: location.pathname + location.search,
+            missing_referrer: document.referrer || '(direct)'
+        });
     </script>
 
     <meta charset="UTF-8">

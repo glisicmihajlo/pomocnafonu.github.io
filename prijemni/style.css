@@ -83,8 +83,8 @@
     padding-top: 20px;
 }
 
-.score-foot div { padding-right: 10px; }
-.score-foot div + div { padding-left: 16px; border-left: 1px solid var(--line); }
+.score-foot div { padding: 0 10px; text-align: center; }
+.score-foot div + div { border-left: 1px solid var(--line); }
 .score-foot b { display: block; font-variant-numeric: tabular-nums; font-size: 1.7rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; white-space: nowrap; }
 
 .price-value {
@@ -99,7 +99,7 @@
 
 .price-value i { color: var(--amber); margin-right: var(--sp-1); }
 .price-value b { color: var(--text); }
-.score-foot div > span { font-size: 0.8rem; color: var(--text-3); }
+.score-foot div > span { display: block; margin-top: 2px; font-size: 0.8rem; line-height: 1.35; color: var(--text-3); }
 
 @media (max-width: 1040px) {
     .score-card { max-width: 560px; }
@@ -109,7 +109,8 @@
     .score-card { padding: 22px; }
     .score-bar > div { font-size: 1.35rem; padding: 0 14px; }
     .score-foot b { font-size: var(--fs-lg); }
-    .score-foot div + div { padding-left: 10px; }
+    .score-foot { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+    .score-foot div { padding: 0 var(--sp-3); }
 }
 
 /* ---------- Kod preporuke (program /preporuka) ---------- */

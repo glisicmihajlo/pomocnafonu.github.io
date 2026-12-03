@@ -661,8 +661,8 @@ button { font: inherit; color: inherit; }
     max-width: 480px;
 }
 
-.prijemni-stats div { padding-right: var(--sp-3); }
-.prijemni-stats div + div { padding-left: var(--sp-4); border-left: 1px solid var(--line-strong); }
+.prijemni-stats div { padding: 0 var(--sp-3); text-align: center; }
+.prijemni-stats div + div { border-left: 1px solid var(--line-strong); }
 
 .prijemni-stats b {
     display: block;
@@ -675,7 +675,7 @@ button { font: inherit; color: inherit; }
     white-space: nowrap;
 }
 
-.prijemni-stats div > span { font-size: var(--fs-xs); color: var(--text-3); }
+.prijemni-stats div > span { display: block; margin-top: 2px; font-size: var(--fs-xs); line-height: 1.35; color: var(--text-3); }
 
 .topics {
     display: flex;
@@ -1262,7 +1262,8 @@ button { font: inherit; color: inherit; }
     .prijemni { padding: 32px 22px; }
     .prijemni-ctas .btn { flex: 1 1 100%; }
     .prijemni-stats b { font-size: var(--fs-lg); }
-    .prijemni-stats div + div { padding-left: var(--sp-3); }
+    .prijemni-stats { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+    .prijemni-stats div { padding: 0 var(--sp-3); }
     .compare-col { padding: 26px 22px; }
     .final { padding: 60px 20px; }
     .footer-cols { gap: 40px; }

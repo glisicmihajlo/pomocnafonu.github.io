@@ -53,6 +53,7 @@ button, input { font: inherit; color: inherit; }
 .logo {
     display: inline-flex;
     align-items: center;
+    min-height: var(--tap);
     gap: 10px;
     font-weight: 800;
     font-size: 1.05rem;
@@ -192,8 +193,8 @@ button, input { font: inherit; color: inherit; }
     color: var(--amber);
     background: none;
     border: none;
-    padding: 8px 0;
-    margin: -8px 0;
+    padding: 12px 0;
+    margin: -12px 0;
     cursor: pointer;
 }
 
@@ -316,7 +317,8 @@ button, input { font: inherit; color: inherit; }
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    margin-top: 18px;
+    padding-block: 12px;
+    margin: 6px 0 -12px;
     font-size: 0.85rem;
     color: var(--text-3);
 }
@@ -342,7 +344,7 @@ button, input { font: inherit; color: inherit; }
     .btn { height: 48px; }
     .msg { margin-top: 10px; padding: 9px 12px; }
     .switch { margin-top: 14px; padding-top: 12px; }
-    .back-home { margin-top: 10px; }
+    .back-home { margin-top: -2px; }
     .mobile-logo { margin-bottom: 16px; }
 }
 

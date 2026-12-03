@@ -85,7 +85,7 @@
 
 .score-foot div { padding-right: 10px; }
 .score-foot div + div { padding-left: 16px; border-left: 1px solid var(--line); }
-.score-foot b { display: block; font-size: 1.7rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; white-space: nowrap; }
+.score-foot b { display: block; font-variant-numeric: tabular-nums; font-size: 1.7rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; white-space: nowrap; }
 
 .price-value {
     margin: var(--sp-3) 0 0;

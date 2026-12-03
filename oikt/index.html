@@ -11,7 +11,10 @@
     </script>
 
     <meta charset="UTF-8">
-    <script>document.documentElement.classList.add('js')</script>
+    <script>(function(d){d.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('motion-wait');setTimeout(function(){d.classList.remove('motion-wait')},1500)}})(document.documentElement)</script>
+    <!-- GSAP animacije (hero, kartice, brojači); bez njih stranica radi isto -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f" crossorigin="anonymous" defer></script>
+    <script src="/index_files/motion.js" defer></script>
     <meta name="google" content="notranslate">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 

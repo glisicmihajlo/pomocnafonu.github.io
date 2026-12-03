@@ -131,3 +131,9 @@ h1, h2, h3, .h2, .logo, .brand, .brand-logo, .price, .code {
     white-space: nowrap;
     border: 0;
 }
+
+/* GSAP ulazak hero-a (motion.js): dok skript ne preuzme, hero je skriven.
+   Klasu .motion-wait dodaje inline skript u <head> samo bez prefers-reduced-motion
+   i skida je najkasnije posle 1.5s, pa sadržaj nikad ne ostaje sakriven. */
+.motion-wait main > .hero:first-child :is(.hero-grid, .facts),
+.motion-wait main > .page-head:first-child > .wrap { visibility: hidden; }

@@ -19,6 +19,25 @@ boje, fontovi, raspored, responzivnost, pristupačnost):
 3. Zadrži sav postojeći sadržaj (tekstove, slike, linkove), ID-jeve i klase koje koristi JS, i Firebase logiku.
    Ne briši fajlove bez pitanja.
 
+## Animacije (GSAP)
+
+Za animacije koristi GSAP skillove (`gsap-core`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-plugins`,
+`gsap-utils`, `gsap-performance`). Kad se skill i ovaj fajl razilaze, važi ovaj fajl:
+
+1. **Učitavanje:** bez `npm install` i `import`. GSAP i pluginovi se učitavaju preko CDN `<script>` taga
+   (globalni `gsap`, `ScrollTrigger`…), samo na stranicama koje ih koriste; plugin se registruje sa `gsap.registerPlugin()`.
+2. **Trajanje:** primeri iz skillova (0.5–1s) ne važe. UI pokret traje oko 150–200ms (`duration: 0.15`–`0.2`)
+   sa easingom koji odgovara `--ease`; duže samo za ulazak sekcije, i dalje suptilno.
+3. **Smanjen pokret:** svaka animacija ide kroz `gsap.matchMedia()` sa `(prefers-reduced-motion: reduce)`;
+   tada nema pokreta (najviše trenutna promena ili kratak fade).
+4. **`.reveal` i bez JS-a:** sadržaj mora biti vidljiv bez JS-a. Početno skriveno stanje postavljaj samo uz
+   klasu `.js` na `<html>`, a GSAP animira ka vidljivom stanju; nikad ne sakrivaj sadržaj inline stilom u HTML-u.
+
+Postojeće animacije su u `index_files/motion.js` (ulazak hero-a, kartice kurseva, brojači). GSAP 3.15.1 se
+učitava sa jsDelivr uz `integrity` (SRI) na početnoj, `/kursevi`, stranicama predmeta, `/preporuka` i materijalima;
+inline skript u `<head>` tih stranica dodaje `.motion-wait` (hero skriven najviše 1.5s, pravilo u `tokens.css`).
+Pri promeni verzije GSAP-a ažuriraj i `integrity` hash na svim tim stranicama.
+
 ## Dizajn sistem (dogovoreno)
 
 Jedini izvor istine: **`index_files/tokens.css`**. Učitava se pre svih ostalih CSS fajlova na svakoj stranici.

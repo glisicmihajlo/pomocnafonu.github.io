@@ -172,22 +172,82 @@ const courseData = [
         ]
     },
     {
-        moduleTitle: "04. Deadlock - u izradi",
+        moduleTitle: "04. Deadlock",
         lessons: [
             { 
                 id: "d1",
-                title: "",
-                vdoId: ""
+                title: "Graf - uvod",
+                vdoId: "c71c9e536cb74a11a75f3e8de5e9526b"
+            },
+            { 
+                id: "d2",
+                title: "Graf - zadatak 1",
+                vdoId: "46aa33158cd14b82bcb07a467657f338"
+            },
+            { 
+                id: "d3",
+                title: "Graf - zadatak 2",
+                vdoId: "b49767863f7e407dac5d3afad9ff318d"
+            },
+            { 
+                id: "d4",
+                title: "Slogovi",
+                vdoId: "371affe81b004c3a98f9f0c1ceb8c733"
+            },
+            { 
+                id: "d5",
+                title: "Graf - sistem bez zastoja",
+                vdoId: "feb186ad43304465ad40423fa27650ee"
+            },
+            { 
+                id: "d6",
+                title: "Skiciranje grafa",
+                vdoId: "7a73cd01736643849960171c19b5f99d"
+            },
+            { 
+                id: "d7",
+                title: "Bankarev algoritam - zadatak 1",
+                vdoId: "16271d0d3ede4c6e86b03f003ba276e5"
+            },
+            { 
+                id: "d8",
+                title: "Bankarev algoritam - zadatak 2",
+                vdoId: "63da70828aa34c5ea74287482ec78da5"
+            },
+            { 
+                id: "d9",
+                title: "Bankarev algoritam - zadatak 3",
+                vdoId: "5cf8e69c51784fc79e2a6d1a6ac33138"
+            },
+            { 
+                id: "d10",
+                title: "Semafori",
+                vdoId: "f9cc3e56bd7b4309ad283c65823ee04f"
             },
         ]
     },
     {
-        moduleTitle: "05. Programski jezik C - u izradi",
+        moduleTitle: "05. Programski jezik C",
         lessons: [
             { 
                 id: "e1",
-                title: "",
-                vdoId: ""
+                title: "Fork() - zadatak 1",
+                vdoId: "6df8b314470e4997981ac8fba91ccdfd"
+            },
+            { 
+                id: "e2",
+                title: "Fork() - zadatak 2",
+                vdoId: "270b69dbe54546f0951f43eee263325f"
+            },
+            { 
+                id: "e3",
+                title: "Execl - hello",
+                vdoId: "dfdb0c6433d045e6ba2ae1a740fa13c6"
+            },
+            { 
+                id: "e4",
+                title: "Thread 1 i Thread 2",
+                vdoId: "7fb6b6aba2204e768bae7a258228425e"
             },
         ]
     },

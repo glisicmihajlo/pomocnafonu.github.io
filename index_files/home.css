@@ -675,7 +675,7 @@ button { font: inherit; color: inherit; }
     white-space: nowrap;
 }
 
-.prijemni-stats span { font-size: var(--fs-xs); color: var(--text-3); }
+.prijemni-stats div > span { font-size: var(--fs-xs); color: var(--text-3); }
 
 .topics {
     display: flex;

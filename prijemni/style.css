@@ -99,7 +99,7 @@
 
 .price-value i { color: var(--amber); margin-right: var(--sp-1); }
 .price-value b { color: var(--text); }
-.score-foot span { font-size: 0.8rem; color: var(--text-3); }
+.score-foot div > span { font-size: 0.8rem; color: var(--text-3); }
 
 @media (max-width: 1040px) {
     .score-card { max-width: 560px; }

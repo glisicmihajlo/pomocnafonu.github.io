@@ -16,7 +16,10 @@ boje, fontovi, raspored, responzivnost, pristupačnost):
    svaku novu ili zamenjenu sekciju (navbar, hero, kartice, cene, FAQ, forme, footer).
    21st daje React/Tailwind komponente. Ovde se **prevode u čist HTML/CSS** na našim tokenima;
    ne uvodi React, Tailwind ni build alat.
-3. Zadrži sav postojeći sadržaj (tekstove, slike, linkove), ID-jeve i klase koje koristi JS, i Firebase logiku.
+3. Koristi plugin **impeccable** (`/impeccable …`) za kritiku i doradu: `/impeccable critique` dok se sekcija
+   pravi, a `/impeccable audit` i `/impeccable polish` pre isporuke. Njegove predloge za boje, fontove i stil
+   primenjuj samo kroz postojeće tokene; brend i dizajn sistem ispod imaju prednost.
+4. Zadrži sav postojeći sadržaj (tekstove, slike, linkove), ID-jeve i klase koje koristi JS, i Firebase logiku.
    Ne briši fajlove bez pitanja.
 
 ## Animacije (GSAP)

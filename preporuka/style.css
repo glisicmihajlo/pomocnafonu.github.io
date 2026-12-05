@@ -177,6 +177,9 @@
 .strategy-body a { color: var(--amber); font-weight: 600; }
 .strategy-body a:hover { color: var(--text); }
 
+/* Spisak „Sigurno znaš bar jednog maturanta.”: razmak do teksta ispod */
+.strategy-body .checks { margin: var(--sp-2) 0 var(--sp-6); }
+
 @media (max-width: 720px) {
     .ref-card { padding: var(--sp-5); }
     .ref-code { font-size: var(--fs-2xl); }

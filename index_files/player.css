@@ -313,7 +313,15 @@ button { font-family: inherit; }
 
 .user-chip i { color: var(--primary); }
 
+/* Na nižim ekranima okvir se sužava tako da video, naslov i dugmad stanu bez skrola.
+   Okvir nikad ne sme da se spljošti (flex-shrink: 0): spljošten okvir smanjuje sliku,
+   pa VdoCipher bira nižu rezoluciju i video deluje mutno. */
+@media (min-width: 993px) {
+    .player-wrapper { max-width: min(1000px, max(640px, calc((100dvh - 240px) * 16 / 9 + 60px))); }
+}
+
 .video-frame {
+    flex-shrink: 0;
     width: 100%;
     aspect-ratio: 16 / 9;
     background: #000;

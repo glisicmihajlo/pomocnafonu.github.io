@@ -57,6 +57,7 @@ claymorphism-a i glassmorphism-a. Pokret je suptilan (oko 150–200ms, `--ease`)
 | `--line` / `--line-strong` | bež 9% / 16% | ivice |
 | `--text` / `--text-2` / `--text-3` | `#f6f1ea` / `#b9b0a5` / `#9a9087` | tekst; sva tri ≥ 4.5:1 na `--surface-2` |
 | `--amber` | `#ffb020` | akcenat, linkovi, fokus |
+| `--amber-tint` / `--amber-soft` / `--amber-line` / `--amber-line-strong` / `--amber-glow` | ćilibar 7% / 10% / 30% / 40% / 18% | toniranje, oznake, ivice, ivice na hover, radijalni sjaj |
 | `--grad` | `#ffcf23 → #ff8d3a` | primarna dugmad i istaknuto (tekst na njemu: `--on-accent`) |
 | `--green` / `--danger` | `#5ee0a0` / `#f07a6a` | besplatno, uspeh / greška |
 | `--brand-accent` | `#ffc93c` | reč „fonu” u logotipu |

@@ -27,8 +27,11 @@
     --yellow: #ffcf23;
     --brand-accent: #ffc93c;
     --grad: linear-gradient(120deg, #ffcf23, #ff8d3a);
+    --amber-tint: rgba(255, 176, 32, 0.07);        /* blago toniranje pozadine (hover, istaknuta kartica) */
     --amber-soft: rgba(255, 176, 32, 0.1);
     --amber-line: rgba(255, 176, 32, 0.3);
+    --amber-line-strong: rgba(255, 176, 32, 0.4);  /* ivica na hover */
+    --amber-glow: rgba(255, 176, 32, 0.18);        /* radijalni sjaj iza bloka */
     --glow: rgba(255, 141, 58, 0.5);
 
     /* ---- Stanja ---- */

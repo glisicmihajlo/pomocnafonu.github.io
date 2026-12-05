@@ -2,13 +2,40 @@
    Pomoć na fonu — početna stranica
    ========================================================= */
 
-/* Font Awesome se učitava bez blokiranja prikaza: ikonice unapred zauzimaju
-   svoje mesto, da se tekst ne pomeri kad se učitaju (CLS) */
-i.fas, i.far, i.fab {
+/* Font Awesome (ostale stranice) se učitava bez blokiranja prikaza: ikonice unapred
+   zauzimaju svoje mesto, da se tekst ne pomeri kad se učitaju (CLS) */
+i.fas, i.far, i.fab, i.ic {
     display: inline-block;
     width: 1em;
     text-align: center;
 }
+
+/* SVG ikonice (početna): <i class="ic"><svg><use href="#i-…"></svg></i>, sprite je u stranici */
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+i.ic { height: 1em; line-height: 1; font-style: normal; vertical-align: -0.125em; }
+i.ic svg { display: block; width: 1em; height: 1em; margin-inline: auto; fill: currentColor; overflow: visible; }
+
+/* Preskoči na sadržaj: vidljiv tek na fokus tastaturom */
+.skip-link {
+    position: absolute;
+    left: var(--sp-4);
+    top: var(--sp-2);
+    z-index: 100;
+    min-height: var(--tap);
+    display: inline-flex;
+    align-items: center;
+    padding: 0 var(--sp-4);
+    border-radius: var(--r-md);
+    background: var(--grad);
+    color: var(--on-accent);
+    font-weight: 700;
+    transform: translateY(-150%);
+}
+.skip-link:focus-visible { transform: none; }
+main:focus { outline: none; }
+
+/* Bez jedne reči same u poslednjem redu pasusa */
+p { text-wrap: pretty; }
 
 /* Boje, fontovi i razmaci dolaze iz /index_files/tokens.css */
 
@@ -88,7 +115,7 @@ button { font: inherit; color: inherit; }
     background: rgba(255, 255, 255, 0.02);
 }
 
-.btn-ghost:hover { border-color: rgba(255, 176, 32, 0.5); background: rgba(255, 176, 32, 0.06); }
+.btn-ghost:hover { border-color: var(--amber-line-strong); background: var(--amber-tint); }
 
 .btn i { font-size: 0.85em; }
 
@@ -181,7 +208,7 @@ button { font: inherit; color: inherit; }
     margin-top: var(--sp-6);
     padding: var(--sp-4) var(--sp-4) var(--sp-4) var(--sp-5);
     border-radius: var(--r-lg);
-    border: 1px solid rgba(255, 176, 32, 0.3);
+    border: 1px solid var(--amber-line);
     background:
         radial-gradient(420px 160px at 0% 50%, var(--amber-soft), transparent 70%),
         var(--surface);
@@ -407,7 +434,7 @@ button { font: inherit; color: inherit; }
         linear-gradient(180deg, transparent 55%, rgba(0, 0, 0, 0.7)),
         repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.035) 0 1px, transparent 1px 22px),
         repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.035) 0 1px, transparent 1px 22px),
-        #0f0d0b;
+        var(--bg);
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -436,7 +463,7 @@ button { font: inherit; color: inherit; }
     height: 52px;
     border-radius: 50%;
     background: var(--grad);
-    color: #1a1208;
+    color: var(--on-accent);
     display: grid;
     place-items: center;
     font-size: 1rem;
@@ -525,8 +552,8 @@ button { font: inherit; color: inherit; }
 .mock-lesson.done i { color: var(--green); }
 .mock-lesson.active {
     color: var(--amber);
-    background: rgba(255, 176, 32, 0.1);
-    border: 1px solid rgba(255, 176, 32, 0.25);
+    background: var(--amber-soft);
+    border: 1px solid var(--amber-line);
     font-weight: 700;
 }
 
@@ -625,8 +652,8 @@ button { font: inherit; color: inherit; }
     overflow: hidden;
     background:
         radial-gradient(600px 300px at 100% 0%, rgba(255, 207, 35, 0.16), transparent 70%),
-        linear-gradient(135deg, #1f1a14, #15120f);
-    border: 1px solid rgba(255, 176, 32, 0.22);
+        linear-gradient(135deg, var(--surface-2), var(--bg-2));
+    border: 1px solid var(--amber-line);
     display: grid;
     grid-template-columns: 1.2fr 1fr;
     gap: 40px;
@@ -639,7 +666,7 @@ button { font: inherit; color: inherit; }
     font-weight: 800;
     letter-spacing: 0.14em;
     text-transform: uppercase;
-    color: #1a1208;
+    color: var(--on-accent);
     background: var(--grad);
     padding: 5px 10px;
     border-radius: 6px;
@@ -701,7 +728,7 @@ button { font: inherit; color: inherit; }
 .topics span.more {
     border-style: dashed;
     color: var(--amber);
-    border-color: rgba(255, 176, 32, 0.4);
+    border-color: var(--amber-line-strong);
 }
 
 .lecturer {
@@ -738,8 +765,7 @@ button { font: inherit; color: inherit; }
     line-height: 1;
     font-weight: 800;
     letter-spacing: -0.04em;
-    color: transparent;
-    -webkit-text-stroke: 1.5px var(--text-3);
+    color: var(--text-3);
 }
 
 .year-label span {
@@ -788,7 +814,7 @@ button { font: inherit; color: inherit; }
 }
 
 .course:hover {
-    border-color: rgba(255, 176, 32, 0.35);
+    border-color: var(--amber-line-strong);
     transform: translateY(-3px);
     background: var(--surface-2);
 }
@@ -811,7 +837,7 @@ button { font: inherit; color: inherit; }
     letter-spacing: 0.06em;
     padding: 6px 10px;
     border-radius: 8px;
-    background: rgba(255, 176, 32, 0.1);
+    background: var(--amber-soft);
     color: var(--amber);
 }
 
@@ -867,7 +893,8 @@ button { font: inherit; color: inherit; }
 .course-foot .free { color: var(--green); }
 .course-foot a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
-/* Ceo card klikabilan, ali linkovi u dnu ostaju zasebni */
+/* Ceo card klikabilan, ali linkovi u dnu ostaju zasebni.
+   „Detalji i cena” vodi isto gde i naslov, pa na početnoj ima tabindex="-1" (bez duplog Tab koraka) */
 .course .stretched::after {
     content: "";
     position: absolute;
@@ -911,7 +938,7 @@ button { font: inherit; color: inherit; }
     content: "";
     flex: 1;
     height: 1px;
-    background: linear-gradient(90deg, rgba(255, 176, 32, 0.4), transparent);
+    background: linear-gradient(90deg, var(--amber-line-strong), transparent);
 }
 
 .step h3 { font-size: 1.2rem; margin: 0 0 10px; letter-spacing: -0.01em; }
@@ -935,8 +962,8 @@ button { font: inherit; color: inherit; }
 }
 
 .compare-col.good {
-    background: linear-gradient(160deg, rgba(255, 176, 32, 0.09), rgba(255, 141, 58, 0.02) 60%), var(--surface);
-    border-color: rgba(255, 176, 32, 0.28);
+    background: linear-gradient(160deg, var(--amber-tint), rgba(255, 141, 58, 0.02) 60%), var(--surface);
+    border-color: var(--amber-line);
 }
 
 .compare-col h3 {
@@ -967,7 +994,7 @@ button { font: inherit; color: inherit; }
 }
 
 .compare-col li i { margin-top: 5px; font-size: 0.8rem; width: 14px; }
-.compare-col.bad li i { color: #f07a6a; }
+.compare-col.bad li i { color: var(--danger); }
 .compare-col.good li { color: var(--text); }
 .compare-col.good li i { color: var(--green); }
 
@@ -1049,7 +1076,7 @@ button { font: inherit; color: inherit; }
 
 .faq-list details[open] {
     border-color: var(--amber-line);
-    background: linear-gradient(160deg, rgba(255, 176, 32, 0.07), transparent 60%), var(--surface);
+    background: linear-gradient(160deg, var(--amber-tint), transparent 60%), var(--surface);
 }
 
 .faq-list summary {
@@ -1100,7 +1127,7 @@ button { font: inherit; color: inherit; }
     padding: 90px 24px;
     border-radius: 24px;
     background:
-        radial-gradient(500px 240px at 50% 0%, rgba(255, 176, 32, 0.18), transparent 70%),
+        radial-gradient(500px 240px at 50% 0%, var(--amber-glow), transparent 70%),
         var(--bg-2);
     border: 1px solid var(--line);
 }
@@ -1348,15 +1375,15 @@ button { font: inherit; color: inherit; }
     color: var(--text-3);
 }
 
-.filter:hover { color: var(--text); border-color: rgba(255, 176, 32, 0.4); }
+.filter:hover { color: var(--text); border-color: var(--amber-line-strong); }
 
 .filter.is-active {
     background: var(--grad);
     border-color: transparent;
-    color: #1a1208;
+    color: var(--on-accent);
 }
 
-.filter.is-active span { background: rgba(0, 0, 0, 0.15); color: #1a1208; }
+.filter.is-active span { background: rgba(0, 0, 0, 0.15); color: var(--on-accent); }
 
 .owned-note {
     margin-top: 22px;
@@ -1405,7 +1432,7 @@ button { font: inherit; color: inherit; }
     font-weight: 700;
     padding: 3px 9px;
     border-radius: 6px;
-    color: #0b0a09;
+    color: var(--bg);
     background: var(--green);
     border: 1px solid var(--green);
     transition: filter 0.15s;
@@ -1424,7 +1451,7 @@ button { font: inherit; color: inherit; }
     border-radius: 20px;
     border: 1px solid var(--line);
     background:
-        radial-gradient(420px 200px at 0% 0%, rgba(255, 176, 32, 0.12), transparent 70%),
+        radial-gradient(420px 200px at 0% 0%, var(--amber-soft), transparent 70%),
         var(--bg-2);
 }
 
@@ -1495,7 +1522,7 @@ button { font: inherit; color: inherit; }
 }
 
 .owned-card:hover {
-    border-color: rgba(255, 176, 32, 0.35);
+    border-color: var(--amber-line-strong);
     transform: translateY(-3px);
     background: var(--surface-2);
 }
@@ -1536,7 +1563,7 @@ button { font: inherit; color: inherit; }
     align-items: center;
     gap: 8px;
     font-weight: 700;
-    color: #1a1208;
+    color: var(--on-accent);
     background: var(--grad);
     padding: 7px 14px;
     border-radius: 8px;
@@ -1572,8 +1599,8 @@ button { font: inherit; color: inherit; }
     place-items: center;
     font-size: 1.5rem;
     color: var(--amber);
-    background: rgba(255, 176, 32, 0.1);
-    border: 1px solid rgba(255, 176, 32, 0.25);
+    background: var(--amber-soft);
+    border: 1px solid var(--amber-line);
 }
 
 .empty-state h2 { margin: 0 0 10px; font-size: 1.6rem; letter-spacing: -0.02em; }

@@ -28,7 +28,9 @@ const requireAuth = document.body.hasAttribute("data-require-auth");
 function showLoggedIn(on) {
     if (purchasedLink) purchasedLink.hidden = !on;
     if (authBtnText) authBtnText.textContent = on ? "Odjavi se" : "Prijavi se";
-    authBtn?.querySelector("i")?.setAttribute("class", on ? "fas fa-arrow-right-from-bracket" : "fas fa-user");
+    const authUse = authBtn?.querySelector("use");
+    if (authUse) authUse.setAttribute("href", on ? "#i-arrow-right-from-bracket" : "#i-user");
+    else authBtn?.querySelector("i")?.setAttribute("class", on ? "fas fa-arrow-right-from-bracket" : "fas fa-user");
 }
 
 /*

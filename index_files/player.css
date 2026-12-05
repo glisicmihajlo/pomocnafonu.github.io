@@ -317,7 +317,13 @@ button { font-family: inherit; }
    Okvir nikad ne sme da se spljošti (flex-shrink: 0): spljošten okvir smanjuje sliku,
    pa VdoCipher bira nižu rezoluciju i video deluje mutno. */
 @media (min-width: 993px) {
-    .player-wrapper { max-width: min(1000px, max(640px, calc((100dvh - 240px) * 16 / 9 + 60px))); }
+    .player-wrapper { max-width: min(1000px, max(640px, calc((100dvh - 270px) * 16 / 9 + 60px))); }
+    /* Dug naslov se prelama u svojoj koloni; dugmad ostaju desno u istom redu */
+    .content-footer { flex-wrap: nowrap; }
+    .lesson-meta { flex: 1; min-width: 0; }
+    .actions { flex-shrink: 0; }
+    /* Najviše dva reda; ceo naslov je u title atributu (player.js) */
+    #lesson-title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
 }
 
 .video-frame {

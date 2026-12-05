@@ -225,6 +225,7 @@ export function startPlayer(cfg) {
         localStorage.setItem(LAST_KEY, l.id);
 
         titleEl.textContent = l.title;
+        titleEl.title = l.title;
         moduleTag.textContent = isFlat ? cfg.title : l.moduleTitle;
 
         if (!isFlat) $(`module-${l.mIndex}`).classList.add("open");

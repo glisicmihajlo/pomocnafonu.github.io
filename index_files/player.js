@@ -255,8 +255,8 @@ export function startPlayer(cfg) {
             if (token !== loadToken) return;
             const { otp, playbackInfo } = result.data;
             // player = ID našeg plejera iz VdoCipher dashboarda (bez njega se učitava osnovni plejer);
-            // izgled i boja kontrola se podešavaju u tom plejeru, ne ovde
-            player.src = `https://player.vdocipher.com/v2/?otp=${otp}&playbackInfo=${playbackInfo}&player=${VDO_PLAYER_ID}`;
+            // primaryColor boji VdoCipher-ove kontrole u boju sajta (--primary u player.css)
+            player.src = `https://player.vdocipher.com/v2/?otp=${otp}&playbackInfo=${playbackInfo}&player=${VDO_PLAYER_ID}&primaryColor=ffb020`;
         } catch (err) {
             console.error("Greška kod backenda:", err);
             if (token === loadToken) toast("Došlo je do greške pri učitavanju videa. Pokušaj ponovo.", "error");

@@ -34,6 +34,9 @@ const firebaseConfig = {
     measurementId: "G-768582D9M9"
 };
 
+// VdoCipher plejer (Player u dashboardu); za promenu plejera menja se samo ovaj ID
+const VDO_PLAYER_ID = "FCV7wMYkozdwBCk8";
+
 export function startPlayer(cfg) {
     const isPaid = cfg.mode !== "free";
     const COURSE_ID = cfg.courseId;
@@ -251,8 +254,9 @@ export function startPlayer(cfg) {
             const result = await firebase.getVideoAuth({ videoId: l.vdoId });
             if (token !== loadToken) return;
             const { otp, playbackInfo } = result.data;
-            // primaryColor boji VdoCipher-ove kontrole u boju sajta (--primary u player.css)
-            player.src = `https://player.vdocipher.com/v2/?otp=${otp}&playbackInfo=${playbackInfo}&primaryColor=ffb020`;
+            // player = ID našeg plejera iz VdoCipher dashboarda (bez njega se učitava osnovni plejer);
+            // izgled i boja kontrola se podešavaju u tom plejeru, ne ovde
+            player.src = `https://player.vdocipher.com/v2/?otp=${otp}&playbackInfo=${playbackInfo}&player=${VDO_PLAYER_ID}`;
         } catch (err) {
             console.error("Greška kod backenda:", err);
             if (token === loadToken) toast("Došlo je do greške pri učitavanju videa. Pokušaj ponovo.", "error");

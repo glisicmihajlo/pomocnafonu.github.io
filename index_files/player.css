@@ -448,22 +448,6 @@ button { font-family: inherit; }
 
 .button-glow.is-done:hover { color: var(--text-main); transform: none; }
 
-.shortcut-hint {
-    margin-top: 28px;
-    font-size: 0.78rem;
-    color: var(--text-muted);
-    opacity: 0.7;
-}
-
-kbd {
-    font-family: inherit;
-    font-size: var(--fs-xs);
-    padding: 2px 6px;
-    border-radius: 4px;
-    border: 1px solid var(--border);
-    background: rgba(255, 255, 255, 0.06);
-}
-
 /* ---------------- TOAST ---------------- */
 
 .toast {
@@ -544,7 +528,6 @@ kbd {
     .sidebar.open { right: 0; }
     .desktop-only { display: none; }
     .player-wrapper { padding: 15px; }
-    .shortcut-hint { display: none; }
     #lesson-title { font-size: 1.25rem; }
 }
 

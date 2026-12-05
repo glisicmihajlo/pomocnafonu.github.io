@@ -29,34 +29,24 @@ a.filter { text-decoration: none; }
 .mat-hl b { font-size: 0.95rem; }
 .mat-hl > i { margin-left: auto; color: var(--text-3); font-size: 0.85rem; }
 
-.mat-hl.is-accent { border-color: rgba(255, 176, 32, 0.3); background: linear-gradient(135deg, rgba(255, 176, 32, 0.08), transparent 70%), var(--surface); }
-.mat-hl.is-accent .material-icon { color: #1a1208; background: var(--grad); border-color: transparent; }
+.mat-hl.is-accent { border-color: var(--amber-line); background: linear-gradient(135deg, var(--amber-tint), transparent 70%), var(--surface); }
+.mat-hl.is-accent .material-icon { color: var(--on-accent); background: var(--grad); border-color: transparent; }
 
 /* Predmeti — veliki obojeni blokovi, svaki predmet ima svoju boju (--c) */
 
 .subjects { display: grid; gap: 22px; }
 
 .subject {
-    --c: #ffb020;
+    --c: var(--amber);
     position: relative;
     padding: 26px;
     border-radius: 18px;
     background:
-        linear-gradient(180deg, color-mix(in srgb, var(--c) 9%, transparent), transparent 140px),
+        linear-gradient(180deg, color-mix(in srgb, var(--c) 12%, transparent), transparent 160px),
         var(--bg-2);
     border: 1px solid color-mix(in srgb, var(--c) 30%, transparent);
     scroll-margin-top: var(--sp-4); /* + scroll-padding-top iz home.css (navigacija) */
     overflow: hidden;
-}
-
-.subject::before {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 0;
-    bottom: 0;
-    width: 4px;
-    background: var(--c);
 }
 
 .subject:target { box-shadow: 0 0 0 2px var(--c); }
@@ -205,8 +195,8 @@ a.filter { text-decoration: none; }
     gap: 10px;
 }
 
-.community-col h3 .fa-whatsapp { color: #25d366; }
-.community-col h3 .fa-telegram { color: #2aabee; }
+.community-col h3 .ic-whatsapp { color: var(--wa); }
+.community-col h3 .ic-telegram { color: #2aabee; }
 
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 
@@ -225,9 +215,9 @@ a.filter { text-decoration: none; }
 }
 
 .chip i { font-size: 0.9rem; color: var(--text-3); }
-.chip:hover { color: var(--text); border-color: rgba(255, 176, 32, 0.4); }
-.chip:hover .fa-whatsapp { color: #25d366; }
-.chip:hover .fa-telegram { color: #2aabee; }
+.chip:hover { color: var(--text); border-color: var(--amber-line-strong); }
+.chip:hover .ic-whatsapp { color: var(--wa); }
+.chip:hover .ic-telegram { color: #2aabee; }
 
 .ig-strip {
     margin-top: 16px;
@@ -237,7 +227,7 @@ a.filter { text-decoration: none; }
     padding: 20px 24px;
     border-radius: var(--radius);
     border: 1px solid var(--line);
-    background: linear-gradient(110deg, rgba(225, 48, 108, 0.1), rgba(255, 176, 32, 0.06) 60%, transparent), var(--bg-2);
+    background: linear-gradient(110deg, rgba(225, 48, 108, 0.1), var(--amber-tint) 60%, transparent), var(--bg-2);
     transition: border-color 0.2s;
 }
 

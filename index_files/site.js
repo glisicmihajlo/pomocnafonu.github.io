@@ -16,10 +16,8 @@
             nav.classList.toggle('menu-open', open);
             burger.setAttribute('aria-expanded', open);
             burger.setAttribute('aria-label', open ? 'Zatvori meni' : 'Otvori meni');
-            // Početna koristi SVG ikonice (<use>), ostale stranice Font Awesome
             var use = burger.querySelector('use');
-            if (use) use.setAttribute('href', open ? '#i-xmark' : '#i-bars');
-            else burger.innerHTML = open ? '<i class="fas fa-xmark" aria-hidden="true"></i>' : '<i class="fas fa-bars" aria-hidden="true"></i>';
+            if (use) use.setAttribute('href', '/index_files/icons.svg#i-' + (open ? 'xmark' : 'bars'));
         };
         burger.addEventListener('click', function () { setOpen(!nav.classList.contains('menu-open')); });
         nav.querySelectorAll('.nav-links a').forEach(function (a) {

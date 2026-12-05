@@ -35,7 +35,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="/index_files/tokens.css">
     <link rel="stylesheet" href="/index_files/home.css">
     <link rel="stylesheet" href="/index_files/course.css">
@@ -43,6 +42,7 @@
 </head>
 
 <body>
+    <a class="skip-link" href="#sadrzaj">Preskoči na sadržaj</a>
 
     <!-- ============ NAVIGACIJA ============ -->
     <nav class="site-nav" id="site-nav">
@@ -53,13 +53,13 @@
             </a>
 
             <button class="nav-burger" id="nav-burger" aria-label="Otvori meni" aria-expanded="false">
-                <i class="fas fa-bars"></i>
+                <i class="ic ic-bars" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-bars"/></svg></i>
             </button>
 
             <div class="nav-links">
                 <a href="/kursevi">Kursevi</a>
                 <div class="nav-dd" id="nav-dd">
-                    <button type="button" aria-expanded="false">Materijali <i class="fas fa-chevron-down"></i></button>
+                    <button type="button" aria-expanded="false">Materijali <i class="ic ic-chevron-down" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-chevron-down"/></svg></i></button>
                     <div class="nav-dd-menu">
                         <a href="/materijali">1. godina</a>
                         <a href="/materijali2">2. godina — ISIT</a>
@@ -73,33 +73,32 @@
 
             <div class="nav-actions">
                 <a href="/login" id="authBtn" class="btn btn-ghost">
-                    <i class="fas fa-user"></i> <span id="authBtnText">Prijavi se</span>
+                    <i class="ic ic-user" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-user"/></svg></i> <span id="authBtnText">Prijavi se</span>
                 </a>
             </div>
         </div>
     </nav>
 
-    <main>
+    <main id="sadrzaj" tabindex="-1">
         <!-- ============ HERO ============ -->
         <header class="hero">
             <div class="wrap hero-grid">
                 <div>
-                    <div class="eyebrow">Upiši FON na budžet</div>
                     <h1>Prijemni iz matematike,<br><span class="grad-text">od nule do najtežih zadataka.</span></h1>
                     <p class="hero-lead">
                         <b>427 zadataka</b> rešenih korak po korak kroz <b>više od 64 sata</b> video materijala — sve oblasti koje
-                        dolaze na prijemnom za FON, sa rešenim prijemnim rokovima. Spremaš se svojim tempom, iz svoje sobe.
+                        dolaze na prijemnom za FON, sa rešenim prijemnim rokovima. Spremaš se svojim tempom, iz svoje sobe, za upis na budžet.
                     </p>
 
                     <div class="owned-banner" id="owned-banner" hidden>
-                        <i class="fas fa-circle-check"></i>
+                        <i class="ic ic-circle-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-circle-check"/></svg></i>
                         <span>Već imaš ovaj kurs.</span>
-                        <a href="/prijemni-player/" data-id="prijemni">Nastavi gledanje <i class="fas fa-arrow-right"></i></a>
+                        <a href="/prijemni-player/" data-id="prijemni">Nastavi gledanje <i class="ic ic-arrow-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right"/></svg></i></a>
                     </div>
 
                     <div class="hero-ctas" id="hero-ctas">
                         <a href="#cena" class="btn btn-primary">Kupi kurs</a>
-                        <a href="/prijemni-free-player/" class="btn btn-ghost"><i class="fas fa-play"></i> Gledaj besplatnu lekciju</a>
+                        <a href="/prijemni-free-player/" class="btn btn-ghost"><i class="ic ic-play" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-play"/></svg></i> Gledaj besplatnu lekciju</a>
                     </div>
 
                     <div class="lecturer-row">
@@ -109,7 +108,7 @@
                             <span>Master matematičar, Matematički fakultet</span>
                         </div>
                         <a href="https://www.youtube.com/@matiszasve" target="_blank" rel="noopener" class="yt-link">
-                            <i class="fab fa-youtube"></i> @matiszasve
+                            <i class="ic ic-youtube" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-youtube"/></svg></i> @matiszasve
                         </a>
                     </div>
                 </div>
@@ -141,7 +140,6 @@
         <section class="section">
             <div class="wrap strategy">
                 <div class="reveal">
-                    <div class="eyebrow">Strategija za upis</div>
                     <h2 class="h2">Prijemni nosi 60 od 100 poena. Tu se upisuje budžet.</h2>
                 </div>
                 <div class="strategy-body reveal">
@@ -154,9 +152,9 @@
                         koji donose sigurne poene, do onih najtežih zbog kojih većina odustaje.
                     </p>
                     <ul class="checks">
-                        <li><i class="fas fa-check"></i> Cake i prečice za zadatke na zaokruživanje</li>
-                        <li><i class="fas fa-check"></i> Fokus na tipovima zadataka koji padaju na FON-u</li>
-                        <li><i class="fas fa-check"></i> Detaljna izrada i analiza prošlih prijemnih rokova</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Cake i prečice za zadatke na zaokruživanje</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Fokus na tipovima zadataka koji padaju na FON-u</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Detaljna izrada i analiza prošlih prijemnih rokova</li>
                     </ul>
                 </div>
             </div>
@@ -173,7 +171,7 @@
                     <li><span>01</span>Algebarski izrazi</li>
                     <li><span>02</span>Brojevni izrazi</li>
                     <li><span>03</span>Proporcionalnost</li>
-                    <li class="is-free"><span>04</span>Kompleksni brojevi <a href="/prijemni-free-player/" class="free-tag"><i class="fas fa-play"></i> Besplatno</a></li>
+                    <li class="is-free"><span>04</span>Kompleksni brojevi <a href="/prijemni-free-player/" class="free-tag"><i class="ic ic-play" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-play"/></svg></i> Besplatno</a></li>
                     <li><span>05</span>Funkcije</li>
                     <li><span>06</span>Polinomi</li>
                     <li><span>07</span>Kvadratne jednačine, nejednačine i Vijetove formule</li>
@@ -200,20 +198,20 @@
                     <h2>Ceo kurs</h2>
                     <div class="price">15.000 <small>RSD</small></div>
                     <p class="price-sub">Jednokratna uplata. Kompletna priprema za upis na FON na jednom mestu.</p>
-                    <p class="price-value"><i class="fas fa-calculator" aria-hidden="true"></i> Manje od <b>250 RSD po satu</b> videa, oko <b>35 RSD po rešenom zadatku</b>.</p>
+                    <p class="price-value"><i class="ic ic-calculator" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-calculator"/></svg></i> Manje od <b>250 RSD po satu</b> videa, oko <b>35 RSD po rešenom zadatku</b>.</p>
                     <ul class="checks">
-                        <li><i class="fas fa-check"></i> 427 rešenih zadataka i 64h 32min videa iz svih 18 oblasti sa prijemnog</li>
-                        <li><i class="fas fa-check"></i> Detaljno rešeni probni i pravi prijemni</li>
-                        <li><i class="fas fa-check"></i> Neograničen pristup do prijemnog ispita</li>
-                        <li><i class="fas fa-check"></i> Gledaš sa telefona ili laptopa (do 2 uređaja)</li>
-                        <li><i class="fas fa-check"></i> Napredak se čuva — označavaš završene lekcije</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> 427 rešenih zadataka i 64h 32min videa iz svih 18 oblasti sa prijemnog</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Detaljno rešeni probni i pravi prijemni</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Neograničen pristup do prijemnog ispita</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Gledaš sa telefona ili laptopa (do 2 uređaja)</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Napredak se čuva — označavaš završene lekcije</li>
                     </ul>
                     <button type="button" class="btn btn-primary btn-block" data-pay data-image="/images/uplatnica-15000.png" data-label="Kurs za prijemni — 15.000 RSD" data-wa="Kupio/la sam kurs za prijemni ispit iz matematike">
-                        <i class="fas fa-receipt"></i> Prikaži podatke za uplatu
+                        <i class="ic ic-receipt" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-receipt"/></svg></i> Prikaži podatke za uplatu
                     </button>
-                    <a href="/prijemni-free-player/" class="price-alt">ili prvo pogledaj besplatnu lekciju <i class="fas fa-arrow-right"></i></a>
+                    <a href="/prijemni-free-player/" class="price-alt">ili prvo pogledaj besplatnu lekciju <i class="ic ic-arrow-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right"/></svg></i></a>
                     <div class="ref-box" data-ref-box>
-                        <p class="ref-ok" role="status" hidden><i class="fas fa-gift" aria-hidden="true"></i> Kod <b></b><span></span></p>
+                        <p class="ref-ok" role="status" hidden><i class="ic ic-gift" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-gift"/></svg></i> Kod <b></b><span></span></p>
                         <details class="ref-enter">
                             <summary>Imaš kod preporuke?</summary>
                             <form class="ref-form" novalidate>
@@ -257,8 +255,8 @@
                     <h2 class="h2">Pitanja o kursu</h2>
                     <p>Nešto nije jasno? Javi se direktno.</p>
                     <div class="contact-lines">
-                        <a href="https://wa.me/381659752402" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> 065 975 2402</a>
-                        <a href="mailto:pomocnafonu@gmail.com"><i class="far fa-envelope"></i> pomocnafonu@gmail.com</a>
+                        <a href="https://wa.me/381659752402" target="_blank" rel="noopener"><i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i> 065 975 2402</a>
+                        <a href="mailto:pomocnafonu@gmail.com"><i class="ic ic-envelope" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-envelope"/></svg></i> pomocnafonu@gmail.com</a>
                     </div>
                 </div>
                 <div class="faq-list reveal">
@@ -296,7 +294,7 @@
                 <h2 class="h2">Prijemni ne čeka. <span class="grad-text">Počni dok imaš vremena.</span></h2>
                 <p>Pogledaj besplatnu lekciju i vidi da li ti ovakav način učenja odgovara.</p>
                 <div class="hero-ctas">
-                    <a href="/prijemni-free-player/" class="btn btn-primary"><i class="fas fa-play"></i> Gledaj besplatno</a>
+                    <a href="/prijemni-free-player/" class="btn btn-primary"><i class="ic ic-play" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-play"/></svg></i> Gledaj besplatno</a>
                     <a href="#cena" class="btn btn-ghost">Kupi kurs</a>
                 </div>
             </div>
@@ -339,13 +337,13 @@
     <!-- ============ MODAL ZA UPLATU ============ -->
     <div class="pay-modal" id="pay-modal" role="dialog" aria-modal="true" aria-labelledby="pay-title" hidden>
         <div class="pay-box">
-            <button type="button" class="pay-close" id="pay-close" aria-label="Zatvori"><i class="fas fa-xmark"></i></button>
+            <button type="button" class="pay-close" id="pay-close" aria-label="Zatvori"><i class="ic ic-xmark" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-xmark"/></svg></i></button>
             <h2 id="pay-title">Podaci za uplatu</h2>
             <p class="pay-sub" id="pay-sub">Kurs za prijemni — 15.000 RSD</p>
             <img src="/images/uplatnica-15000.png" alt="Uplatnica — Kurs za prijemni, 15.000 RSD" class="pay-img" id="pay-img">
             <p>Nakon uplate pošalji screenshot online uplate ili sliku uplatnice, uz mejl svog naloga, na WhatsApp:</p>
             <a href="https://wa.me/381659752402?text=Kupio/la%20sam%20kurs%20za%20prijemni%20ispit%20iz%20matematike" target="_blank" rel="noopener" class="btn btn-wa" id="pay-wa">
-                <i class="fab fa-whatsapp"></i> +381 65 975 24 02
+                <i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i> +381 65 975 24 02
             </a>
         </div>
     </div>

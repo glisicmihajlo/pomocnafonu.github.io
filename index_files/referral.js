@@ -112,7 +112,7 @@
             var note = document.createElement('p');
             note.id = 'ref-hero';
             note.className = 'ref-hero';
-            note.innerHTML = '<i class="fas fa-gift" aria-hidden="true"></i> <span>Imaš kod preporuke <b></b>: kurs je <b>' +
+            note.innerHTML = '<i class="ic ic-gift" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-gift"/></svg></i> <span>Imaš kod preporuke <b></b>: kurs je <b>' +
                 fmt(REF_PRICE) + ' RSD</b> umesto ' + fmt(REGULAR) + ' RSD.</span>';
             note.querySelector('b').textContent = c;
             ctas.insertAdjacentElement('beforebegin', note);

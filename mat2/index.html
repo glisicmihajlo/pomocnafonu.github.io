@@ -35,13 +35,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="/index_files/tokens.css">
     <link rel="stylesheet" href="/index_files/home.css">
     <link rel="stylesheet" href="/index_files/course.css">
 </head>
 
 <body>
+    <a class="skip-link" href="#sadrzaj">Preskoči na sadržaj</a>
 
     <!-- ============ NAVIGACIJA ============ -->
     <nav class="site-nav" id="site-nav">
@@ -52,13 +52,13 @@
             </a>
 
             <button class="nav-burger" id="nav-burger" aria-label="Otvori meni" aria-expanded="false">
-                <i class="fas fa-bars"></i>
+                <i class="ic ic-bars" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-bars"/></svg></i>
             </button>
 
             <div class="nav-links">
                 <a href="/kursevi" class="is-current">Kursevi</a>
                 <div class="nav-dd" id="nav-dd">
-                    <button type="button" aria-expanded="false">Materijali <i class="fas fa-chevron-down"></i></button>
+                    <button type="button" aria-expanded="false">Materijali <i class="ic ic-chevron-down" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-chevron-down"/></svg></i></button>
                     <div class="nav-dd-menu">
                         <a href="/materijali">1. godina</a>
                         <a href="/materijali2">2. godina — ISIT</a>
@@ -72,20 +72,20 @@
 
             <div class="nav-actions">
                 <a href="/login" id="authBtn" class="btn btn-ghost">
-                    <i class="fas fa-user"></i> <span id="authBtnText">Prijavi se</span>
+                    <i class="ic ic-user" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-user"/></svg></i> <span id="authBtnText">Prijavi se</span>
                 </a>
             </div>
         </div>
     </nav>
 
-    <main>
+    <main id="sadrzaj" tabindex="-1">
         <!-- ============ HERO ============ -->
         <header class="hero">
             <div class="wrap hero-grid">
                 <div>
                     <nav class="crumbs" aria-label="Putanja">
-                        <a href="/kursevi">Kursevi</a><i class="fas fa-chevron-right"></i>
-                        <a href="/kursevi#y1">1. godina</a><i class="fas fa-chevron-right"></i>
+                        <a href="/kursevi">Kursevi</a><i class="ic ic-chevron-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-chevron-right"/></svg></i>
+                        <a href="/kursevi#y1">1. godina</a><i class="ic ic-chevron-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-chevron-right"/></svg></i>
                         <span>Matematika 2</span>
                     </nav>
                     <h1>Matematika 2, <span class="grad-text">od parcijalnih izvoda do dvojnih integrala.</span></h1>
@@ -94,15 +94,15 @@
                     </p>
 
                     <div class="owned-banner" id="owned-banner" hidden>
-                        <i class="fas fa-circle-check"></i>
+                        <i class="ic ic-circle-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-circle-check"/></svg></i>
                         <span>Već imaš ovaj kurs.</span>
-                        <a href="/mat2-klk1-player/" data-id="mat2-klk1">1. kolokvijum <i class="fas fa-arrow-right"></i></a>
-                        <a href="/mat2-klk2-player/" data-id="mat2-klk2">2. kolokvijum <i class="fas fa-arrow-right"></i></a>
+                        <a href="/mat2-klk1-player/" data-id="mat2-klk1">1. kolokvijum <i class="ic ic-arrow-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right"/></svg></i></a>
+                        <a href="/mat2-klk2-player/" data-id="mat2-klk2">2. kolokvijum <i class="ic ic-arrow-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right"/></svg></i></a>
                     </div>
 
                     <div class="hero-ctas" id="hero-ctas">
                         <a href="#cena" class="btn btn-primary">Pogledaj cene</a>
-                        <a href="/mat2-free-player/" class="btn btn-ghost"><i class="fas fa-play"></i> Besplatno: Parcijalni izvodi</a>
+                        <a href="/mat2-free-player/" class="btn btn-ghost"><i class="ic ic-play" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-play"/></svg></i> Besplatno: Parcijalni izvodi</a>
                     </div>
 
                     <div class="lecturer-row">
@@ -112,7 +112,7 @@
                             <span>Master matematičar, Matematički fakultet</span>
                         </div>
                         <a href="https://www.youtube.com/@matiszasve" target="_blank" rel="noopener" class="yt-link">
-                            <i class="fab fa-youtube"></i> @matiszasve
+                            <i class="ic ic-youtube" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-youtube"/></svg></i> @matiszasve
                         </a>
                     </div>
                 </div>
@@ -131,7 +131,7 @@
                     <div class="exam-plus">+</div>
                     <div class="exam-block">
                         <div class="exam-tag">Usmeni · 50% ocene</div>
-                        <div class="exam-items"><span><i class="far fa-calendar"></i> Samo u ispitnom roku</span></div>
+                        <div class="exam-items"><span><i class="ic ic-calendar" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-calendar"/></svg></i> Samo u ispitnom roku</span></div>
                     </div>
                     <p class="exam-note">Kurs pokriva pismeni deo — oba kolokvijuma.</p>
                 </aside>
@@ -142,16 +142,15 @@
         <section class="section">
             <div class="wrap strategy">
                 <div class="reveal">
-                    <div class="eyebrow">Način polaganja</div>
                     <h2 class="h2">Pismeni i usmeni, svaki nosi pola ocene.</h2>
                 </div>
                 <div class="strategy-body reveal">
                     <p>Postoje dva dela ispita — pismeni i usmeni, oba nose po 50% ukupne ocene. Pismeni deo se može položiti u toku semestra preko dva uslovljena kolokvijuma, ili u ispitnom roku, dok se usmeni polaže isključivo u roku.</p>
                     <p><b>Usmeni</b> je teži i može se podeliti na dva dela. Najbolje je učiti iz knjige, a može i iz skripte, s tim što skripta sadrži nekoliko grešaka na koje moraš da obratiš pažnju.</p>
                     <ul class="checks">
-                        <li><i class="fas fa-check"></i> Uvodne lekcije za svaku oblast</li>
-                        <li><i class="fas fa-check"></i> Video objašnjenja rokova sa prethodnih godina</li>
-                        <li><i class="fas fa-check"></i> Besplatne skripte za usmeni u <a href="/materijali#matematika-2" class="inline-link">materijalima za 1. godinu</a></li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Uvodne lekcije za svaku oblast</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Video objašnjenja rokova sa prethodnih godina</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Besplatne skripte za usmeni u <a href="/materijali#matematika-2" class="inline-link">materijalima za 1. godinu</a></li>
                     </ul>
                 </div>
             </div>
@@ -169,7 +168,7 @@
                     <div class="program-col">
                         <div class="program-col-head"><h3>1. kolokvijum</h3></div>
                         <div class="topic-chips">
-                            <a href="/mat2-free-player/" class="topic-chip is-free">Parcijalni izvodi <span><i class="fas fa-play"></i> Besplatno</span></a>
+                            <a href="/mat2-free-player/" class="topic-chip is-free">Parcijalni izvodi <span><i class="ic ic-play" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-play"/></svg></i> Besplatno</span></a>
                             <span class="topic-chip">Totalni diferencijal</span>
                             <span class="topic-chip">Izvod implicitne funkcije</span>
                             <span class="topic-chip">Izvodi i diferencijali višeg reda</span>
@@ -177,7 +176,7 @@
                             <span class="topic-chip">Lokalni ekstremumi</span>
                             <span class="topic-chip">Uslovni ekstremumi</span>
                             <span class="topic-chip">Najveća i najmanja vrednost</span>
-                            <span class="topic-chip is-rokovi"><i class="fas fa-list-check"></i> Rešeni rokovi</span>
+                            <span class="topic-chip is-rokovi"><i class="ic ic-list-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-list-check"/></svg></i> Rešeni rokovi</span>
                         </div>
                     </div>
                     <div class="program-col">
@@ -191,7 +190,7 @@
                             <span class="topic-chip">Određeni integral</span>
                             <span class="topic-chip">Površina, dužina luka, zapremina</span>
                             <span class="topic-chip">Dvojni integral</span>
-                            <span class="topic-chip is-rokovi"><i class="fas fa-list-check"></i> Rešeni rokovi</span>
+                            <span class="topic-chip is-rokovi"><i class="ic ic-list-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-list-check"/></svg></i> Rešeni rokovi</span>
                         </div>
                     </div>
                 </div>
@@ -213,8 +212,8 @@
                         <div class="price">2.200 <small>RSD</small></div>
                         <p class="price-sub">Uvodne lekcije i video objašnjenja rokova za svaku oblast.</p>
                         <ul class="checks">
-                            <li><i class="fas fa-check"></i> Sve oblasti 1. kolokvijuma</li>
-                            <li><i class="fas fa-check"></i> Rešeni rokovi sa prethodnih godina</li>
+                            <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Sve oblasti 1. kolokvijuma</li>
+                            <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Rešeni rokovi sa prethodnih godina</li>
                         </ul>
                         <button type="button" class="btn btn-ghost" data-pay data-image="/images/uplatnica-2200.png" data-label="Matematika 2 — 1. kolokvijum · 2.200 RSD" data-wa="Kupio/la sam Matematiku 2 - prvi kolokvijum">Kupi 1. kolokvijum</button>
                     </div>
@@ -226,9 +225,9 @@
                         <span class="save">Uštediš 600 RSD</span>
                         <p class="price-sub">Sve na jednom mestu — uvodne lekcije i rokovi za ceo pismeni.</p>
                         <ul class="checks">
-                            <li><i class="fas fa-check"></i> Oba kolokvijuma</li>
-                            <li><i class="fas fa-check"></i> Uvodne lekcije za sve oblasti</li>
-                            <li><i class="fas fa-check"></i> Rešeni rokovi</li>
+                            <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Oba kolokvijuma</li>
+                            <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Uvodne lekcije za sve oblasti</li>
+                            <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Rešeni rokovi</li>
                         </ul>
                         <button type="button" class="btn btn-primary" data-pay data-image="/images/uplatnica-3800.png" data-label="Matematika 2 — pismeni · 3.800 RSD" data-wa="Kupio/la sam Matematiku 2 - pismeni">Kupi pismeni</button>
                     </div>
@@ -239,8 +238,8 @@
                         <div class="price">2.200 <small>RSD</small></div>
                         <p class="price-sub">Uvodne lekcije i video objašnjenja rokova za svaku oblast.</p>
                         <ul class="checks">
-                            <li><i class="fas fa-check"></i> Sve oblasti 2. kolokvijuma</li>
-                            <li><i class="fas fa-check"></i> Rešeni rokovi sa prethodnih godina</li>
+                            <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Sve oblasti 2. kolokvijuma</li>
+                            <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Rešeni rokovi sa prethodnih godina</li>
                         </ul>
                         <button type="button" class="btn btn-ghost" data-pay data-image="/images/uplatnica-2200.png" data-label="Matematika 2 — 2. kolokvijum · 2.200 RSD" data-wa="Kupio/la sam Matematiku 2 - drugi kolokvijum">Kupi 2. kolokvijum</button>
                     </div>
@@ -265,8 +264,8 @@
                     <h2 class="h2">Pitanja o kursu</h2>
                     <p>Nešto nije jasno? Javi se direktno.</p>
                     <div class="contact-lines">
-                        <a href="https://wa.me/381659752402" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> 065 975 2402</a>
-                        <a href="mailto:pomocnafonu@gmail.com"><i class="far fa-envelope"></i> pomocnafonu@gmail.com</a>
+                        <a href="https://wa.me/381659752402" target="_blank" rel="noopener"><i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i> 065 975 2402</a>
+                        <a href="mailto:pomocnafonu@gmail.com"><i class="ic ic-envelope" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-envelope"/></svg></i> pomocnafonu@gmail.com</a>
                     </div>
                 </div>
                 <div class="faq-list reveal">
@@ -300,7 +299,7 @@
                 <h2 class="h2">Kreni od parcijalnih izvoda. <span class="grad-text">Besplatno je.</span></h2>
                 <p>Pogledaj prvu oblast i rešene rokove i vidi da li ti ovakav način učenja odgovara.</p>
                 <div class="hero-ctas">
-                    <a href="/mat2-free-player/" class="btn btn-primary"><i class="fas fa-play"></i> Gledaj besplatno</a>
+                    <a href="/mat2-free-player/" class="btn btn-primary"><i class="ic ic-play" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-play"/></svg></i> Gledaj besplatno</a>
                     <a href="#cena" class="btn btn-ghost">Pogledaj cene</a>
                 </div>
             </div>
@@ -343,13 +342,13 @@
     <!-- ============ MODAL ZA UPLATU ============ -->
     <div class="pay-modal" id="pay-modal" role="dialog" aria-modal="true" aria-labelledby="pay-title" hidden>
         <div class="pay-box">
-            <button type="button" class="pay-close" id="pay-close" aria-label="Zatvori"><i class="fas fa-xmark"></i></button>
+            <button type="button" class="pay-close" id="pay-close" aria-label="Zatvori"><i class="ic ic-xmark" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-xmark"/></svg></i></button>
             <h2 id="pay-title">Podaci za uplatu</h2>
             <p class="pay-sub" id="pay-sub">Matematika 2</p>
             <img src="/images/uplatnica-3800.png" alt="Uplatnica" class="pay-img" id="pay-img">
             <p>Nakon uplate pošalji screenshot online uplate ili sliku uplatnice, uz mejl svog naloga, na WhatsApp:</p>
             <a href="https://wa.me/381659752402" target="_blank" rel="noopener" class="btn btn-wa" id="pay-wa">
-                <i class="fab fa-whatsapp"></i> +381 65 975 24 02
+                <i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i> +381 65 975 24 02
             </a>
         </div>
     </div>

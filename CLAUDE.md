@@ -80,11 +80,17 @@ Sekcije: `--section` (96px desktop, 64px telefon). Za izuzetke koristi klase `.p
 **Dugmad:** `.btn-primary` (gradijent, tamni tekst, `--shadow-cta`), `.btn-ghost` (ivica), tekstualni link (`--amber`).
 Visina 48px (44px u navigaciji). Hover je pomeraj nagore -2px, pritisak `scale(0.98)`, fokus je ćilibar prsten 2px.
 
+**Ikonice:** SVG sprite `index_files/icons.svg` (Font Awesome Free 6.4.0, bez CDN-a). Oznaka:
+`<i class="ic ic-ime" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-ime"/></svg></i>`;
+boja je `currentColor`, veličina `1em` (pravila u `tokens.css`). Nova ikonica se dodaje kao `<symbol id="i-ime">` u sprite
+(samo Free ikonice; Pro, npr. `arrow-up-right`, ne postoje, pa se crtaju same). Ne vraćaj Font Awesome CSS.
+
 **Pristupačnost i dodir**
 - Sve klikabilno je najmanje 44×44px (`--tap`).
 - `:focus-visible` uvek vidljiv; meniji se zatvaraju na Escape i kad fokus izađe iz njih (`site.js`).
 - `.reveal` animacije važe samo uz klasu `.js` na `<html>` (inline skript u `<head>`), pa je bez JS-a sadržaj vidljiv.
 - Ikonice bez teksta imaju `aria-label`; dekorativne imaju `aria-hidden="true"`.
+- Svaka stranica ima „Preskoči na sadržaj” (`.skip-link` → `<main id="sadrzaj" tabindex="-1">`).
 
 **Responzivnost:** prelomne tačke 1040px (tablet) i 720px (telefon); za plejere 992px i 600px.
 Proveri na 375, 768 i 1440px: bez horizontalnog skrola.

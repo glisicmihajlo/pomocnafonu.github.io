@@ -48,12 +48,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="/index_files/tokens.css">
     <link rel="stylesheet" href="/index_files/home.css">
 </head>
 
 <body>
+    <a class="skip-link" href="#sadrzaj">Preskoči na sadržaj</a>
 
     <!-- ============ NAVIGACIJA ============ -->
     <nav class="site-nav" id="site-nav">
@@ -64,13 +64,13 @@
             </a>
 
             <button class="nav-burger" id="nav-burger" aria-label="Otvori meni" aria-expanded="false">
-                <i class="fas fa-bars"></i>
+                <i class="ic ic-bars" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-bars"/></svg></i>
             </button>
 
             <div class="nav-links">
                 <a href="/kursevi" class="is-current" aria-current="page">Kursevi</a>
                 <div class="nav-dd" id="nav-dd">
-                    <button type="button" aria-expanded="false">Materijali <i class="fas fa-chevron-down"></i></button>
+                    <button type="button" aria-expanded="false">Materijali <i class="ic ic-chevron-down" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-chevron-down"/></svg></i></button>
                     <div class="nav-dd-menu">
                         <a href="/materijali">1. godina</a>
                         <a href="/materijali2">2. godina — ISIT</a>
@@ -84,17 +84,16 @@
 
             <div class="nav-actions">
                 <a href="/login" id="authBtn" class="btn btn-ghost">
-                    <i class="fas fa-user"></i> <span id="authBtnText">Prijavi se</span>
+                    <i class="ic ic-user" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-user"/></svg></i> <span id="authBtnText">Prijavi se</span>
                 </a>
             </div>
         </div>
     </nav>
 
-    <main>
+    <main id="sadrzaj" tabindex="-1">
         <!-- ============ ZAGLAVLJE ============ -->
         <header class="page-head">
             <div class="wrap">
-                <div class="eyebrow">Svi kursevi</div>
                 <h1>Izaberi predmet.<br><span class="grad-text">Ostalo je na nama.</span></h1>
                 <p class="hero-lead">
                     Video kursevi koji prate gradivo i ispite na FON-u. Za skoro svaki predmet postoji
@@ -108,7 +107,7 @@
                 </div>
 
                 <div class="owned-note" id="owned-note" hidden>
-                    <i class="fas fa-circle-check"></i>
+                    <i class="ic ic-circle-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-circle-check"/></svg></i>
                     <span>Kursevi koje si već kupio su označeni — klikni na zeleni deo da odmah kreneš sa gledanjem.</span>
                 </div>
             </div>
@@ -124,8 +123,8 @@
                         <article class="course">
                             <div class="course-top">
                                 <span class="course-code">OIKT</span>
-                                <span class="owned-badge" hidden><i class="fas fa-check"></i> Kupljeno</span>
-                                <i class="fas fa-arrow-up-right course-arrow"></i>
+                                <span class="owned-badge" hidden><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Kupljeno</span>
+                                <i class="ic ic-arrow-up-right course-arrow" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right"/></svg></i>
                             </div>
                             <h3><a href="/oikt/" class="stretched">Osnovi informaciono-komunikacionih tehnologija</a></h3>
                             <p>Savladaj osnove informaciono-komunikacionih tehnologija kroz praktične zadatke i jasne primere.</p>
@@ -134,16 +133,16 @@
                                 <span data-id="oikt-klk2">2. kolokvijum</span>
                             </div>
                             <div class="course-foot">
-                                <a href="/oikt/">Detalji i cena</a>
-                                <a href="/oikt-free-player/" class="free"><i class="fas fa-play"></i> Besplatna lekcija</a>
+                                <a href="/oikt/" tabindex="-1">Detalji i cena</a>
+                                <a href="/oikt-free-player/" class="free"><i class="ic ic-play" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-play"/></svg></i> Besplatna lekcija</a>
                             </div>
                         </article>
 
                         <article class="course">
                             <div class="course-top">
                                 <span class="course-code">MAT 1</span>
-                                <span class="owned-badge" hidden><i class="fas fa-check"></i> Kupljeno</span>
-                                <i class="fas fa-arrow-up-right course-arrow"></i>
+                                <span class="owned-badge" hidden><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Kupljeno</span>
+                                <i class="ic ic-arrow-up-right course-arrow" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right"/></svg></i>
                             </div>
                             <h3><a href="/mat1/" class="stretched">Matematika 1</a></h3>
                             <p>Ključni matematički koncepti kroz zadatke koji direktno pripremaju za ispit — bez stresa oko najtežih delova gradiva.</p>
@@ -152,16 +151,16 @@
                                 <span data-id="mat1-klk2">2. kolokvijum</span>
                             </div>
                             <div class="course-foot">
-                                <a href="/mat1/">Detalji i cena</a>
-                                <a href="/mat1-free-player/" class="free"><i class="fas fa-play"></i> Besplatna lekcija</a>
+                                <a href="/mat1/" tabindex="-1">Detalji i cena</a>
+                                <a href="/mat1-free-player/" class="free"><i class="ic ic-play" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-play"/></svg></i> Besplatna lekcija</a>
                             </div>
                         </article>
 
                         <article class="course">
                             <div class="course-top">
                                 <span class="course-code">PP</span>
-                                <span class="owned-badge" hidden><i class="fas fa-check"></i> Kupljeno</span>
-                                <i class="fas fa-arrow-up-right course-arrow"></i>
+                                <span class="owned-badge" hidden><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Kupljeno</span>
+                                <i class="ic ic-arrow-up-right course-arrow" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right"/></svg></i>
                             </div>
                             <h3><a href="/pp/" class="stretched">Principi programiranja</a></h3>
                             <p>Nauči da razmišljaš kao programer i očisti ispit uz detaljna video objašnjenja svakog koraka.</p>
@@ -171,16 +170,16 @@
                                 <span data-id="pp-usmeni2">Usmeni — 2. deo</span>
                             </div>
                             <div class="course-foot">
-                                <a href="/pp/">Detalji i cena</a>
-                                <a href="/pp-free-player/" class="free"><i class="fas fa-play"></i> Besplatna lekcija</a>
+                                <a href="/pp/" tabindex="-1">Detalji i cena</a>
+                                <a href="/pp-free-player/" class="free"><i class="ic ic-play" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-play"/></svg></i> Besplatna lekcija</a>
                             </div>
                         </article>
 
                         <article class="course">
                             <div class="course-top">
                                 <span class="course-code">MAT 2</span>
-                                <span class="owned-badge" hidden><i class="fas fa-check"></i> Kupljeno</span>
-                                <i class="fas fa-arrow-up-right course-arrow"></i>
+                                <span class="owned-badge" hidden><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Kupljeno</span>
+                                <i class="ic ic-arrow-up-right course-arrow" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right"/></svg></i>
                             </div>
                             <h3><a href="/mat2/" class="stretched">Matematika 2</a></h3>
                             <p>Najteže oblasti Matematike 2 kroz detaljno rešene zadatke i rokove koji te direktno spremaju za ispit.</p>
@@ -189,8 +188,8 @@
                                 <span data-id="mat2-klk2">2. kolokvijum</span>
                             </div>
                             <div class="course-foot">
-                                <a href="/mat2/">Detalji i cena</a>
-                                <a href="/mat2-free-player/" class="free"><i class="fas fa-play"></i> Besplatna lekcija</a>
+                                <a href="/mat2/" tabindex="-1">Detalji i cena</a>
+                                <a href="/mat2-free-player/" class="free"><i class="ic ic-play" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-play"/></svg></i> Besplatna lekcija</a>
                             </div>
                         </article>
                     </div>
@@ -203,8 +202,8 @@
                         <article class="course">
                             <div class="course-top">
                                 <span class="course-code">P1</span>
-                                <span class="owned-badge" hidden><i class="fas fa-check"></i> Kupljeno</span>
-                                <i class="fas fa-arrow-up-right course-arrow"></i>
+                                <span class="owned-badge" hidden><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Kupljeno</span>
+                                <i class="ic ic-arrow-up-right course-arrow" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right"/></svg></i>
                             </div>
                             <h3><a href="/p1/" class="stretched">Programiranje 1</a></h3>
                             <p>Sveobuhvatna priprema za kolokvijum i ispit iz Java programiranja, sa rešenim najnovijim rokovima u IntelliJ-u.</p>
@@ -213,16 +212,16 @@
                                 <span data-id="p1-ispit">Ispit</span>
                             </div>
                             <div class="course-foot">
-                                <a href="/p1/">Detalji i cena</a>
-                                <a href="/p1-free-player/" class="free"><i class="fas fa-play"></i> Besplatna lekcija</a>
+                                <a href="/p1/" tabindex="-1">Detalji i cena</a>
+                                <a href="/p1-free-player/" class="free"><i class="ic ic-play" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-play"/></svg></i> Besplatna lekcija</a>
                             </div>
                         </article>
 
                         <article class="course">
                             <div class="course-top">
                                 <span class="course-code">AROS</span>
-                                <span class="owned-badge" hidden><i class="fas fa-check"></i> Kupljeno</span>
-                                <i class="fas fa-arrow-up-right course-arrow"></i>
+                                <span class="owned-badge" hidden><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Kupljeno</span>
+                                <i class="ic ic-arrow-up-right course-arrow" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right"/></svg></i>
                             </div>
                             <h3><a href="/aros/" class="stretched">Arhitektura računara i operativni sistemi</a></h3>
                             <p>Sveobuhvatna priprema za kolokvijume i ispit, sa detaljno rešenim zadacima i praktičnim primerima.</p>
@@ -231,16 +230,16 @@
                                 <span data-id="aros-klk2">2. kolokvijum</span>
                             </div>
                             <div class="course-foot">
-                                <a href="/aros/">Detalji i cena</a>
-                                <a href="/aros-free-player/" class="free"><i class="fas fa-play"></i> Besplatna lekcija</a>
+                                <a href="/aros/" tabindex="-1">Detalji i cena</a>
+                                <a href="/aros-free-player/" class="free"><i class="ic ic-play" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-play"/></svg></i> Besplatna lekcija</a>
                             </div>
                         </article>
 
                         <article class="course">
                             <div class="course-top">
                                 <span class="course-code">DMS</span>
-                                <span class="owned-badge" hidden><i class="fas fa-check"></i> Kupljeno</span>
-                                <i class="fas fa-arrow-up-right course-arrow"></i>
+                                <span class="owned-badge" hidden><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Kupljeno</span>
+                                <i class="ic ic-arrow-up-right course-arrow" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right"/></svg></i>
                             </div>
                             <h3><a href="/dms/" class="stretched">Diskretne matematičke strukture</a></h3>
                             <p>Video lekcije za pismeni i usmeni deo, sa detaljno rešenim tipskim zadacima.</p>
@@ -249,7 +248,7 @@
                                 <span data-id="dms-usmeni">Usmeni</span>
                             </div>
                             <div class="course-foot">
-                                <a href="/dms/">Detalji i cena</a>
+                                <a href="/dms/" tabindex="-1">Detalji i cena</a>
                             </div>
                         </article>
                     </div>
@@ -265,8 +264,8 @@
                     <p>Nove lekcije i kursevi stižu redovno. Javi nam koji predmet ti treba — ili pitaj šta je najbolje za tvoj ispitni rok.</p>
                 </div>
                 <div class="help-actions">
-                    <a href="https://wa.me/381659752402" target="_blank" rel="noopener" class="btn btn-primary"><i class="fab fa-whatsapp"></i> 065 975 2402</a>
-                    <a href="mailto:pomocnafonu@gmail.com" class="btn btn-ghost"><i class="far fa-envelope"></i> pomocnafonu@gmail.com</a>
+                    <a href="https://wa.me/381659752402" target="_blank" rel="noopener" class="btn btn-primary"><i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i> 065 975 2402</a>
+                    <a href="mailto:pomocnafonu@gmail.com" class="btn btn-ghost"><i class="ic ic-envelope" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-envelope"/></svg></i> pomocnafonu@gmail.com</a>
                 </div>
             </div>
         </section>
@@ -346,7 +345,7 @@
                 var link = document.createElement('a');
                 link.href = '/' + id + '-player';
                 link.className = 'part-owned';
-                link.innerHTML = '<i class="fas fa-play"></i> ';
+                link.innerHTML = '<i class="ic ic-play" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-play"/></svg></i> ';
                 link.appendChild(document.createTextNode(span.textContent));
                 span.replaceWith(link);
 

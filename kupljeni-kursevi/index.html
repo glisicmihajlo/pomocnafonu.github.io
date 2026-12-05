@@ -32,12 +32,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="/index_files/tokens.css">
     <link rel="stylesheet" href="/index_files/home.css">
 </head>
 
 <body data-require-auth>
+    <a class="skip-link" href="#sadrzaj">Preskoči na sadržaj</a>
 
     <!-- ============ NAVIGACIJA ============ -->
     <nav class="site-nav" id="site-nav">
@@ -48,13 +48,13 @@
             </a>
 
             <button class="nav-burger" id="nav-burger" aria-label="Otvori meni" aria-expanded="false">
-                <i class="fas fa-bars"></i>
+                <i class="ic ic-bars" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-bars"/></svg></i>
             </button>
 
             <div class="nav-links">
                 <a href="/kursevi">Kursevi</a>
                 <div class="nav-dd" id="nav-dd">
-                    <button type="button" aria-expanded="false">Materijali <i class="fas fa-chevron-down"></i></button>
+                    <button type="button" aria-expanded="false">Materijali <i class="ic ic-chevron-down" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-chevron-down"/></svg></i></button>
                     <div class="nav-dd-menu">
                         <a href="/materijali">1. godina</a>
                         <a href="/materijali2">2. godina — ISIT</a>
@@ -68,21 +68,20 @@
 
             <div class="nav-actions">
                 <a href="/login" id="authBtn" class="btn btn-ghost">
-                    <i class="fas fa-arrow-right-from-bracket"></i> <span id="authBtnText">Odjavi se</span>
+                    <i class="ic ic-arrow-right-from-bracket" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right-from-bracket"/></svg></i> <span id="authBtnText">Odjavi se</span>
                 </a>
             </div>
         </div>
     </nav>
 
-    <main>
+    <main id="sadrzaj" tabindex="-1">
         <!-- ============ ZAGLAVLJE ============ -->
         <header class="page-head">
             <div class="wrap">
-                <div class="eyebrow">Moj nalog</div>
                 <h1>Tvoji kursevi</h1>
                 <div class="account-line">
-                    <span class="account-chip" id="account-email"><i class="fas fa-user"></i> <span>Učitavanje naloga…</span></span>
-                    <span class="account-chip muted"><i class="fas fa-laptop"></i> Najviše 2 uređaja po nalogu</span>
+                    <span class="account-chip" id="account-email"><i class="ic ic-user" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-user"/></svg></i> <span>Učitavanje naloga…</span></span>
+                    <span class="account-chip muted"><i class="ic ic-laptop" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-laptop"/></svg></i> Najviše 2 uređaja po nalogu</span>
                 </div>
             </div>
         </header>
@@ -90,9 +89,9 @@
         <!-- ============ PREPORUKA ============ -->
         <div class="wrap">
             <aside class="ref-strip" aria-label="Preporuči kurs za prijemni">
-                <span class="ref-strip-ico" aria-hidden="true"><i class="fas fa-gift"></i></span>
+                <span class="ref-strip-ico" aria-hidden="true"><i class="ic ic-gift" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-gift"/></svg></i></span>
                 <p><b>Neko koga znaš upisuje FON?</b> <span class="ref-strip-long">Pošalji mu kurs za prijemni: on dobija 3.000 RSD popusta, a ti zarađuješ 2.000 RSD.</span><span class="ref-strip-short">Ti zarađuješ 2.000 RSD.</span></p>
-                <a href="/preporuka" class="btn btn-primary">Uzmi svoj link <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                <a href="/preporuka" class="btn btn-primary">Uzmi svoj link <i class="ic ic-arrow-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right"/></svg></i></a>
             </aside>
         </div>
 
@@ -111,21 +110,21 @@
 
                 <!-- Nema kurseva -->
                 <div class="empty-state" id="empty" hidden>
-                    <div class="empty-icon"><i class="fas fa-box-open"></i></div>
+                    <div class="empty-icon"><i class="ic ic-box-open" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-box-open"/></svg></i></div>
                     <h2>Još nemaš kupljenih kurseva</h2>
                     <p>
                         Izaberi predmet, uplati preko uplatnice ili online i pošalji potvrdu na WhatsApp
                         <b>065 975 2402</b>. Kurs se pojavljuje ovde čim aktiviramo pristup.
                     </p>
                     <div class="hero-ctas">
-                        <a href="/kursevi" class="btn btn-primary">Pogledaj kurseve <i class="fas fa-arrow-right"></i></a>
-                        <a href="https://wa.me/381659752402" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fab fa-whatsapp"></i> Pošalji potvrdu uplate</a>
+                        <a href="/kursevi" class="btn btn-primary">Pogledaj kurseve <i class="ic ic-arrow-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right"/></svg></i></a>
+                        <a href="https://wa.me/381659752402" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i> Pošalji potvrdu uplate</a>
                     </div>
                 </div>
 
                 <!-- Greška -->
                 <div class="empty-state" id="error" hidden>
-                    <div class="empty-icon"><i class="fas fa-triangle-exclamation"></i></div>
+                    <div class="empty-icon"><i class="ic ic-triangle-exclamation" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-triangle-exclamation"/></svg></i></div>
                     <h2>Nismo uspeli da učitamo tvoj nalog</h2>
                     <p>Osveži stranicu. Ako se problem ponovi, javi nam se na pomocnafonu@gmail.com.</p>
                 </div>
@@ -151,8 +150,8 @@
                     <p>Pristup se aktivira ručno, nakon provere uplate. Ako kurs i dalje ne vidiš ovde, pošalji nam poruku sa mejlom kojim si se registrovao.</p>
                 </div>
                 <div class="help-actions">
-                    <a href="https://wa.me/381659752402" target="_blank" rel="noopener" class="btn btn-primary"><i class="fab fa-whatsapp"></i> 065 975 2402</a>
-                    <a href="mailto:pomocnafonu@gmail.com" class="btn btn-ghost"><i class="far fa-envelope"></i> pomocnafonu@gmail.com</a>
+                    <a href="https://wa.me/381659752402" target="_blank" rel="noopener" class="btn btn-primary"><i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i> 065 975 2402</a>
+                    <a href="mailto:pomocnafonu@gmail.com" class="btn btn-ghost"><i class="ic ic-envelope" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-envelope"/></svg></i> pomocnafonu@gmail.com</a>
                 </div>
             </div>
         </section>
@@ -248,8 +247,7 @@
 
                 var top = el("div", "course-top");
                 top.appendChild(el("span", "course-code", c.code));
-                var arrow = el("i", "fas fa-arrow-up-right course-arrow");
-                top.appendChild(arrow);
+                top.insertAdjacentHTML("beforeend", '<i class="ic ic-arrow-up-right course-arrow" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right"/></svg></i>');
                 card.appendChild(top);
 
                 card.appendChild(el("h3", null, c.name));
@@ -258,16 +256,16 @@
                 var foot = el("div", "owned-foot");
                 var stat = el("span", "owned-stat");
                 if (done > 0) {
-                    stat.innerHTML = '<i class="fas fa-check-circle"></i> ';
+                    stat.innerHTML = '<i class="ic ic-circle-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-circle-check"/></svg></i> ';
                     stat.appendChild(document.createTextNode(done + " " + lessonsWord(done)));
                 } else {
                     stat.classList.add("is-new");
-                    stat.innerHTML = '<i class="far fa-circle"></i> Još nisi počeo';
+                    stat.innerHTML = '<i class="ic ic-circle" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-circle"/></svg></i> Još nisi počeo';
                 }
                 foot.appendChild(stat);
 
                 var go = el("span", "owned-go");
-                go.innerHTML = (done > 0 ? "Nastavi" : "Počni") + ' <i class="fas fa-play"></i>';
+                go.innerHTML = (done > 0 ? "Nastavi" : "Počni") + ' <i class="ic ic-play" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-play"/></svg></i>';
                 foot.appendChild(go);
                 card.appendChild(foot);
 
@@ -306,7 +304,7 @@
                         more.forEach(function (s) {
                             var a = el("a", "material");
                             a.href = s.href;
-                            a.innerHTML = '<span class="material-icon"><i class="fas fa-book-open"></i></span><div><b></b><span></span></div><i class="fas fa-arrow-right"></i>';
+                            a.innerHTML = '<span class="material-icon"><i class="ic ic-book-open" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-book-open"/></svg></i></span><div><b></b><span></span></div><i class="ic ic-arrow-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right"/></svg></i>';
                             a.querySelector("b").textContent = s.name;
                             a.querySelector("div span").textContent = s.sub;
                             moreList.appendChild(a);

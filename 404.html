@@ -29,7 +29,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <link rel="stylesheet" href="/index_files/tokens.css">
     <style>
@@ -157,19 +156,20 @@
 </head>
 
 <body>
+    <a class="skip-link" href="#sadrzaj">Preskoči na sadržaj</a>
     <header>
         <a href="/" class="logo" aria-label="Pomoć na fonu — početna"><img src="/images/pomoc-na-fonu-znak.svg" alt="" width="34" height="34"><span>Pomoć na <span class="brand-accent">fonu</span></span></a>
     </header>
 
-    <main>
+    <main id="sadrzaj" tabindex="-1">
         <div>
             <p class="code" aria-hidden="true">404</p>
             <h1>Stranica nije pronađena</h1>
             <p class="sub">Stranica koju tražiš ne postoji ili je premeštena. Proveri adresu ili se vrati na početnu.</p>
 
             <div class="actions">
-                <a href="/" class="btn btn-primary"><i class="fas fa-house"></i> Početna</a>
-                <a href="/kursevi/" class="btn btn-ghost"><i class="fas fa-book-open"></i> Kursevi</a>
+                <a href="/" class="btn btn-primary"><i class="ic ic-house" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-house"/></svg></i> Početna</a>
+                <a href="/kursevi/" class="btn btn-ghost"><i class="ic ic-book-open" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-book-open"/></svg></i> Kursevi</a>
             </div>
 
             <p class="help">Misliš da je greška? Javi nam se na

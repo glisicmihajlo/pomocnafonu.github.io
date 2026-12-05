@@ -35,13 +35,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="/index_files/tokens.css">
     <link rel="stylesheet" href="/index_files/home.css">
     <link rel="stylesheet" href="/index_files/course.css">
 </head>
 
 <body>
+    <a class="skip-link" href="#sadrzaj">Preskoči na sadržaj</a>
 
     <!-- ============ NAVIGACIJA ============ -->
     <nav class="site-nav" id="site-nav">
@@ -52,13 +52,13 @@
             </a>
 
             <button class="nav-burger" id="nav-burger" aria-label="Otvori meni" aria-expanded="false">
-                <i class="fas fa-bars"></i>
+                <i class="ic ic-bars" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-bars"/></svg></i>
             </button>
 
             <div class="nav-links">
                 <a href="/kursevi" class="is-current">Kursevi</a>
                 <div class="nav-dd" id="nav-dd">
-                    <button type="button" aria-expanded="false">Materijali <i class="fas fa-chevron-down"></i></button>
+                    <button type="button" aria-expanded="false">Materijali <i class="ic ic-chevron-down" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-chevron-down"/></svg></i></button>
                     <div class="nav-dd-menu">
                         <a href="/materijali">1. godina</a>
                         <a href="/materijali2">2. godina — ISIT</a>
@@ -72,20 +72,20 @@
 
             <div class="nav-actions">
                 <a href="/login" id="authBtn" class="btn btn-ghost">
-                    <i class="fas fa-user"></i> <span id="authBtnText">Prijavi se</span>
+                    <i class="ic ic-user" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-user"/></svg></i> <span id="authBtnText">Prijavi se</span>
                 </a>
             </div>
         </div>
     </nav>
 
-    <main>
+    <main id="sadrzaj" tabindex="-1">
         <!-- ============ HERO ============ -->
         <header class="hero">
             <div class="wrap hero-grid">
                 <div>
                     <nav class="crumbs" aria-label="Putanja">
-                        <a href="/kursevi">Kursevi</a><i class="fas fa-chevron-right"></i>
-                        <a href="/kursevi#y2">2. godina</a><i class="fas fa-chevron-right"></i>
+                        <a href="/kursevi">Kursevi</a><i class="ic ic-chevron-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-chevron-right"/></svg></i>
+                        <a href="/kursevi#y2">2. godina</a><i class="ic ic-chevron-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-chevron-right"/></svg></i>
                         <span>DMS</span>
                     </nav>
                     <h1>DMS, <span class="grad-text">od iskaznog računa do automata.</span></h1>
@@ -94,10 +94,10 @@
                     </p>
 
                     <div class="owned-banner" id="owned-banner" hidden>
-                        <i class="fas fa-circle-check"></i>
+                        <i class="ic ic-circle-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-circle-check"/></svg></i>
                         <span>Već imaš ovaj kurs.</span>
-                        <a href="/dms-pismeni-player/" data-id="dms-pismeni">Pismeni <i class="fas fa-arrow-right"></i></a>
-                        <a href="/dms-usmeni-player/" data-id="dms-usmeni">Usmeni <i class="fas fa-arrow-right"></i></a>
+                        <a href="/dms-pismeni-player/" data-id="dms-pismeni">Pismeni <i class="ic ic-arrow-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right"/></svg></i></a>
+                        <a href="/dms-usmeni-player/" data-id="dms-usmeni">Usmeni <i class="ic ic-arrow-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right"/></svg></i></a>
                     </div>
 
                     <div class="hero-ctas" id="hero-ctas">
@@ -120,7 +120,7 @@
                     <div class="exam-plus">+</div>
                     <div class="exam-block">
                         <div class="exam-tag">Usmeni deo</div>
-                        <div class="exam-items"><span><i class="far fa-comments"></i> Teorija i pitanja</span></div>
+                        <div class="exam-items"><span><i class="ic ic-comments" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-comments"/></svg></i> Teorija i pitanja</span></div>
                     </div>
                     <p class="exam-note">Kurs pokriva oba dela — pismeni i usmeni.</p>
                 </aside>
@@ -131,16 +131,15 @@
         <section class="section">
             <div class="wrap strategy">
                 <div class="reveal">
-                    <div class="eyebrow">Način polaganja</div>
                     <h2 class="h2">Kako bez stresa do desetke iz DMS-a?</h2>
                 </div>
                 <div class="strategy-body reveal">
                     <p>Ispit iz Diskretnih matematičkih struktura polaže se kroz pismeni deo (koji možeš položiti preko dva kolokvijuma tokom semestra) i usmeni deo ispita.</p>
                     <p>Kroz kurs pokrivamo teoriju, tipski rešene zadatke sa pismenog dela i detaljno objašnjene rokove sa prethodnih ispitnih rokova.</p>
                     <ul class="checks">
-                        <li><i class="fas fa-check"></i> Priprema za 1. i 2. kolokvijum ili integralni pismeni</li>
-                        <li><i class="fas fa-check"></i> Prelazak teorije i pitanja za usmeni</li>
-                        <li><i class="fas fa-check"></i> Uz usmeni deo dobijaš skriptu sa rešenim rokovima</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Priprema za 1. i 2. kolokvijum ili integralni pismeni</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Prelazak teorije i pitanja za usmeni</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Uz usmeni deo dobijaš skriptu sa rešenim rokovima</li>
                     </ul>
                 </div>
             </div>
@@ -165,7 +164,7 @@
                             <span class="topic-chip">Grafovi</span>
                             <span class="topic-chip">Stabla</span>
                             <span class="topic-chip">Automati</span>
-                            <span class="topic-chip is-rokovi"><i class="fas fa-list-check"></i> Rokovi sa pismenog</span>
+                            <span class="topic-chip is-rokovi"><i class="ic ic-list-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-list-check"/></svg></i> Rokovi sa pismenog</span>
                         </div>
                     </div>
                     <div class="program-col">
@@ -178,7 +177,7 @@
                             <span class="topic-chip">Grafovi</span>
                             <span class="topic-chip">Stabla</span>
                             <span class="topic-chip">Automati</span>
-                            <span class="topic-chip is-rokovi"><i class="fas fa-list-check"></i> Rokovi sa usmenog</span>
+                            <span class="topic-chip is-rokovi"><i class="ic ic-list-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-list-check"/></svg></i> Rokovi sa usmenog</span>
                         </div>
                     </div>
                 </div>
@@ -200,8 +199,8 @@
                         <div class="price">2.000 <small>RSD</small></div>
                         <p class="price-sub">Sve za pismeni deo.</p>
                         <ul class="checks">
-                            <li><i class="fas fa-check"></i> Video lekcije za 1. i 2. kolokvijum</li>
-                            <li><i class="fas fa-check"></i> Rešeni rokovi sa objašnjenjima</li>
+                            <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Video lekcije za 1. i 2. kolokvijum</li>
+                            <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Rešeni rokovi sa objašnjenjima</li>
                         </ul>
                         <button type="button" class="btn btn-ghost" data-pay data-image="/images/uplatnica-2000.png" data-label="DMS — pismeni · 2.000 RSD" data-wa="Kupio/la sam DMS - pismeni">Kupi pismeni</button>
                     </div>
@@ -213,9 +212,9 @@
                         <span class="save">Uštediš 700 RSD</span>
                         <p class="price-sub">Kompletna priprema za ceo ispit — pismeni + usmeni.</p>
                         <ul class="checks">
-                            <li><i class="fas fa-check"></i> Sve iz pismenog dela i rokovi</li>
-                            <li><i class="fas fa-check"></i> Kompletan usmeni deo</li>
-                            <li><i class="fas fa-check"></i> Skripta sa rešenim rokovima</li>
+                            <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Sve iz pismenog dela i rokovi</li>
+                            <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Kompletan usmeni deo</li>
+                            <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Skripta sa rešenim rokovima</li>
                         </ul>
                         <button type="button" class="btn btn-primary" data-pay data-image="/images/uplatnica-3800.png" data-label="DMS — komplet · 3.800 RSD" data-wa="Kupio/la sam DMS - komplet">Kupi komplet</button>
                     </div>
@@ -226,8 +225,8 @@
                         <div class="price">2.500 <small>RSD</small></div>
                         <p class="price-sub">Sve za usmeni deo.</p>
                         <ul class="checks">
-                            <li><i class="fas fa-check"></i> Video lekcije za usmeni</li>
-                            <li><i class="fas fa-check"></i> Skripta sa rešenim rokovima + objašnjenja</li>
+                            <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Video lekcije za usmeni</li>
+                            <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Skripta sa rešenim rokovima + objašnjenja</li>
                         </ul>
                         <button type="button" class="btn btn-ghost" data-pay data-image="/images/uplatnica-2500.png" data-label="DMS — usmeni · 2.500 RSD" data-wa="Kupio/la sam DMS - usmeni">Kupi usmeni</button>
                     </div>
@@ -252,8 +251,8 @@
                     <h2 class="h2">Pitanja o kursu</h2>
                     <p>Nešto nije jasno? Javi se direktno.</p>
                     <div class="contact-lines">
-                        <a href="https://wa.me/381659752402" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> 065 975 2402</a>
-                        <a href="mailto:pomocnafonu@gmail.com"><i class="far fa-envelope"></i> pomocnafonu@gmail.com</a>
+                        <a href="https://wa.me/381659752402" target="_blank" rel="noopener"><i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i> 065 975 2402</a>
+                        <a href="mailto:pomocnafonu@gmail.com"><i class="ic ic-envelope" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-envelope"/></svg></i> pomocnafonu@gmail.com</a>
                     </div>
                 </div>
                 <div class="faq-list reveal">
@@ -288,7 +287,7 @@
                 <p>Izaberi paket koji ti treba i počni sa pripremom već danas.</p>
                 <div class="hero-ctas">
                     <a href="#cena" class="btn btn-primary">Pogledaj cene</a>
-                    <a href="https://wa.me/381659752402" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fab fa-whatsapp"></i> Postavi pitanje</a>
+                    <a href="https://wa.me/381659752402" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i> Postavi pitanje</a>
                 </div>
             </div>
         </section>
@@ -330,13 +329,13 @@
     <!-- ============ MODAL ZA UPLATU ============ -->
     <div class="pay-modal" id="pay-modal" role="dialog" aria-modal="true" aria-labelledby="pay-title" hidden>
         <div class="pay-box">
-            <button type="button" class="pay-close" id="pay-close" aria-label="Zatvori"><i class="fas fa-xmark"></i></button>
+            <button type="button" class="pay-close" id="pay-close" aria-label="Zatvori"><i class="ic ic-xmark" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-xmark"/></svg></i></button>
             <h2 id="pay-title">Podaci za uplatu</h2>
             <p class="pay-sub" id="pay-sub">DMS</p>
             <img src="/images/uplatnica-3800.png" alt="Uplatnica" class="pay-img" id="pay-img">
             <p>Nakon uplate pošalji screenshot online uplate ili sliku uplatnice, uz mejl svog naloga, na WhatsApp:</p>
             <a href="https://wa.me/381659752402" target="_blank" rel="noopener" class="btn btn-wa" id="pay-wa">
-                <i class="fab fa-whatsapp"></i> +381 65 975 24 02
+                <i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i> +381 65 975 24 02
             </a>
         </div>
     </div>

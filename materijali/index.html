@@ -42,13 +42,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="/index_files/tokens.css">
     <link rel="stylesheet" href="/index_files/home.css">
     <link rel="stylesheet" href="/index_files/materijali.css">
 </head>
 
 <body>
+    <a class="skip-link" href="#sadrzaj">Preskoči na sadržaj</a>
 
     <!-- ============ NAVIGACIJA ============ -->
     <nav class="site-nav" id="site-nav">
@@ -59,13 +59,13 @@
             </a>
 
             <button class="nav-burger" id="nav-burger" aria-label="Otvori meni" aria-expanded="false">
-                <i class="fas fa-bars"></i>
+                <i class="ic ic-bars" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-bars"/></svg></i>
             </button>
 
             <div class="nav-links">
                 <a href="/kursevi">Kursevi</a>
                 <div class="nav-dd" id="nav-dd">
-                    <button type="button" aria-expanded="false" class="is-current">Materijali <i class="fas fa-chevron-down"></i></button>
+                    <button type="button" aria-expanded="false" class="is-current">Materijali <i class="ic ic-chevron-down" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-chevron-down"/></svg></i></button>
                     <div class="nav-dd-menu">
                         <a href="/materijali">1. godina</a>
                         <a href="/materijali2">2. godina — ISIT</a>
@@ -79,17 +79,16 @@
 
             <div class="nav-actions">
                 <a href="/login" id="authBtn" class="btn btn-ghost">
-                    <i class="fas fa-user"></i> <span id="authBtnText">Prijavi se</span>
+                    <i class="ic ic-user" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-user"/></svg></i> <span id="authBtnText">Prijavi se</span>
                 </a>
             </div>
         </div>
     </nav>
 
-    <main>
+    <main id="sadrzaj" tabindex="-1">
         <!-- ============ ZAGLAVLJE ============ -->
         <header class="page-head">
             <div class="wrap">
-                <div class="eyebrow">Besplatni materijali · 1. godina</div>
                 <h1>Materijali za prvu godinu</h1>
                 <p class="hero-lead">
                     Rokovi, skripte, ispitna pitanja i knjige — sve na jednom mestu, besplatno.
@@ -103,9 +102,9 @@
 
                 <div class="mat-highlights">
                     <a href="https://drive.google.com/file/d/139t4LZ-9tOxuDHiy4X_QUFWLqQs4lS_Y/view?usp=sharing" target="_blank" rel="noopener" class="mat-hl">
-                        <span class="material-icon"><i class="fas fa-compass"></i></span>
+                        <span class="material-icon"><i class="ic ic-compass" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-compass"/></svg></i></span>
                         <div><small>Informacije za brucoše</small><b>Kako položiti svaki predmet</b></div>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
+                        <i class="ic ic-arrow-up-right-from-square" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i>
                     </a>
                 </div>
             </div>
@@ -114,9 +113,9 @@
         <!-- ============ PREPORUKA ============ -->
         <div class="wrap">
             <aside class="ref-strip" aria-label="Preporuči kurs za prijemni">
-                <span class="ref-strip-ico" aria-hidden="true"><i class="fas fa-gift"></i></span>
+                <span class="ref-strip-ico" aria-hidden="true"><i class="ic ic-gift" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-gift"/></svg></i></span>
                 <p><b>Neko koga znaš upisuje FON?</b> <span class="ref-strip-long">Pošalji mu kurs za prijemni: on dobija 3.000 RSD popusta, a ti zarađuješ 2.000 RSD.</span><span class="ref-strip-short">Ti zarađuješ 2.000 RSD.</span></p>
-                <a href="/preporuka" class="btn btn-primary">Uzmi svoj link <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                <a href="/preporuka" class="btn btn-primary">Uzmi svoj link <i class="ic ic-arrow-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right"/></svg></i></a>
             </aside>
         </div>
 
@@ -132,17 +131,17 @@
                             <h3>Matematika 1</h3>
                         </header>
                         <a href="/mat1/" class="subject-course">
-                            <span class="subject-course-ico" aria-hidden="true"><i class="fas fa-play"></i></span>
+                            <span class="subject-course-ico" aria-hidden="true"><i class="ic ic-play" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-play"/></svg></i></span>
                             <span class="subject-course-text"><b>Video kurs iz Matematike 1</b></span>
-                            <span class="subject-course-cta" aria-hidden="true">Pogledaj kurs <i class="fas fa-arrow-right"></i></span>
+                            <span class="subject-course-cta" aria-hidden="true">Pogledaj kurs <i class="ic ic-arrow-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right"/></svg></i></span>
                         </a>
                         <div class="files">
-                            <a href="https://drive.google.com/drive/folders/1-pNIU7zuGHQzajK6CjOlcawOxy1xh844?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-folder"></i><span>Rokovi</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1L_zIrXLwSCwI2vwQ8zkNMq__FeZtm9ed/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Pisana skripta za usmeni - prvi deo</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1_YeZPjQrhm7HaB-BzAZJ1ADrLTY9hck2/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Pisana skripta za usmeni - drugi deo</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1wHhWe_kiXrZtA-YREALT0claNc0L30wh/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Skripta za usmeni u pdf-u (ima sitnih grešaka)</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1701LCeaU5GrdMHOGiWmja7gnw2olQq8v/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Ispitna pitanja</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1ZZP9H5VvaOdBA2QDzPTIw_IHHt6v_AdQ/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Verovatnoća pitanja na usmenom</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
+                            <a href="https://drive.google.com/drive/folders/1-pNIU7zuGHQzajK6CjOlcawOxy1xh844?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-folder" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-folder"/></svg></i><span>Rokovi</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1L_zIrXLwSCwI2vwQ8zkNMq__FeZtm9ed/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Pisana skripta za usmeni - prvi deo</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1_YeZPjQrhm7HaB-BzAZJ1ADrLTY9hck2/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Pisana skripta za usmeni - drugi deo</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1wHhWe_kiXrZtA-YREALT0claNc0L30wh/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Skripta za usmeni u pdf-u (ima sitnih grešaka)</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1701LCeaU5GrdMHOGiWmja7gnw2olQq8v/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Ispitna pitanja</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1ZZP9H5VvaOdBA2QDzPTIw_IHHt6v_AdQ/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Verovatnoća pitanja na usmenom</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
                         </div>
                     </section>
 
@@ -151,19 +150,19 @@
                             <h3>OIKT</h3>
                         </header>
                         <a href="/oikt/" class="subject-course">
-                            <span class="subject-course-ico" aria-hidden="true"><i class="fas fa-play"></i></span>
+                            <span class="subject-course-ico" aria-hidden="true"><i class="ic ic-play" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-play"/></svg></i></span>
                             <span class="subject-course-text"><b>Video kurs iz OIKT-a</b></span>
-                            <span class="subject-course-cta" aria-hidden="true">Pogledaj kurs <i class="fas fa-arrow-right"></i></span>
+                            <span class="subject-course-cta" aria-hidden="true">Pogledaj kurs <i class="ic ic-arrow-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right"/></svg></i></span>
                         </a>
                         <div class="files">
-                            <a href="https://drive.google.com/drive/folders/1vt1qU87iy9i4CTeplgsePj4WdWs9f0zb?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-folder"></i><span>Word, Excel, Powerpoint - rokovi</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1Kv0do8iiOAyQT2Z76zd6v38-0DUTBicf/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Prvi klk - teorija</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1gBiEBIP7xInhQCotChZhmPk_CboKnfRs/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Prvi klk - zadaci</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/drive/folders/1eRDE62Lg2HVWrshPSyyLyM3dfxval5Uz?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-folder"></i><span>Prvi klk - rokovi</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1JZORL9WgAhiA79AjNKJcQXsPG1EYdA_R/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Drugi klk - teorija</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1iW8eakq_54SlyZI5mXEguRnJF_Y0nGJA/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Drugi klk - zadaci</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/drive/folders/10VmJJzkQahOtMIWgfX-X5DoHmkS6DczJ?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-folder"></i><span>Drugi klk - rokovi</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/drive/folders/1n7eziQK4DeOBaIKDAlMU_ytgSgN89p-z?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-folder"></i><span>Rokovi</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
+                            <a href="https://drive.google.com/drive/folders/1vt1qU87iy9i4CTeplgsePj4WdWs9f0zb?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-folder" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-folder"/></svg></i><span>Word, Excel, Powerpoint - rokovi</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1Kv0do8iiOAyQT2Z76zd6v38-0DUTBicf/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Prvi klk - teorija</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1gBiEBIP7xInhQCotChZhmPk_CboKnfRs/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Prvi klk - zadaci</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/drive/folders/1eRDE62Lg2HVWrshPSyyLyM3dfxval5Uz?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-folder" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-folder"/></svg></i><span>Prvi klk - rokovi</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1JZORL9WgAhiA79AjNKJcQXsPG1EYdA_R/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Drugi klk - teorija</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1iW8eakq_54SlyZI5mXEguRnJF_Y0nGJA/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Drugi klk - zadaci</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/drive/folders/10VmJJzkQahOtMIWgfX-X5DoHmkS6DczJ?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-folder" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-folder"/></svg></i><span>Drugi klk - rokovi</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/drive/folders/1n7eziQK4DeOBaIKDAlMU_ytgSgN89p-z?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-folder" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-folder"/></svg></i><span>Rokovi</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
                         </div>
                     </section>
 
@@ -172,10 +171,10 @@
                             <h3>EPOS</h3>
                         </header>
                         <div class="files">
-                            <a href="https://drive.google.com/file/d/1U1afBZGbHbNHorC3dXVYUxOP_-2ERoiK/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>HTML skripta</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1EaDLW0yIZo8blYRz5Yx7SNl92csU6jen/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>CSS skripta</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/drive/folders/1zOTZEMiS7sEVsX8jZv1ydy23rsdNVay0?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-folder"></i><span>Test sa vežbi - rokovi</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1UT00zZ6HmJrZKJxhbgMOyf2JTbj_Sr95/view?usp=drive_link" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Udžbenik</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
+                            <a href="https://drive.google.com/file/d/1U1afBZGbHbNHorC3dXVYUxOP_-2ERoiK/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>HTML skripta</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1EaDLW0yIZo8blYRz5Yx7SNl92csU6jen/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>CSS skripta</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/drive/folders/1zOTZEMiS7sEVsX8jZv1ydy23rsdNVay0?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-folder" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-folder"/></svg></i><span>Test sa vežbi - rokovi</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1UT00zZ6HmJrZKJxhbgMOyf2JTbj_Sr95/view?usp=drive_link" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Udžbenik</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
                         </div>
                     </section>
 
@@ -184,13 +183,13 @@
                             <h3>Ekonomija</h3>
                         </header>
                         <div class="files">
-                            <a href="https://drive.google.com/drive/folders/15pf6088Uw1jlkfjpyrvM44s1aVnP9qWe?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-folder"></i><span>Vežbe</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1PV7HZtQ_ya1nYkDCeENezAM4g556IGxf/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Knjiga u PDF-u</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1eAf5HjcLhPG5nhAT0zHUZjKhdAgm8lbX/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Skripta za ispit</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/14FmxHHEPOw1H4YKKMrWia2mIme3tR0tn/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Bobinator skripta</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1TOpF3MdfOnLfj_YPLKuCky9cf_4QDnIS/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Skripta sa graficima</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/drive/folders/13wGw4W40vKl9p7NU0a_NisGDKcUmYgqG?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-folder"></i><span>Rokovi</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/13K0tfq1N-uX9hR8HvEl1iqN9nyAVchf-/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Ispitna pitanja</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
+                            <a href="https://drive.google.com/drive/folders/15pf6088Uw1jlkfjpyrvM44s1aVnP9qWe?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-folder" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-folder"/></svg></i><span>Vežbe</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1PV7HZtQ_ya1nYkDCeENezAM4g556IGxf/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Knjiga u PDF-u</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1eAf5HjcLhPG5nhAT0zHUZjKhdAgm8lbX/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Skripta za ispit</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/14FmxHHEPOw1H4YKKMrWia2mIme3tR0tn/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Bobinator skripta</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1TOpF3MdfOnLfj_YPLKuCky9cf_4QDnIS/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Skripta sa graficima</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/drive/folders/13wGw4W40vKl9p7NU0a_NisGDKcUmYgqG?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-folder" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-folder"/></svg></i><span>Rokovi</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/13K0tfq1N-uX9hR8HvEl1iqN9nyAVchf-/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Ispitna pitanja</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
                         </div>
                     </section>
 
@@ -199,13 +198,13 @@
                             <h3>Menadžment</h3>
                         </header>
                         <div class="files">
-                            <a href="https://drive.google.com/file/d/10jc0r5x1FtKTlmKXpIl7IMJkrkatgxq-/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Skripta</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1nl0Dq8aimBIltx7IUhdYkvwD55dM7Cj7/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Knjiga u PDF-u</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1nvorNv-IeXaLL0zrhzzwz-qjkcbv9UFm/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Izvučene najbitnije stvari</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1gScs5IwqzRPZ3k22XX8GdZve10MM8rzy/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Pojmovi</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1HP2UpkOQRq5zdV4le0YE2cCLLTHjldGy/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Primer ispita od 30 pitanja</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1NBLVVZsvHIEXL0chucIAnq_9EwbICFlT/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Rešenje ispita od 30 pitanja</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdwyRrOs34iKlpxM1WYG3xUj9K3n6U8dXbcalLwF59IbkpTtg/viewform" target="_blank" rel="noopener" class="file"><i class="far fa-rectangle-list"></i><span>Probni test</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
+                            <a href="https://drive.google.com/file/d/10jc0r5x1FtKTlmKXpIl7IMJkrkatgxq-/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Skripta</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1nl0Dq8aimBIltx7IUhdYkvwD55dM7Cj7/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Knjiga u PDF-u</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1nvorNv-IeXaLL0zrhzzwz-qjkcbv9UFm/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Izvučene najbitnije stvari</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1gScs5IwqzRPZ3k22XX8GdZve10MM8rzy/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Pojmovi</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1HP2UpkOQRq5zdV4le0YE2cCLLTHjldGy/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Primer ispita od 30 pitanja</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1NBLVVZsvHIEXL0chucIAnq_9EwbICFlT/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Rešenje ispita od 30 pitanja</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdwyRrOs34iKlpxM1WYG3xUj9K3n6U8dXbcalLwF59IbkpTtg/viewform" target="_blank" rel="noopener" class="file"><i class="ic ic-rectangle-list" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-rectangle-list"/></svg></i><span>Probni test</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
                         </div>
                     </section>
 
@@ -214,13 +213,13 @@
                             <h3>Engleski jezik</h3>
                         </header>
                         <div class="files">
-                            <a href="https://drive.google.com/drive/folders/15hTAavzIhVQCU-KmHXfKL5VuGwM4i7qc?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-folder"></i><span>Probni kolokvijum</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1VTZ5vCHfrGmP_Tw_8v4KOU6FVtuhurGD/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Skripta za ispit</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1DTFFPrIPnH1PVTPNUmePo5-Zyq06M18S/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Skripta za ispit sa rešenjima</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/drive/folders/1tHYEegl1e20eo60TaxuBHin3YzQkaYM7?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-folder"></i><span>ISIT rokovi</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/drive/folders/1u4uVaAsAXuA9XkO6MKrlyZ_hthByxy6m?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-folder"></i><span>MIO rokovi</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1y27h73hxiNfhCUobAje506jbJpxG7Pal/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>MIO - skripta za prvi kolokvijum</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/drive/folders/1CoG7dRPhQdtYZjuCHT3bGvCY5r5BWyCe?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-folder"></i><span>Stari rokovi</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
+                            <a href="https://drive.google.com/drive/folders/15hTAavzIhVQCU-KmHXfKL5VuGwM4i7qc?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-folder" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-folder"/></svg></i><span>Probni kolokvijum</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1VTZ5vCHfrGmP_Tw_8v4KOU6FVtuhurGD/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Skripta za ispit</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1DTFFPrIPnH1PVTPNUmePo5-Zyq06M18S/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Skripta za ispit sa rešenjima</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/drive/folders/1tHYEegl1e20eo60TaxuBHin3YzQkaYM7?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-folder" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-folder"/></svg></i><span>ISIT rokovi</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/drive/folders/1u4uVaAsAXuA9XkO6MKrlyZ_hthByxy6m?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-folder" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-folder"/></svg></i><span>MIO rokovi</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1y27h73hxiNfhCUobAje506jbJpxG7Pal/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>MIO - skripta za prvi kolokvijum</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/drive/folders/1CoG7dRPhQdtYZjuCHT3bGvCY5r5BWyCe?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-folder" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-folder"/></svg></i><span>Stari rokovi</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
                         </div>
                     </section>
 
@@ -229,16 +228,16 @@
                             <h3>Principi programiranja</h3>
                         </header>
                         <a href="/pp/" class="subject-course">
-                            <span class="subject-course-ico" aria-hidden="true"><i class="fas fa-play"></i></span>
+                            <span class="subject-course-ico" aria-hidden="true"><i class="ic ic-play" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-play"/></svg></i></span>
                             <span class="subject-course-text"><b>Video kurs iz Principa programiranja</b></span>
-                            <span class="subject-course-cta" aria-hidden="true">Pogledaj kurs <i class="fas fa-arrow-right"></i></span>
+                            <span class="subject-course-cta" aria-hidden="true">Pogledaj kurs <i class="ic ic-arrow-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right"/></svg></i></span>
                         </a>
                         <div class="files">
-                            <a href="https://drive.google.com/file/d/1sR4BwDw0U6oGC56QKnAvP9LFZRkPH_BO/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Usmeni - zadaci 1. klk</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1gCfbNkabI-H_wsVeHxx3YIN-aWwjNhvQ/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Usmeni - teorija 1. klk</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1ONnDUQqYCoExQUmalmNJYPQO_hYDy5DL/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Usmeni - zadaci 2. klk</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1W-_mGPKiAFsBzQS78SeD_g8z0TmY1FUJ/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Usmeni - teorija 2. klk</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/drive/folders/1upIcSqpPoydcwfQLHXhMUOt95pfOExYg?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-folder"></i><span>Pismeni - rokovi</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
+                            <a href="https://drive.google.com/file/d/1sR4BwDw0U6oGC56QKnAvP9LFZRkPH_BO/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Usmeni - zadaci 1. klk</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1gCfbNkabI-H_wsVeHxx3YIN-aWwjNhvQ/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Usmeni - teorija 1. klk</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1ONnDUQqYCoExQUmalmNJYPQO_hYDy5DL/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Usmeni - zadaci 2. klk</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1W-_mGPKiAFsBzQS78SeD_g8z0TmY1FUJ/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Usmeni - teorija 2. klk</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/drive/folders/1upIcSqpPoydcwfQLHXhMUOt95pfOExYg?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-folder" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-folder"/></svg></i><span>Pismeni - rokovi</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
                         </div>
                     </section>
 
@@ -247,19 +246,19 @@
                             <h3>Matematika 2</h3>
                         </header>
                         <a href="/mat2/" class="subject-course">
-                            <span class="subject-course-ico" aria-hidden="true"><i class="fas fa-play"></i></span>
+                            <span class="subject-course-ico" aria-hidden="true"><i class="ic ic-play" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-play"/></svg></i></span>
                             <span class="subject-course-text"><b>Video kurs iz Matematike 2</b></span>
-                            <span class="subject-course-cta" aria-hidden="true">Pogledaj kurs <i class="fas fa-arrow-right"></i></span>
+                            <span class="subject-course-cta" aria-hidden="true">Pogledaj kurs <i class="ic ic-arrow-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right"/></svg></i></span>
                         </a>
                         <div class="files">
-                            <a href="https://drive.google.com/drive/folders/1ytBEMfq3RetGoGH11i6AZe5_9BVCePZE?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-folder"></i><span>Rokovi</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1uYsw3NT1RhcUreZNpHBMpioLs1JQ7lrq/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Ispitna pitanja</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1xDsESDMvjBD3nO91gGia6iJF3kXCFUE4/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Usmeni - skripta</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1EimfWEbRr-yFswEzn2X2Bruli0zSusfO/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Usmeni - pisana skripta</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1JbLGM1zXtBlkV7OjHjPeHysJc-qnaG2M/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Knjiga u pdf-u, prvi deo</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1m6UaNgBsPjvRRfJSD0jc8GbhoUreeKCv/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Knjiga u pdf-u, drugi deo</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/17vpSTQwyHYBaJ7z0FUvxWWfztuzELvzD/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Verovatnoća pitanja na usmenom</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1ocRh8M9V8JYQHZyuiQzbsmnIpyFv_yCU/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Usmeni - potpitanja</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
+                            <a href="https://drive.google.com/drive/folders/1ytBEMfq3RetGoGH11i6AZe5_9BVCePZE?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-folder" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-folder"/></svg></i><span>Rokovi</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1uYsw3NT1RhcUreZNpHBMpioLs1JQ7lrq/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Ispitna pitanja</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1xDsESDMvjBD3nO91gGia6iJF3kXCFUE4/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Usmeni - skripta</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1EimfWEbRr-yFswEzn2X2Bruli0zSusfO/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Usmeni - pisana skripta</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1JbLGM1zXtBlkV7OjHjPeHysJc-qnaG2M/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Knjiga u pdf-u, prvi deo</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1m6UaNgBsPjvRRfJSD0jc8GbhoUreeKCv/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Knjiga u pdf-u, drugi deo</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/17vpSTQwyHYBaJ7z0FUvxWWfztuzELvzD/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Verovatnoća pitanja na usmenom</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1ocRh8M9V8JYQHZyuiQzbsmnIpyFv_yCU/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Usmeni - potpitanja</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
                         </div>
                     </section>
 
@@ -268,14 +267,14 @@
                             <h3>UIS</h3>
                         </header>
                         <div class="files">
-                            <a href="https://drive.google.com/drive/folders/14iRHhdFo2ZnW435YY32OeE_9-Sq3K2MJ?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-folder"></i><span>Predispitne - rokovi</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1QB6Lbs5rCB0L__tYa9hm2hThR5Z0tJYX/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Predispitne - PMOV skripta</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/19EGdVMJj6P5uVu4sdRwlQOwDlryscWyC/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Predispitne - SSA skripta</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1Xie5dCB-UX7xUu3Z7pi9QYiWkdoBAJb3/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Skripta za ispit</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1M6hKR0x5pxxoRTnueRuc-UMTKzCV_VSz/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Dodatna pitanja za ispit</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1Wq7iFKxsl-F3bQjv0WnIFXVO8xYmIvt2/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Najčešća pitanja na ispitu</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/17EFbxxzK5Zc_xIOot9XucJdOCQLvLxPo/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Prezentacije</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/13u_WWpCLrLBjzaVThh734ELBRvNtD65i/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Rokovi</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
+                            <a href="https://drive.google.com/drive/folders/14iRHhdFo2ZnW435YY32OeE_9-Sq3K2MJ?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-folder" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-folder"/></svg></i><span>Predispitne - rokovi</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1QB6Lbs5rCB0L__tYa9hm2hThR5Z0tJYX/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Predispitne - PMOV skripta</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/19EGdVMJj6P5uVu4sdRwlQOwDlryscWyC/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Predispitne - SSA skripta</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1Xie5dCB-UX7xUu3Z7pi9QYiWkdoBAJb3/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Skripta za ispit</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1M6hKR0x5pxxoRTnueRuc-UMTKzCV_VSz/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Dodatna pitanja za ispit</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1Wq7iFKxsl-F3bQjv0WnIFXVO8xYmIvt2/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Najčešća pitanja na ispitu</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/17EFbxxzK5Zc_xIOot9XucJdOCQLvLxPo/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Prezentacije</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/13u_WWpCLrLBjzaVThh734ELBRvNtD65i/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Rokovi</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
                         </div>
                     </section>
 
@@ -284,9 +283,9 @@
                             <h3>Inženjering procesa</h3>
                         </header>
                         <div class="files">
-                            <a href="https://drive.google.com/file/d/1mWHdF0vmgKXvwO5xo3l0as7Wq4SugVfG/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Prvi klk - skripta</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1FpzyUEdf-0-jCWv2AxF4eG3-gNiUZHWZ/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Drugi klk - skripta</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1MTwA0w5TDkEBayAVjIMaPwKEJHDNjJns/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Ispit - skripta</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
+                            <a href="https://drive.google.com/file/d/1mWHdF0vmgKXvwO5xo3l0as7Wq4SugVfG/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Prvi klk - skripta</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1FpzyUEdf-0-jCWv2AxF4eG3-gNiUZHWZ/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Drugi klk - skripta</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1MTwA0w5TDkEBayAVjIMaPwKEJHDNjJns/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Ispit - skripta</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
                         </div>
                     </section>
 
@@ -295,11 +294,11 @@
                             <h3>Osnovi organizacije</h3>
                         </header>
                         <div class="files">
-                            <a href="https://drive.google.com/file/d/1lrNUh1_xMQy1iQavnfwcKvPWU_cfFyZz/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Prvi klk - skripta</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1UCjuDFazRsewwvJwXdoJVnGGnqlLMKmx/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Ispit - skripta</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/drive/folders/1ZGb_wNjX-NBucBrd31JXeIBYcp3xl6Uk?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-folder"></i><span>Praktikum</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1w26IsuvRtqEEmq1h6bTMcQMlRKJkjsYX/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Zadaci</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/drive/folders/1fd24Nfr4_YUaFVJyvaT5JS_37io4gAAC?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-folder"></i><span>Rokovi</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
+                            <a href="https://drive.google.com/file/d/1lrNUh1_xMQy1iQavnfwcKvPWU_cfFyZz/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Prvi klk - skripta</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1UCjuDFazRsewwvJwXdoJVnGGnqlLMKmx/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Ispit - skripta</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/drive/folders/1ZGb_wNjX-NBucBrd31JXeIBYcp3xl6Uk?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-folder" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-folder"/></svg></i><span>Praktikum</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1w26IsuvRtqEEmq1h6bTMcQMlRKJkjsYX/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Zadaci</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/drive/folders/1fd24Nfr4_YUaFVJyvaT5JS_37io4gAAC?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-folder" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-folder"/></svg></i><span>Rokovi</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
                         </div>
                     </section>
 
@@ -308,15 +307,15 @@
                             <h3>Psihologija</h3>
                         </header>
                         <div class="files">
-                            <a href="https://drive.google.com/drive/folders/1nTZCe3vyednBuxH7agcAiPJa47S5DtJT?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-folder"></i><span>Probni kolokvijum</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1zbS1KPpFNwftMtr2WJrDpWRi20mw5Ykd/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Priprema za kolokvijum</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/147g3pJHrifZe9TdSJ27gDxh98BaJ6uea/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Rešenja pripreme za kolokvijum</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1IB_F0eri1ZlLhwmw1ihN_psv3fPfHVOu/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Rokovi</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/drive/folders/1gwCE0JnugPjMQQnuUKL0tu2UUZtraUTj?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-folder"></i><span>Pojmovi po azbučnom redosledu</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1om9vkUDhd2xrq5OwFoDot4ynj0grReAY/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Najjače beleške prvi deo</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/14Xjp-EFqjIsHPRWkAMQyhn7b31Pw9NN0/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Najjače beleške drugi deo</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1-fEWr4YNIGw96_-qLS2uUim-GTD7OOBQ/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Skripta za prvi kolokvijum Viki</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1ot25mgs7uftZcfDUZKocHGvoyTrT7byy/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Skripta za drugi kolokvijum Viki</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
+                            <a href="https://drive.google.com/drive/folders/1nTZCe3vyednBuxH7agcAiPJa47S5DtJT?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-folder" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-folder"/></svg></i><span>Probni kolokvijum</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1zbS1KPpFNwftMtr2WJrDpWRi20mw5Ykd/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Priprema za kolokvijum</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/147g3pJHrifZe9TdSJ27gDxh98BaJ6uea/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Rešenja pripreme za kolokvijum</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1IB_F0eri1ZlLhwmw1ihN_psv3fPfHVOu/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Rokovi</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/drive/folders/1gwCE0JnugPjMQQnuUKL0tu2UUZtraUTj?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-folder" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-folder"/></svg></i><span>Pojmovi po azbučnom redosledu</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1om9vkUDhd2xrq5OwFoDot4ynj0grReAY/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Najjače beleške prvi deo</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/14Xjp-EFqjIsHPRWkAMQyhn7b31Pw9NN0/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Najjače beleške drugi deo</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1-fEWr4YNIGw96_-qLS2uUim-GTD7OOBQ/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Skripta za prvi kolokvijum Viki</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1ot25mgs7uftZcfDUZKocHGvoyTrT7byy/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Skripta za drugi kolokvijum Viki</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
                         </div>
                     </section>
 
@@ -325,9 +324,9 @@
                             <h3>Sociologija</h3>
                         </header>
                         <div class="files">
-                            <a href="https://drive.google.com/file/d/1iGuTgWfSxkj7r7_iP3NYQlmlgJubBEpW/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Prvi klk - skripta by Andjela</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1ZFCPgFW1lRwjDYflwZAkm77KA-9GDrHy/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Drugi klk - skripta by Andjela</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
-                            <a href="https://drive.google.com/file/d/1QhPyzIIiwqYwZ5aUo1jh4zX40Jry5wCU/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="far fa-file-lines"></i><span>Skripta - ispitna pitanja</span><i class="fas fa-arrow-up-right-from-square ext"></i></a>
+                            <a href="https://drive.google.com/file/d/1iGuTgWfSxkj7r7_iP3NYQlmlgJubBEpW/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Prvi klk - skripta by Andjela</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1ZFCPgFW1lRwjDYflwZAkm77KA-9GDrHy/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Drugi klk - skripta by Andjela</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
+                            <a href="https://drive.google.com/file/d/1QhPyzIIiwqYwZ5aUo1jh4zX40Jry5wCU/view?usp=sharing" target="_blank" rel="noopener" class="file"><i class="ic ic-file-lines" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-file-lines"/></svg></i><span>Skripta - ispitna pitanja</span><i class="ic ic-arrow-up-right-from-square ext" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i></a>
                         </div>
                     </section>
 
@@ -344,39 +343,39 @@
                 </div>
                 <div class="community reveal">
                     <div class="community-col">
-                        <h3><i class="fab fa-whatsapp"></i> WhatsApp grupe</h3>
+                        <h3><i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i> WhatsApp grupe</h3>
                         <div class="chips">
-                        <a href="https://chat.whatsapp.com/DMqKlXqDpCl1ARLnNUUYBw" target="_blank" rel="noopener" class="chip"><i class="fab fa-whatsapp"></i> General / Sve godine</a>
-                        <a href="https://chat.whatsapp.com/I9joSaYJQ0U28w62JHKsi1" target="_blank" rel="noopener" class="chip"><i class="fab fa-whatsapp"></i> Prva godina</a>
-                        <a href="https://chat.whatsapp.com/H6B3TA8ZdEF0fop6iv2NGD" target="_blank" rel="noopener" class="chip"><i class="fab fa-whatsapp"></i> Druga godina</a>
-                        <a href="https://chat.whatsapp.com/IUZ6HbunXZM01NSUrtd9gk" target="_blank" rel="noopener" class="chip"><i class="fab fa-whatsapp"></i> Treća godina</a>
-                        <a href="https://chat.whatsapp.com/JUHkrUsev5KFuJqNoHWD4u" target="_blank" rel="noopener" class="chip"><i class="fab fa-whatsapp"></i> Četvrta godina</a>
+                        <a href="https://chat.whatsapp.com/DMqKlXqDpCl1ARLnNUUYBw" target="_blank" rel="noopener" class="chip"><i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i> General / Sve godine</a>
+                        <a href="https://chat.whatsapp.com/I9joSaYJQ0U28w62JHKsi1" target="_blank" rel="noopener" class="chip"><i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i> Prva godina</a>
+                        <a href="https://chat.whatsapp.com/H6B3TA8ZdEF0fop6iv2NGD" target="_blank" rel="noopener" class="chip"><i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i> Druga godina</a>
+                        <a href="https://chat.whatsapp.com/IUZ6HbunXZM01NSUrtd9gk" target="_blank" rel="noopener" class="chip"><i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i> Treća godina</a>
+                        <a href="https://chat.whatsapp.com/JUHkrUsev5KFuJqNoHWD4u" target="_blank" rel="noopener" class="chip"><i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i> Četvrta godina</a>
                         </div>
                     </div>
                     <div class="community-col">
-                        <h3><i class="fab fa-telegram"></i> Telegram grupe po predmetima</h3>
+                        <h3><i class="ic ic-telegram" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-telegram"/></svg></i> Telegram grupe po predmetima</h3>
                         <div class="chips">
-                        <a href="https://t.me/+CqFRY0HgEvQ3MTQ0" target="_blank" rel="noopener" class="chip"><i class="fab fa-telegram"></i> Community grupa - sve godine</a>
-                        <a href="https://t.me/+1qqmeomWvwxlYzVk" target="_blank" rel="noopener" class="chip"><i class="fab fa-telegram"></i> Matematika 1</a>
-                        <a href="https://t.me/+pw8DLrly7PI0ODY0" target="_blank" rel="noopener" class="chip"><i class="fab fa-telegram"></i> OIKT</a>
-                        <a href="https://t.me/+63KD-eP7S945N2Q8" target="_blank" rel="noopener" class="chip"><i class="fab fa-telegram"></i> EPOS</a>
-                        <a href="https://t.me/+eDaYC9Gy0WUwNzZk" target="_blank" rel="noopener" class="chip"><i class="fab fa-telegram"></i> Ekonomija</a>
-                        <a href="https://t.me/+oPulZd_Y9lU1OTk0" target="_blank" rel="noopener" class="chip"><i class="fab fa-telegram"></i> Menadžment</a>
-                        <a href="https://t.me/+VUOeB3o7iEVmMmE0" target="_blank" rel="noopener" class="chip"><i class="fab fa-telegram"></i> Engleski jezik</a>
-                        <a href="https://t.me/+LYCcxwi7EzQxY2M0" target="_blank" rel="noopener" class="chip"><i class="fab fa-telegram"></i> Principi programiranja</a>
-                        <a href="https://t.me/+BJTj1teWuV4zNTA0" target="_blank" rel="noopener" class="chip"><i class="fab fa-telegram"></i> Matematika 2</a>
-                        <a href="https://t.me/+RInd6hnVdt9kZTU0" target="_blank" rel="noopener" class="chip"><i class="fab fa-telegram"></i> UIS</a>
-                        <a href="https://t.me/+H58sKqz1IEg1MDU8" target="_blank" rel="noopener" class="chip"><i class="fab fa-telegram"></i> Inženjering procesa</a>
-                        <a href="https://t.me/+_Ec5tbyn3HA2NzA0" target="_blank" rel="noopener" class="chip"><i class="fab fa-telegram"></i> Osnovi organizacije</a>
-                        <a href="https://t.me/+8Zrzh82TjcYyODBk" target="_blank" rel="noopener" class="chip"><i class="fab fa-telegram"></i> Psihologija</a>
-                        <a href="https://t.me/+hnm38HQPgwgxYmQ0" target="_blank" rel="noopener" class="chip"><i class="fab fa-telegram"></i> Sociologija</a>
+                        <a href="https://t.me/+CqFRY0HgEvQ3MTQ0" target="_blank" rel="noopener" class="chip"><i class="ic ic-telegram" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-telegram"/></svg></i> Community grupa - sve godine</a>
+                        <a href="https://t.me/+1qqmeomWvwxlYzVk" target="_blank" rel="noopener" class="chip"><i class="ic ic-telegram" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-telegram"/></svg></i> Matematika 1</a>
+                        <a href="https://t.me/+pw8DLrly7PI0ODY0" target="_blank" rel="noopener" class="chip"><i class="ic ic-telegram" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-telegram"/></svg></i> OIKT</a>
+                        <a href="https://t.me/+63KD-eP7S945N2Q8" target="_blank" rel="noopener" class="chip"><i class="ic ic-telegram" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-telegram"/></svg></i> EPOS</a>
+                        <a href="https://t.me/+eDaYC9Gy0WUwNzZk" target="_blank" rel="noopener" class="chip"><i class="ic ic-telegram" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-telegram"/></svg></i> Ekonomija</a>
+                        <a href="https://t.me/+oPulZd_Y9lU1OTk0" target="_blank" rel="noopener" class="chip"><i class="ic ic-telegram" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-telegram"/></svg></i> Menadžment</a>
+                        <a href="https://t.me/+VUOeB3o7iEVmMmE0" target="_blank" rel="noopener" class="chip"><i class="ic ic-telegram" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-telegram"/></svg></i> Engleski jezik</a>
+                        <a href="https://t.me/+LYCcxwi7EzQxY2M0" target="_blank" rel="noopener" class="chip"><i class="ic ic-telegram" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-telegram"/></svg></i> Principi programiranja</a>
+                        <a href="https://t.me/+BJTj1teWuV4zNTA0" target="_blank" rel="noopener" class="chip"><i class="ic ic-telegram" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-telegram"/></svg></i> Matematika 2</a>
+                        <a href="https://t.me/+RInd6hnVdt9kZTU0" target="_blank" rel="noopener" class="chip"><i class="ic ic-telegram" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-telegram"/></svg></i> UIS</a>
+                        <a href="https://t.me/+H58sKqz1IEg1MDU8" target="_blank" rel="noopener" class="chip"><i class="ic ic-telegram" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-telegram"/></svg></i> Inženjering procesa</a>
+                        <a href="https://t.me/+_Ec5tbyn3HA2NzA0" target="_blank" rel="noopener" class="chip"><i class="ic ic-telegram" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-telegram"/></svg></i> Osnovi organizacije</a>
+                        <a href="https://t.me/+8Zrzh82TjcYyODBk" target="_blank" rel="noopener" class="chip"><i class="ic ic-telegram" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-telegram"/></svg></i> Psihologija</a>
+                        <a href="https://t.me/+hnm38HQPgwgxYmQ0" target="_blank" rel="noopener" class="chip"><i class="ic ic-telegram" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-telegram"/></svg></i> Sociologija</a>
                         </div>
                     </div>
                 </div>
                 <a href="https://www.instagram.com/pomocnafonu" target="_blank" rel="noopener" class="ig-strip reveal">
-                    <i class="fab fa-instagram"></i>
+                    <i class="ic ic-instagram" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-instagram"/></svg></i>
                     <div><b>@pomocnafonu na Instagramu</b><span>Najnovije informacije o rokovima, kursevima i materijalima</span></div>
-                    <i class="fas fa-arrow-up-right-from-square"></i>
+                    <i class="ic ic-arrow-up-right-from-square" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-up-right-from-square"/></svg></i>
                 </a>
             </div>
         </section>
@@ -389,8 +388,8 @@
                     <p>Pošalji nam skriptu, rokove ili beleške i pomozi sledećoj generaciji. Ako ti treba objašnjenje gradiva, pogledaj video kurseve.</p>
                 </div>
                 <div class="help-actions">
-                    <a href="mailto:pomocnafonu@gmail.com" class="btn btn-ghost"><i class="far fa-envelope"></i> Pošalji materijal</a>
-                    <a href="/kursevi" class="btn btn-primary">Video kursevi <i class="fas fa-arrow-right"></i></a>
+                    <a href="mailto:pomocnafonu@gmail.com" class="btn btn-ghost"><i class="ic ic-envelope" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-envelope"/></svg></i> Pošalji materijal</a>
+                    <a href="/kursevi" class="btn btn-primary">Video kursevi <i class="ic ic-arrow-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right"/></svg></i></a>
                 </div>
             </div>
         </section>

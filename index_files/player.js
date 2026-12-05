@@ -19,6 +19,11 @@ import { getFirestore, doc, setDoc, updateDoc } from "https://www.gstatic.com/fi
 import { guardDevice, MAX_DEVICES } from "/index_files/devices.js";
 import { getFunctions, httpsCallable } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-functions.js";
 
+// SVG ikonice iz zajedničkog sprite-a (/index_files/icons.svg)
+const ICONS = "/index_files/icons.svg#i-";
+const icon = (name, cls = "") =>
+    `<i class="ic ic-${name}${cls ? " " + cls : ""}" aria-hidden="true"><svg><use href="${ICONS}${name}"/></svg></i>`;
+
 const firebaseConfig = {
     apiKey: "AIzaSyCacNqpdT5RARz4gvtmwewULR2Xv-tqv6c",
     authDomain: "pomoc-na-fonu.firebaseapp.com",
@@ -130,13 +135,15 @@ export function startPlayer(cfg) {
         else if (!hasVideo(l)) btn.classList.add("soon");
 
         const icon = document.createElement("i");
-        icon.className = "status-icon far fa-circle";
+        icon.className = "status-icon ic";
+        icon.setAttribute("aria-hidden", "true");
+        icon.innerHTML = `<svg><use href="${ICONS}circle"/></svg>`;
         const name = document.createElement("span");
         name.className = "lesson-name";
         name.textContent = l.title;
         btn.append(icon, name);
 
-        if (l.isLocked) btn.insertAdjacentHTML("beforeend", '<i class="fas fa-lock lock-icon"></i>');
+        if (l.isLocked) btn.insertAdjacentHTML("beforeend", icon("lock", "lock-icon"));
         else if (!hasVideo(l)) btn.insertAdjacentHTML("beforeend", '<span class="soon-tag">uskoro</span>');
 
         btn.onclick = () => select(l.idx);
@@ -156,7 +163,7 @@ export function startPlayer(cfg) {
                 const head = document.createElement("button");
                 head.type = "button";
                 head.className = "module-head";
-                head.innerHTML = '<span class="module-check"><i class="fas fa-check"></i></span><span class="module-title"></span><span class="module-count"></span><i class="fas fa-chevron-down chevron"></i>';
+                head.innerHTML = `<span class="module-check">${icon("check")}</span><span class="module-title"></span><span class="module-count"></span>${icon("chevron-down", "chevron")}`;
                 head.querySelector(".module-title").textContent = m.moduleTitle;
                 head.onclick = () => card.classList.toggle("open");
 
@@ -178,8 +185,8 @@ export function startPlayer(cfg) {
             const done = completed.includes(l.id);
             btn.classList.toggle("completed", done);
             btn.classList.toggle("active-lesson", l.idx === current);
-            btn.querySelector(".status-icon").className = "status-icon " +
-                (done ? "fas fa-check-circle" : l.idx === current ? "fas fa-play-circle" : "far fa-circle");
+            btn.querySelector(".status-icon use").setAttribute("href", ICONS +
+                (done ? "circle-check" : l.idx === current ? "circle-play" : "circle"));
         });
 
         if (!isFlat) {
@@ -205,8 +212,8 @@ export function startPlayer(cfg) {
         btnComplete.disabled = !l || l.isLocked;
         btnComplete.classList.toggle("is-done", Boolean(isDone));
         btnComplete.innerHTML = isDone
-            ? '<i class="fas fa-rotate-left"></i> <span>Poništi završetak</span>'
-            : '<i class="fas fa-check"></i> <span>Završi lekciju</span>';
+            ? `${icon("rotate-left")} <span>Poništi završetak</span>`
+            : `${icon("check")} <span>Završi lekciju</span>`;
     }
 
     /* ---------- izbor lekcije ---------- */

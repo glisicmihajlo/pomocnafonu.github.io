@@ -2,41 +2,6 @@
    Pomoć na fonu — početna stranica
    ========================================================= */
 
-/* Font Awesome (ostale stranice) se učitava bez blokiranja prikaza: ikonice unapred
-   zauzimaju svoje mesto, da se tekst ne pomeri kad se učitaju (CLS) */
-i.fas, i.far, i.fab, i.ic {
-    display: inline-block;
-    width: 1em;
-    text-align: center;
-}
-
-/* SVG ikonice (početna): <i class="ic"><svg><use href="#i-…"></svg></i>, sprite je u stranici */
-.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
-i.ic { height: 1em; line-height: 1; font-style: normal; vertical-align: -0.125em; }
-i.ic svg { display: block; width: 1em; height: 1em; margin-inline: auto; fill: currentColor; overflow: visible; }
-
-/* Preskoči na sadržaj: vidljiv tek na fokus tastaturom */
-.skip-link {
-    position: absolute;
-    left: var(--sp-4);
-    top: var(--sp-2);
-    z-index: 100;
-    min-height: var(--tap);
-    display: inline-flex;
-    align-items: center;
-    padding: 0 var(--sp-4);
-    border-radius: var(--r-md);
-    background: var(--grad);
-    color: var(--on-accent);
-    font-weight: 700;
-    transform: translateY(-150%);
-}
-.skip-link:focus-visible { transform: none; }
-main:focus { outline: none; }
-
-/* Bez jedne reči same u poslednjem redu pasusa */
-p { text-wrap: pretty; }
-
 /* Boje, fontovi i razmaci dolaze iz /index_files/tokens.css */
 
 *,
@@ -334,26 +299,6 @@ button { font: inherit; color: inherit; }
     grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
     gap: 56px;
     align-items: center;
-}
-
-.eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--amber);
-    margin-bottom: 22px;
-}
-
-.eyebrow::before {
-    content: "";
-    width: 22px;
-    height: 2px;
-    background: var(--grad);
-    border-radius: 2px;
 }
 
 .hero h1 {
@@ -1095,23 +1040,22 @@ button { font: inherit; color: inherit; }
 
 .faq-list summary::-webkit-details-marker { display: none; }
 
+/* Plus je nacrtan (dve crte), ne slovo „+”: glif u fontu ne stoji tačno u sredini polja */
 .faq-list summary::after {
-    content: "+";
+    content: "";
     flex-shrink: 0;
     width: 28px;
     height: 28px;
-    display: grid;
-    place-items: center;
     border-radius: var(--r-sm);
-    background: var(--amber-soft);
-    font-size: 1.25rem;
-    font-weight: 500;
-    color: var(--amber);
-    line-height: 1;
-    transition: transform var(--dur) var(--ease);
+    background:
+        linear-gradient(var(--amber), var(--amber)) center / 12px 2px no-repeat,
+        linear-gradient(var(--amber), var(--amber)) center / 2px 12px no-repeat,
+        var(--amber-soft);
+    transition: background-size var(--dur) var(--ease);
 }
 
-.faq-list details[open] summary::after { transform: rotate(45deg); }
+/* Otvoreno pitanje: plus postaje minus (uspravna crta se skupi), kvadrat ostaje prav */
+.faq-list details[open] summary::after { background-size: 12px 2px, 2px 0, auto; }
 
 .faq-list details p {
     margin: 0;

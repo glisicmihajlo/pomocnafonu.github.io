@@ -35,7 +35,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="/index_files/tokens.css">
     <link rel="stylesheet" href="/index_files/home.css">
     <link rel="stylesheet" href="/index_files/course.css">
@@ -43,6 +42,7 @@
 </head>
 
 <body>
+    <a class="skip-link" href="#sadrzaj">Preskoči na sadržaj</a>
 
     <!-- ============ NAVIGACIJA ============ -->
     <nav class="site-nav" id="site-nav">
@@ -53,13 +53,13 @@
             </a>
 
             <button class="nav-burger" id="nav-burger" aria-label="Otvori meni" aria-expanded="false">
-                <i class="fas fa-bars"></i>
+                <i class="ic ic-bars" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-bars"/></svg></i>
             </button>
 
             <div class="nav-links">
                 <a href="/kursevi">Kursevi</a>
                 <div class="nav-dd" id="nav-dd">
-                    <button type="button" aria-expanded="false">Materijali <i class="fas fa-chevron-down"></i></button>
+                    <button type="button" aria-expanded="false">Materijali <i class="ic ic-chevron-down" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-chevron-down"/></svg></i></button>
                     <div class="nav-dd-menu">
                         <a href="/materijali">1. godina</a>
                         <a href="/materijali2">2. godina — ISIT</a>
@@ -73,27 +73,26 @@
 
             <div class="nav-actions">
                 <a href="/login" id="authBtn" class="btn btn-ghost">
-                    <i class="fas fa-user"></i> <span id="authBtnText">Prijavi se</span>
+                    <i class="ic ic-user" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-user"/></svg></i> <span id="authBtnText">Prijavi se</span>
                 </a>
             </div>
         </div>
     </nav>
 
-    <main>
+    <main id="sadrzaj" tabindex="-1">
         <!-- ============ HERO ============ -->
         <header class="hero">
             <div class="wrap hero-grid">
                 <div>
-                    <div class="eyebrow">Preporuči i zaradi</div>
                     <h1>Neko koga znaš upisuje FON?<br><span class="grad-text">Zaradi 2.000 RSD.</span></h1>
                     <p class="hero-lead">
                         Pošalji mu svoj link za kurs za prijemni. On dobija <b>3.000 RSD popusta</b>, a ti
                         zarađuješ <b>2.000 RSD</b> za svakog ko kupi. Bez ograničenja.
                     </p>
                     <ul class="ref-pills" aria-label="Ukratko">
-                        <li><i class="fas fa-check" aria-hidden="true"></i> Ne moraš da imaš kupljen kurs</li>
-                        <li><i class="fas fa-check" aria-hidden="true"></i> Kod dobijaš odmah</li>
-                        <li><i class="fas fa-check" aria-hidden="true"></i> Isplata na račun</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Ne moraš da imaš kupljen kurs</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Kod dobijaš odmah</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Isplata na račun</li>
                     </ul>
                 </div>
 
@@ -116,13 +115,13 @@
                         <label for="ref-link" class="ref-label">Tvoj link</label>
                         <div class="ref-link-row">
                             <input type="text" id="ref-link" readonly>
-                            <button type="button" class="btn btn-ghost" id="ref-copy-link"><i class="far fa-copy" aria-hidden="true"></i> Kopiraj</button>
+                            <button type="button" class="btn btn-ghost" id="ref-copy-link"><i class="ic ic-copy" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-copy"/></svg></i> Kopiraj</button>
                         </div>
 
                         <div class="ref-share">
-                            <a href="#" class="btn btn-primary" id="ref-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> Pošalji na WhatsApp</a>
-                            <button type="button" class="btn btn-ghost" id="ref-native" hidden><i class="fas fa-share-nodes" aria-hidden="true"></i> Podeli (Instagram, Viber…)</button>
-                            <button type="button" class="btn btn-ghost" id="ref-copy-msg"><i class="far fa-message" aria-hidden="true"></i> Kopiraj gotovu poruku</button>
+                            <a href="#" class="btn btn-primary" id="ref-wa" target="_blank" rel="noopener"><i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i> Pošalji na WhatsApp</a>
+                            <button type="button" class="btn btn-ghost" id="ref-native" hidden><i class="ic ic-share-nodes" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-share-nodes"/></svg></i> Podeli (Instagram, Viber…)</button>
+                            <button type="button" class="btn btn-ghost" id="ref-copy-msg"><i class="ic ic-message" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-message"/></svg></i> Kopiraj gotovu poruku</button>
                         </div>
                         <p class="ref-status" id="ref-status" role="status" aria-live="polite"></p>
                     </div>
@@ -139,13 +138,13 @@
                 </div>
                 <div class="ref-rewards reveal">
                     <article class="ref-reward">
-                        <span class="ref-reward-ico" aria-hidden="true"><i class="fas fa-user-graduate"></i></span>
+                        <span class="ref-reward-ico" aria-hidden="true"><i class="ic ic-user-graduate" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-user-graduate"/></svg></i></span>
                         <small>Maturant koji kupi</small>
                         <b>−3.000 RSD</b>
                         <p>Kurs za prijemni plaća 12.000 umesto 15.000 RSD.</p>
                     </article>
                     <article class="ref-reward is-you">
-                        <span class="ref-reward-ico" aria-hidden="true"><i class="fas fa-wallet"></i></span>
+                        <span class="ref-reward-ico" aria-hidden="true"><i class="ic ic-wallet" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-wallet"/></svg></i></span>
                         <small>Ti</small>
                         <b>+2.000 RSD</b>
                         <p>U novcu, na tvoj račun, za svakog ko kupi preko tvog koda.</p>
@@ -186,20 +185,19 @@
         <section class="section pt-0">
             <div class="wrap strategy">
                 <div class="reveal">
-                    <div class="eyebrow">Kome da pošalješ</div>
                     <h2 class="h2">Sigurno znaš bar jednog maturanta.</h2>
                 </div>
                 <div class="strategy-body reveal">
                     <ul class="checks">
-                        <li><i class="fas fa-check"></i> Brat, sestra ili rođak koji je u 4. razredu srednje</li>
-                        <li><i class="fas fa-check"></i> Mlađi drugari iz tvoje srednje škole</li>
-                        <li><i class="fas fa-check"></i> Grupa tvog bivšeg odeljenja ili škole</li>
-                        <li><i class="fas fa-check"></i> Đaci kojima držiš časove matematike</li>
-                        <li><i class="fas fa-check"></i> Komšije i porodični prijatelji čije dete upisuje FON</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Brat, sestra ili rođak koji je u 4. razredu srednje</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Mlađi drugari iz tvoje srednje škole</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Grupa tvog bivšeg odeljenja ili škole</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Đaci kojima držiš časove matematike</li>
+                        <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Komšije i porodični prijatelji čije dete upisuje FON</li>
                     </ul>
                     <p>
                         Kurs ima 427 rešenih zadataka i više od 64 sata videa, od nule do najtežih zadataka.
-                        <a href="/prijemni">Pogledaj šta preporučuješ <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                        <a href="/prijemni">Pogledaj šta preporučuješ <i class="ic ic-arrow-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right"/></svg></i></a>
                     </p>
                 </div>
             </div>
@@ -212,8 +210,8 @@
                     <h2 class="h2">Pravila i pitanja</h2>
                     <p>Nešto nije jasno? Javi se direktno.</p>
                     <div class="contact-lines">
-                        <a href="https://wa.me/381659752402" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> 065 975 2402</a>
-                        <a href="mailto:pomocnafonu@gmail.com"><i class="far fa-envelope"></i> pomocnafonu@gmail.com</a>
+                        <a href="https://wa.me/381659752402" target="_blank" rel="noopener"><i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i> 065 975 2402</a>
+                        <a href="mailto:pomocnafonu@gmail.com"><i class="ic ic-envelope" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-envelope"/></svg></i> pomocnafonu@gmail.com</a>
                     </div>
                 </div>
                 <div class="faq-list reveal">

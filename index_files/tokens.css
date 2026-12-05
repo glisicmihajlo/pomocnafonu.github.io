@@ -113,6 +113,10 @@ h1, h2, h3, .h2, .logo, .brand, .brand-logo, .price, .code {
     font-family: var(--font-display);
 }
 
+/* Naslovi ravnomerno prelomljeni; pasusi bez jedne reči same u poslednjem redu */
+h1, h2, h3, .h2 { text-wrap: balance; }
+p { text-wrap: pretty; }
+
 .brand-accent { color: var(--brand-accent); }
 
 /* Ritam sekcija bez inline stilova */
@@ -121,6 +125,43 @@ h1, h2, h3, .h2, .logo, .brand, .brand-logo, .price, .code {
 .pt-7 { padding-top: var(--sp-7) !important; }
 .mt-4 { margin-top: var(--sp-4) !important; }
 .mt-section { margin-top: var(--section) !important; }
+
+/* Ikonice: <i class="ic ic-ime" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-ime"/></svg></i>
+   (Font Awesome Free 6.4.0 kao SVG sprite). Zauzimaju 1em kao font ikonice; boja je currentColor. */
+i.ic {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1;
+    font-style: normal;
+    text-align: center;
+    vertical-align: -0.125em;
+}
+i.ic svg { display: block; width: 1em; height: 1em; margin-inline: auto; fill: currentColor; overflow: visible; }
+
+/* Preskoči na sadržaj: vidljiv tek na fokus tastaturom */
+.skip-link {
+    position: absolute;
+    left: var(--sp-4);
+    top: var(--sp-2);
+    z-index: 1000;
+    min-height: var(--tap);
+    display: inline-flex;
+    align-items: center;
+    padding: 0 var(--sp-4);
+    border-radius: var(--r-md);
+    background: var(--grad);
+    color: var(--on-accent);
+    font-family: var(--font);
+    font-weight: 700;
+    text-decoration: none;
+    transform: translateY(-150%);
+}
+.skip-link:focus-visible { transform: none; outline: 2px solid var(--amber); outline-offset: 3px; }
+#sadrzaj:focus { outline: none; }
+
+/* Placeholder svuda čitljiv (podrazumevani sivi je 4.1:1 na tamnoj pozadini) */
+::placeholder { color: var(--text-3); opacity: 1; }
 
 /* Tekst samo za čitače ekrana */
 .sr-only {

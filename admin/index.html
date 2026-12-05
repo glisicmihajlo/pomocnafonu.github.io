@@ -15,7 +15,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <link rel="stylesheet" href="/index_files/tokens.css">
     <style>
@@ -207,6 +206,7 @@
 </head>
 
 <body>
+    <a class="skip-link" href="#sadrzaj">Preskoči na sadržaj</a>
     <!-- Prijava / provera pristupa -->
     <div class="gate" id="gate">
         <div class="gate-card">
@@ -217,8 +217,8 @@
             <form id="loginForm" hidden novalidate>
                 <h1>Admin prijava</h1>
                 <p>Samo za administratora.</p>
-                <div class="field"><input type="email" id="email" placeholder="Email" autocomplete="email" required></div>
-                <div class="field"><input type="password" id="password" placeholder="Lozinka" autocomplete="current-password" required></div>
+                <div class="field"><label class="sr-only" for="email">Email</label><input type="email" id="email" placeholder="Email" autocomplete="email" required></div>
+                <div class="field"><label class="sr-only" for="password">Lozinka</label><input type="password" id="password" placeholder="Lozinka" autocomplete="current-password" required></div>
                 <button type="submit" class="btn btn-primary" id="loginBtn">Prijavi se</button>
                 <div class="msg is-error" id="loginMsg" hidden></div>
             </form>
@@ -226,7 +226,7 @@
             <div id="denied" hidden>
                 <h1>Nemaš pristup</h1>
                 <p id="deniedText">Ovaj nalog nije administrator.</p>
-                <button class="btn" id="deniedLogout"><i class="fas fa-arrow-right-from-bracket"></i> Odjavi se</button>
+                <button class="btn" id="deniedLogout"><i class="ic ic-arrow-right-from-bracket" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right-from-bracket"/></svg></i> Odjavi se</button>
             </div>
         </div>
     </div>
@@ -237,18 +237,18 @@
             <a href="/" class="logo" aria-label="Pomoć na fonu — početna"><img src="/images/pomoc-na-fonu-znak.svg" alt="" width="34" height="34"><span>Pomoć na <span class="brand-accent">fonu</span></span> <span class="tag">ADMIN</span></a>
             <div class="top-right">
                 <span class="hide-sm" id="adminEmail"></span>
-                <button class="btn btn-sm" id="reloadBtn" title="Osveži"><i class="fas fa-rotate"></i></button>
-                <button class="btn btn-sm" id="logoutBtn"><i class="fas fa-arrow-right-from-bracket"></i> <span class="hide-sm">Odjavi se</span></button>
+                <button class="btn btn-sm" id="reloadBtn" title="Osveži" aria-label="Osveži listu"><i class="ic ic-rotate" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-rotate"/></svg></i></button>
+                <button class="btn btn-sm" id="logoutBtn"><i class="ic ic-arrow-right-from-bracket" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right-from-bracket"/></svg></i> <span class="hide-sm">Odjavi se</span></button>
             </div>
         </header>
 
-        <main class="panel">
+        <main id="sadrzaj" tabindex="-1" class="panel">
             <div class="stats" id="stats"></div>
 
             <div class="toolbar">
                 <div class="search">
-                    <i class="fas fa-magnifying-glass"></i>
-                    <input type="search" id="search" placeholder="Pretraži po emailu ili kodu preporuke..." autocomplete="off">
+                    <i class="ic ic-magnifying-glass" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-magnifying-glass"/></svg></i>
+                    <input type="search" id="search" aria-label="Pretraži po emailu ili kodu preporuke" placeholder="Pretraži po emailu ili kodu preporuke..." autocomplete="off">
                 </div>
                 <select id="courseFilter" aria-label="Filter po kursu"></select>
                 <select id="sortBy" aria-label="Sortiranje">
@@ -284,14 +284,14 @@
                 <h2 id="dEmail"></h2>
                 <div class="muted" id="dSub"></div>
             </div>
-            <button class="icon-btn" id="dClose" aria-label="Zatvori"><i class="fas fa-xmark"></i></button>
+            <button class="icon-btn" id="dClose" aria-label="Zatvori"><i class="ic ic-xmark" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-xmark"/></svg></i></button>
         </div>
 
         <div class="section">
             <h3>Kupljeni kursevi</h3>
             <div id="dCourses"></div>
             <div class="row" style="margin-top:10px">
-                <button class="btn btn-primary" id="dSaveCourses" disabled><i class="fas fa-check"></i> Sačuvaj kurseve</button>
+                <button class="btn btn-primary" id="dSaveCourses" disabled><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Sačuvaj kurseve</button>
                 <span class="muted" id="dCoursesHint"></span>
             </div>
         </div>
@@ -299,16 +299,16 @@
         <div class="section">
             <h3>Uređaji</h3>
             <p id="dDevices"></p>
-            <button class="btn" id="dResetDevices"><i class="fas fa-mobile-screen"></i> Resetuj uređaje</button>
+            <button class="btn" id="dResetDevices"><i class="ic ic-mobile-screen" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-mobile-screen"/></svg></i> Resetuj uređaje</button>
         </div>
 
         <div class="section">
             <h3>Lozinka</h3>
             <p>Napravi link za novu lozinku i pošalji ga korisniku (WhatsApp, email...).</p>
-            <button class="btn" id="dResetLink"><i class="fas fa-key"></i> Napravi link</button>
+            <button class="btn" id="dResetLink"><i class="ic ic-key" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-key"/></svg></i> Napravi link</button>
             <div class="link-box" id="dLinkBox" hidden>
-                <input type="text" id="dLink" readonly>
-                <button class="btn btn-sm" id="dCopyLink"><i class="far fa-copy"></i></button>
+                <input type="text" id="dLink" readonly aria-label="Link za novu lozinku">
+                <button class="btn btn-sm" id="dCopyLink" aria-label="Kopiraj link"><i class="ic ic-copy" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-copy"/></svg></i></button>
             </div>
         </div>
 
@@ -648,7 +648,7 @@
 
             const blockBtn = $("dToggleBlock");
             blockBtn.hidden = Boolean(u.orphan) || u.uid === auth.currentUser?.uid;
-            blockBtn.innerHTML = u.disabled ? '<i class="fas fa-lock-open"></i> Odblokiraj nalog' : '<i class="fas fa-ban"></i> Blokiraj nalog';
+            blockBtn.innerHTML = u.disabled ? '<i class="ic ic-lock-open" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-lock-open"/></svg></i> Odblokiraj nalog' : '<i class="ic ic-ban" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-ban"/></svg></i> Blokiraj nalog';
             $("dResetLink").disabled = Boolean(u.orphan) || !u.email;
         }
 

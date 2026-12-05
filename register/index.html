@@ -24,12 +24,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="/index_files/tokens.css">
     <link rel="stylesheet" href="/index_files/auth.css">
 </head>
 
 <body>
+    <a class="skip-link" href="#sadrzaj">Preskoči na sadržaj</a>
     <div class="auth">
         <aside class="auth-side">
             <a href="/" class="logo" aria-label="Pomoć na fonu — početna"><img src="/images/pomoc-na-fonu-znak.svg" alt="" width="34" height="34"> <span>Pomoć na <span class="brand-accent">fonu</span></span></a>
@@ -37,9 +37,9 @@
             <div class="side-copy">
                 <h2>Napravi nalog. <span class="grad-text">Kurs je na njemu čim ga aktiviramo.</span></h2>
                 <ul class="side-list">
-                    <li><i class="fas fa-check"></i> Registracija traje pola minuta</li>
-                    <li><i class="fas fa-check"></i> Posle uplate kurs se pojavljuje u „Kupljeni kursevi”</li>
-                    <li><i class="fas fa-check"></i> Gledaš sa telefona ili laptopa (do 2 uređaja)</li>
+                    <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Registracija traje pola minuta</li>
+                    <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Posle uplate kurs se pojavljuje u „Kupljeni kursevi”</li>
+                    <li><i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> Gledaš sa telefona ili laptopa (do 2 uređaja)</li>
                 </ul>
             </div>
 
@@ -47,18 +47,18 @@
                 <span class="side-foot-label">Imaš pitanje? Javi nam se</span>
                 <div class="contact-row">
                     <a href="https://wa.me/381659752402" target="_blank" rel="noopener" class="contact is-wa">
-                        <span class="contact-icon"><i class="fab fa-whatsapp"></i></span>
+                        <span class="contact-icon"><i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i></span>
                         <span><small>WhatsApp</small>065 975 2402</span>
                     </a>
                     <a href="mailto:pomocnafonu@gmail.com" class="contact">
-                        <span class="contact-icon"><i class="far fa-envelope"></i></span>
+                        <span class="contact-icon"><i class="ic ic-envelope" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-envelope"/></svg></i></span>
                         <span><small>Email</small>pomocnafonu@gmail.com</span>
                     </a>
                 </div>
             </div>
         </aside>
 
-        <main class="auth-main">
+        <main id="sadrzaj" tabindex="-1" class="auth-main">
             <div class="auth-card">
                 <a href="/" class="logo mobile-logo"><img src="/images/pomoc-na-fonu-znak.svg" alt="" width="34" height="34"> <span>Pomoć na <span class="brand-accent">fonu</span></span></a>
 
@@ -69,7 +69,7 @@
                     <div class="field">
                         <label for="email" id="emailLabel">Studentski email</label>
                         <div class="input-wrap">
-                            <i class="far fa-envelope"></i>
+                            <i class="ic ic-envelope" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-envelope"/></svg></i>
                             <input type="email" id="email" autocomplete="email" placeholder="mg20240050@student.fon.bg.ac.rs" required>
                         </div>
                         <p class="hint" id="emailHint">Registracija je moguća samo studentskim FON mejlom (<code>@student.fon.bg.ac.rs</code>).</p>
@@ -78,9 +78,9 @@
                     <div class="field">
                         <label for="password">Lozinka</label>
                         <div class="input-wrap">
-                            <i class="fas fa-lock"></i>
+                            <i class="ic ic-lock" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-lock"/></svg></i>
                             <input type="password" id="password" autocomplete="new-password" placeholder="Najmanje 6 karaktera" required>
-                            <button type="button" class="toggle-pass" aria-label="Prikaži lozinku"><i class="far fa-eye"></i></button>
+                            <button type="button" class="toggle-pass" aria-label="Prikaži lozinku"><i class="ic ic-eye" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-eye"/></svg></i></button>
                         </div>
                     </div>
 
@@ -89,7 +89,7 @@
                 </form>
 
                 <p class="switch">Već imaš nalog? <a href="/login">Prijavi se</a></p>
-                <a href="/" class="back-home"><i class="fas fa-arrow-left"></i> Nazad na početnu</a>
+                <a href="/" class="back-home"><i class="ic ic-arrow-left" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-left"/></svg></i> Nazad na početnu</a>
             </div>
         </main>
     </div>
@@ -132,7 +132,7 @@
 
         function show(text) {
             msg.className = "msg is-error";
-            msg.innerHTML = '<i class="fas fa-circle-exclamation"></i><span></span>';
+            msg.innerHTML = '<i class="ic ic-circle-exclamation" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-circle-exclamation"/></svg></i><span></span>';
             msg.querySelector("span").textContent = text;
             msg.hidden = false;
         }
@@ -145,7 +145,7 @@
         document.querySelector(".toggle-pass").addEventListener("click", (e) => {
             const show = passEl.type === "password";
             passEl.type = show ? "text" : "password";
-            e.currentTarget.innerHTML = `<i class="far ${show ? "fa-eye-slash" : "fa-eye"}"></i>`;
+            e.currentTarget.innerHTML = `<i class="ic" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-${show ? "eye-slash" : "eye"}"/></svg></i>`;
             e.currentTarget.setAttribute("aria-label", show ? "Sakrij lozinku" : "Prikaži lozinku");
         });
 

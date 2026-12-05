@@ -28,7 +28,7 @@
     function hero() {
         var head = document.querySelector('main .hero, main .page-head');
         if (!head) return;
-        var text = head.querySelectorAll('.crumbs, .eyebrow, h1, .hero-lead, .hero-ctas, .hero-note, .filters');
+        var text = head.querySelectorAll('.crumbs, h1, .hero-lead, .hero-ctas, .hero-note, .filters');
         var side = head.querySelectorAll('.hero-grid > :nth-child(2)');
         var facts = head.querySelectorAll('.facts .fact');
 

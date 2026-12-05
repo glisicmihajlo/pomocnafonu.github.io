@@ -16,7 +16,6 @@
     <title>Matematika 1 — besplatne lekcije — Pomoć na fonu</title>
 
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <link rel="icon" href="/images/favicon.ico?v=2" sizes="48x48">
     <link rel="icon" href="/images/favicon.svg?v=2" type="image/svg+xml">
@@ -27,6 +26,7 @@
     <link rel="stylesheet" href="/index_files/player.css">
 </head>
 <body>
+    <a class="skip-link" href="#sadrzaj">Preskoči na sadržaj</a>
     <!-- EKRAN ZA PROVERU PRISTUPA (sakriva sadržaj dok se ne potvrdi pristup) -->
     <div id="auth-gate" class="auth-gate" hidden>
         <div class="auth-gate-inner">
@@ -43,18 +43,18 @@
                 <span>Pomoć na <span class="brand-accent">fonu</span></span>
             </div>
             <button id="menu-toggle" class="menu-btn" aria-label="Otvori listu lekcija">
-                <i class="fas fa-bars"></i>
+                <i class="ic ic-bars" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-bars"/></svg></i>
             </button>
         </header>
 
         <!-- GLAVNI SADRŽAJ -->
-        <main class="content-area-player">
+        <main id="sadrzaj" tabindex="-1" class="content-area-player">
             <div class="player-wrapper">
                 <div class="top-row">
                     <a href="/mat1/" class="back-link-player" id="back-link">
-                        <i class="fas fa-arrow-left"></i> <span>Nazad na kurs</span>
+                        <i class="ic ic-arrow-left" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-left"/></svg></i> <span>Nazad na kurs</span>
                     </a>
-                    <span id="user-chip" class="user-chip" hidden><i class="fas fa-user"></i> <span id="user-email"></span></span>
+                    <span id="user-chip" class="user-chip" hidden><i class="ic ic-user" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-user"/></svg></i> <span id="user-email"></span></span>
                 </div>
 
                 <div class="video-frame" id="video-container">
@@ -69,16 +69,16 @@
                     </div>
 
                     <div id="video-empty" class="video-empty" hidden>
-                        <i class="fas fa-hourglass-half"></i>
+                        <i class="ic ic-hourglass-half" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-hourglass-half"/></svg></i>
                         <h2>Video uskoro stiže</h2>
                         <p>Ova lekcija se trenutno priprema. Biće dostupna uskoro.</p>
                     </div>
 
                     <div id="video-locked" class="video-locked" hidden>
-                        <i class="fas fa-lock"></i>
+                        <i class="ic ic-lock" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-lock"/></svg></i>
                         <h2>Ova lekcija je zaključana</h2>
                         <p>Ova lekcija je deo punog kursa. Kupi kurs i otključaj sve lekcije.</p>
-                        <a href="/mat1/#cena" class="button-glow" id="locked-link"><i class="fas fa-unlock"></i> Otključaj kurs</a>
+                        <a href="/mat1/#cena" class="button-glow" id="locked-link"><i class="ic ic-unlock" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-unlock"/></svg></i> Otključaj kurs</a>
                     </div>
                 </div>
 
@@ -90,13 +90,13 @@
 
                     <div class="actions">
                         <button id="btn-prev" class="nav-btn" title="Prethodna lekcija (←)" aria-label="Prethodna lekcija">
-                            <i class="fas fa-chevron-left"></i>
+                            <i class="ic ic-chevron-left" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-chevron-left"/></svg></i>
                         </button>
                         <button id="btn-complete" class="button-glow">
-                            <i class="fas fa-check"></i> <span>Završi lekciju</span>
+                            <i class="ic ic-check" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-check"/></svg></i> <span>Završi lekciju</span>
                         </button>
                         <button id="btn-next" class="nav-btn" title="Sledeća lekcija (→)" aria-label="Sledeća lekcija">
-                            <i class="fas fa-chevron-right"></i>
+                            <i class="ic ic-chevron-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-chevron-right"/></svg></i>
                         </button>
                     </div>
                 </div>
@@ -106,11 +106,11 @@
                         <b>Sviđa ti se kako predajemo?</b>
                         <span>Ovo su besplatne lekcije. U punom kursu su sve oblasti i rešeni rokovi.</span>
                     </div>
-                    <a href="/mat1/#cena" class="button-glow">Pogledaj ceo kurs <i class="fas fa-arrow-right"></i></a>
+                    <a href="/mat1/#cena" class="button-glow">Pogledaj ceo kurs <i class="ic ic-arrow-right" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-right"/></svg></i></a>
                 </div>
 
                 <p class="shortcut-hint">
-                    <i class="far fa-keyboard"></i> Prečice: <kbd>←</kbd> / <kbd>→</kbd> prethodna / sledeća lekcija,
+                    <i class="ic ic-keyboard" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-keyboard"/></svg></i> Prečice: <kbd>←</kbd> / <kbd>→</kbd> prethodna / sledeća lekcija,
                     <kbd>C</kbd> označi kao završeno
                 </p>
             </div>

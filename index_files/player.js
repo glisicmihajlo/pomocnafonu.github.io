@@ -134,14 +134,14 @@ export function startPlayer(cfg) {
         if (l.isLocked) btn.classList.add("locked");
         else if (!hasVideo(l)) btn.classList.add("soon");
 
-        const icon = document.createElement("i");
-        icon.className = "status-icon ic";
-        icon.setAttribute("aria-hidden", "true");
-        icon.innerHTML = `<svg><use href="${ICONS}circle"/></svg>`;
+        const statusIcon = document.createElement("i");
+        statusIcon.className = "status-icon ic";
+        statusIcon.setAttribute("aria-hidden", "true");
+        statusIcon.innerHTML = `<svg><use href="${ICONS}circle"/></svg>`;
         const name = document.createElement("span");
         name.className = "lesson-name";
         name.textContent = l.title;
-        btn.append(icon, name);
+        btn.append(statusIcon, name);
 
         if (l.isLocked) btn.insertAdjacentHTML("beforeend", icon("lock", "lock-icon"));
         else if (!hasVideo(l)) btn.insertAdjacentHTML("beforeend", '<span class="soon-tag">uskoro</span>');

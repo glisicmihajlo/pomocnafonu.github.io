@@ -131,6 +131,37 @@
     color: var(--text);
 }
 
+/* Uska kartica (telefon): opcije jedna ispod druge, „ili” kao razdelnik sa linijama,
+   da se ne raspadne u red „1. klk 2. klk ILI” pa „Ceo pismeni” ispod */
+.exam-card { container-type: inline-size; }
+
+@container (max-width: 400px) {
+    .exam-split {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .exam-split em {
+        align-self: stretch;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        background: none;
+    }
+
+    .exam-split em::before,
+    .exam-split em::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: var(--line-strong);
+    }
+}
+
 .exam-note {
     margin: 16px 0 0;
     font-size: 0.85rem;

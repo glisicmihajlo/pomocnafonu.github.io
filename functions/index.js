@@ -53,57 +53,71 @@ exports.getVideoAuth = onCall({ secrets: [VDOCIPHER_API_SECRET] }, async (reques
         throw new HttpsError("invalid-argument", "Neispravan video.");
     }
 
-    // 2. Provera da li je korisnik kupio kurs kome ovaj video pripada (admin vidi sve)
+    // 2. Provera da li je korisnik kupio kurs kome ovaj video pripada (admin vidi sve).
+    //    Čitanje iz baze i zahtev ka VdoCipher-u idu istovremeno, da se ne čeka jedno pa drugo;
+    //    ključ se vraća tek kad provera prođe, a ako ne prođe, ključ se baca.
+    let accessCheck = Promise.resolve();
     if (!isAdmin(request.auth)) {
         const courses = COURSE_IDS.filter(id => VIDEO_MAP[id].includes(videoId));
         if (!courses.length) throw new HttpsError("not-found", "Video ne postoji.");
 
-        const snap = await db.collection("users").doc(request.auth.uid).get();
-        const kursevi = (snap.exists && Array.isArray(snap.get("kursevi"))) ? snap.get("kursevi") : [];
-        if (!courses.some(id => kursevi.includes(id))) {
-            throw new HttpsError("permission-denied", "Nemaš pristup ovom kursu.");
-        }
+        accessCheck = db.collection("users").doc(request.auth.uid).get().then(snap => {
+            const kursevi = (snap.exists && Array.isArray(snap.get("kursevi"))) ? snap.get("kursevi") : [];
+            if (!courses.some(id => kursevi.includes(id))) {
+                throw new HttpsError("permission-denied", "Nemaš pristup ovom kursu.");
+            }
+        });
     }
 
     const userEmail = request.auth.token.email;
 
-    try {
-        const response = await axios.post(
-            `https://dev.vdocipher.com/api/videos/${videoId}/otp`,
-            {
-                "ttl": 3600,
-                // Koristimo annotate jer on bolje radi na mobilnim uređajima
-                "annotate": JSON.stringify([
-                    {
-                        "type": "rtext",
-                        "text": userEmail,
-                        "alpha": 0.35,
-                        "color": "0x000000",
-                        "size": 15,
-                        "interval": 5000,
-                        "skip_on_hls": false
-                    }
-                ]),
-                "request": {
-                    "useStaticFilters": true
+    const otpRequest = axios.post(
+        `https://dev.vdocipher.com/api/videos/${videoId}/otp`,
+        {
+            "ttl": 3600,
+            // Koristimo annotate jer on bolje radi na mobilnim uređajima
+            "annotate": JSON.stringify([
+                {
+                    "type": "rtext",
+                    "text": userEmail,
+                    "alpha": 0.35,
+                    "color": "0x000000",
+                    "size": 15,
+                    "interval": 5000,
+                    "skip_on_hls": false
                 }
-            },
-            {
-                headers: {
-                    "Authorization": `Apisecret ${VDOCIPHER_API_SECRET.value()}`,
-                    "Content-Type": "application/json"
-                }
+            ]),
+            "request": {
+                "useStaticFilters": true
             }
-        );
+        },
+        {
+            headers: {
+                "Authorization": `Apisecret ${VDOCIPHER_API_SECRET.value()}`,
+                "Content-Type": "application/json"
+            }
+        }
+    );
 
-        return {
-            otp: response.data.otp,
-            playbackInfo: response.data.playbackInfo
-        };
-    } catch (error) {
+    // Provera pristupa uvek odlučuje prva: bez kupljenog kursa nema ključa,
+    // čak i ako je VdoCipher već odgovorio.
+    const [accessResult, otpResult] = await Promise.allSettled([accessCheck, otpRequest]);
+    if (accessResult.status === "rejected") {
+        const err = accessResult.reason;
+        if (err instanceof HttpsError) throw err;
+        console.error("Firestore Error:", err);
+        throw new HttpsError("internal", "Greška pri proveri pristupa.");
+    }
+    if (otpResult.status === "rejected") {
+        const error = otpResult.reason;
         console.error("VdoCipher Error:", error.response ? error.response.data : error.message);
         throw new HttpsError("internal", "Greška pri generisanju ključa.");
     }
+
+    return {
+        otp: otpResult.value.data.otp,
+        playbackInfo: otpResult.value.data.playbackInfo
+    };
 });
 
 /* ------------------------------------------------------------------ */

@@ -216,6 +216,30 @@ export function startPlayer(cfg) {
             : `${icon("check")} <span>Završi lekciju</span>`;
     }
 
+    /* ---------- ključevi za video (unapred za sledeću lekciju) ---------- */
+
+    // Dok se gleda jedna lekcija, ključ za sledeću se traži u pozadini, pa „sledeća”
+    // i automatsko puštanje kreću bez čekanja. Ključ (OTP) važi 1h; čuva se do 45 min i koristi jednom.
+    const PREFETCH_MAX_AGE = 45 * 60 * 1000;
+    const prefetched = new Map();
+
+    function videoAuth(vdoId) {
+        const cached = prefetched.get(vdoId);
+        prefetched.delete(vdoId);
+        if (cached && Date.now() - cached.at < PREFETCH_MAX_AGE) {
+            return cached.promise.catch(() => firebase.getVideoAuth({ videoId: vdoId }));
+        }
+        return firebase.getVideoAuth({ videoId: vdoId });
+    }
+
+    function prefetchAfter(idx) {
+        const next = flat.slice(idx + 1).find(x => !x.isLocked && x.vdoId && !x.youtube && !x.url);
+        if (!next || prefetched.has(next.vdoId)) return;
+        const promise = firebase.getVideoAuth({ videoId: next.vdoId });
+        promise.catch(() => {}); // greška se rešava tek kad se lekcija otvori
+        prefetched.set(next.vdoId, { promise, at: Date.now() });
+    }
+
     /* ---------- izbor lekcije ---------- */
 
     async function select(idx) {
@@ -248,11 +272,12 @@ export function startPlayer(cfg) {
 
         loader.hidden = false;
         try {
-            const result = await firebase.getVideoAuth({ videoId: l.vdoId });
+            const result = await videoAuth(l.vdoId);
             if (token !== loadToken) return;
             const { otp, playbackInfo } = result.data;
             // primaryColor boji VdoCipher-ove kontrole u boju sajta (--primary u player.css)
             player.src = `https://player.vdocipher.com/v2/?otp=${otp}&playbackInfo=${playbackInfo}&primaryColor=ffb020`;
+            prefetchAfter(idx);
         } catch (err) {
             console.error("Greška kod backenda:", err);
             if (token === loadToken) toast("Došlo je do greške pri učitavanju videa. Pokušaj ponovo.", "error");

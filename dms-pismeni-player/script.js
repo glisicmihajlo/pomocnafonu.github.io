@@ -51,17 +51,17 @@ const courseData = [
             },
             { 
                 id: "a7", 
-                title: "Zadatak 1", 
+                title: "Rokovi - Zadatak 1", 
                 vdoId: "0b323fe802cc41b6b8c8347104520049"
             },
             { 
                 id: "a8", 
-                title: "Zadatak 2", 
+                title: "Rokovi - Zadatak 2", 
                 vdoId: "5439956cdac5444881ba9b2e8702d95b"
             },
             { 
                 id: "a9", 
-                title: "Zadatak 3", 
+                title: "Rokovi - Zadatak 3", 
                 vdoId: "ded991749f024544bc12f7ad5660005f"
             },
         ]

@@ -177,7 +177,62 @@ const courseData = [
         ]
     },
     {
-        moduleTitle: "07. GUI",
+        moduleTitle: "07. Rok bez GUI - Vrtić",
+        lessons: [
+            { 
+                id: "g1",
+                title: "Enum Pol i klasa Dete",
+                vdoId: "bad920c031bf4497913206858b517b3a"
+            },
+            { 
+                id: "g2",
+                title: "Klasa GrupaVrtic",
+                vdoId: "a4b9ec01eef14a348220b8a416e5bd58"
+            },
+            { 
+                id: "g3",
+                title: "Klasa Vrtic",
+                vdoId: "6c78b0c9ac2745a6a049b4671833ffc4"
+            },
+            { 
+                id: "g4",
+                title: "Metoda napraviIzvestaj",
+                vdoId: "88f120445819452499ca83cb7edc928b"
+            },
+            { 
+                id: "g5",
+                title: "Metoda dodajDete",
+                vdoId: "7ab7b2bc97f44a9dafae3d020f35a6f1"
+            },
+        ]
+    },
+    {
+        moduleTitle: "09. Rok bez GUI - Usisivači",
+        lessons: [
+            { 
+                id: "i1",
+                title: "Enum TipFiltera i klasa Usisivac",
+                vdoId: "d29156e051164acc956da9a211de5a50"
+            },
+            { 
+                id: "i2",
+                title: "Interfejs RentiranjeUsisivaca i klasa RentaUsisivaca",
+                vdoId: "e6a478d61d4046e0af94f48e54d939b1"
+            },
+            { 
+                id: "i3",
+                title: "Metoda izdaj",
+                vdoId: "34a7f577e307423e9367218cf7456b37"
+            },
+            { 
+                id: "i4",
+                title: "Metoda vrati",
+                vdoId: "27708ebd799c4c9e8ae90e57325c6444"
+            },
+        ]
+    },
+    {
+        moduleTitle: "10. GUI",
         lessons: [
             { 
                 id: "o1",
@@ -192,7 +247,7 @@ const courseData = [
         ]
     },
     {
-        moduleTitle: "08. Ispravka koda",
+        moduleTitle: "11. Ispravka koda",
         lessons: [
             { 
                 id: "u1",

@@ -207,6 +207,36 @@ const courseData = [
         ]
     },
     {
+        moduleTitle: "08. Rok bez GUI - Skijanje",
+        lessons: [
+            { 
+                id: "h1",
+                title: "Enum TipSkijanja i klasa SkiOprema",
+                vdoId: "4837b86c8a5f424ab70090da263a6dc5"
+            },
+            { 
+                id: "h2",
+                title: "Klase Skije i Snoubord",
+                vdoId: "20afcb9e85a44a79be76fdbb6c993d2c"
+            },
+            { 
+                id: "h3",
+                title: "Klasa SkiRadnja",
+                vdoId: "894cb41adff844988812ccde544bd2da"
+            },
+            { 
+                id: "h4",
+                title: "Metoda izdajOpremu",
+                vdoId: "d88bbbace08348cf905c6379995ba5c1"
+            },
+            { 
+                id: "h5",
+                title: "Metoda vratiOpremu",
+                vdoId: "791d28c9ce004a8aa1e22adba4fdcdaf"
+            },
+        ]
+    },
+    {
         moduleTitle: "09. Rok bez GUI - Usisivači",
         lessons: [
             { 

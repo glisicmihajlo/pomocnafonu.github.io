@@ -262,7 +262,32 @@ const courseData = [
         ]
     },
     {
-        moduleTitle: "10. GUI",
+        moduleTitle: "10. Rok bez GUI - Račun za telefon",
+        lessons: [
+            { 
+                id: "m1",
+                title: "RacunException i klasa RacunZaTelefon",
+                vdoId: "2bece25b7cc84c6b81301353fe037da5"
+            },
+            { 
+                id: "m2",
+                title: "Interfejs ObradaRacuna i klasa KorisnickiServis",
+                vdoId: "41e26e33865646c5a773d3e0cbc33a54"
+            },
+            { 
+                id: "m3",
+                title: "Metoda izlistaj",
+                vdoId: "7ed2ea6995144faeb0c13a6ac0b51d3b"
+            },
+            { 
+                id: "m4",
+                title: "Metoda nadjiDuplikate",
+                vdoId: "acd39798370541eea67bb4338ea01766"
+            },
+        ]
+    },
+    {
+        moduleTitle: "11. GUI",
         lessons: [
             { 
                 id: "o1",
@@ -277,7 +302,7 @@ const courseData = [
         ]
     },
     {
-        moduleTitle: "11. Ispravka koda",
+        moduleTitle: "12. Ispravka koda",
         lessons: [
             { 
                 id: "u1",

@@ -262,7 +262,92 @@ const courseData = [
         ]
     },
     {
-        moduleTitle: "10. Rok bez GUI - Račun za telefon",
+        moduleTitle: "10. Rok bez GUI - Fudbaleri",
+        lessons: [
+            { 
+                id: "j1",
+                title: "Klasa FudbalskaEkipa",
+                vdoId: "ed6a5864062c4a069392e5da195c17ff"
+            },
+            { 
+                id: "j2",
+                title: "Klasa FudbalksaUtakmica",
+                vdoId: "efe330db4e914cddaaf6ab7d4e572776"
+            },
+            { 
+                id: "j3",
+                title: "Interfejs Turnir i klasa FudbalskiTurnir",
+                vdoId: "ebc0a4103f1e4ba59d273974d50f28d9"
+            },
+            { 
+                id: "j4",
+                title: "Metoda zavrsiUtakmicu",
+                vdoId: "89c24ca4ec6145d7bb56b8c7de7814b1"
+            },
+            { 
+                id: "j5",
+                title: "Metoda zakaziUtakmicu",
+                vdoId: "c5550e9a838843f3b408de8e4a548e94"
+            },
+        ]
+    },
+    {
+        moduleTitle: "11. Rok bez GUI - Računari",
+        lessons: [
+            { 
+                id: "k1",
+                title: "Enum TipRacunara i klasa Racunar",
+                vdoId: "7f25c16b079d47a3a0962851659c9d95"
+            },
+            { 
+                id: "k2",
+                title: "Klasa RacunarskaSala",
+                vdoId: "6bc1234a8ed44675aaa106f11e82c52c"
+            },
+            { 
+                id: "k3",
+                title: "Klasa RacunarskiCentar",
+                vdoId: "7ae8a21e25d5401fb5dcd99363ef39fe"
+            },
+            { 
+                id: "k4",
+                title: "Metoda napraviIzvestaj",
+                vdoId: "4675ea3aa5ba45bda57ad304b6b5b7ad"
+            },
+            { 
+                id: "k5",
+                title: "Metoda zameniNeispravneRacunare",
+                vdoId: "22d593e578324a7c8bd52a07656d9a60"
+            },
+        ]
+    },
+    {
+        moduleTitle: "12. Rok bez GUI - Plivači",
+        lessons: [
+            { 
+                id: "l1",
+                title: "Enum StilPlivanja i klasa OstvarenoVreme",
+                vdoId: "0c73839db90f44418198957eecc484cc"
+            },
+            { 
+                id: "l2",
+                title: "Klasa Plivac",
+                vdoId: "0ba89ab5e732452f8372e559342794d4"
+            },
+            { 
+                id: "l3",
+                title: "Klasa PlivackoTakmicenje",
+                vdoId: "12ad147996f94196b58103e60b0238e2"
+            },
+            { 
+                id: "l4",
+                title: "Metoda odrediNajboljeVreme",
+                vdoId: "d6e57cc32b3c47de9c501fca6bb4ece2"
+            },
+        ]
+    },
+    {
+        moduleTitle: "13. Rok bez GUI - Račun za telefon",
         lessons: [
             { 
                 id: "m1",
@@ -287,7 +372,37 @@ const courseData = [
         ]
     },
     {
-        moduleTitle: "11. GUI",
+        moduleTitle: "14. Rok bez GUI - Akva park",
+        lessons: [
+            { 
+                id: "n1",
+                title: "AtrakcijaException i klasa Atrakcija",
+                vdoId: "8fcef527df8b4e5d9c208edc21bd11ac"
+            },
+            { 
+                id: "n2",
+                title: "Klase Bazen i Tobogan",
+                vdoId: "94849304d288403bada0d6113ac6c875"
+            },
+            { 
+                id: "n3",
+                title: "AkvaParkInterfejs i klasa AkvaPark",
+                vdoId: "9b882e76f1044655a09bc853b095587a"
+            },
+            { 
+                id: "n4",
+                title: "Metoda napraviIzvestaj",
+                vdoId: "5f35a5850c444881971564576327be0f"
+            },
+            { 
+                id: "n5",
+                title: "Metoda ucitajAtrakciju",
+                vdoId: "b9f9d40607cf4bcaa2fcf9b179b3c798"
+            },
+        ]
+    },
+    {
+        moduleTitle: "15. GUI",
         lessons: [
             { 
                 id: "o1",
@@ -302,7 +417,7 @@ const courseData = [
         ]
     },
     {
-        moduleTitle: "12. Ispravka koda",
+        moduleTitle: "16. Ispravka koda",
         lessons: [
             { 
                 id: "u1",

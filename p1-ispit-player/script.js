@@ -414,6 +414,16 @@ const courseData = [
                 title: "Pokretanje GUI klase",
                 vdoId: "0206f719b6864974ab626572ad104eec"
             },
+            { 
+                id: "o3",
+                title: "Dugme unesi",
+                vdoId: "5656a1fe5f054d9dbd38e12df40ae79d"
+            },
+            { 
+                id: "o4",
+                title: "Dugme pronadji",
+                vdoId: "13c1e71b894947fcb1d983d5cf19b6af"
+            },
         ]
     },
     {

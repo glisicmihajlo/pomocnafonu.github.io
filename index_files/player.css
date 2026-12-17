@@ -227,7 +227,8 @@ button { font-family: inherit; }
 
 .lesson-btn.completed .status-icon { color: var(--success); }
 
-.lesson-btn.soon { opacity: 0.6; }
+/* Prigušeno bojom, ne providnošću, da tekst zadrži kontrast ≥ 4.5:1 */
+.lesson-btn.soon { color: var(--text-3); }
 
 .lesson-name { flex: 1; }
 
@@ -636,7 +637,7 @@ button { font-family: inherit; }
 
 /* Zaključana lekcija (besplatni prijemni) */
 
-.lesson-btn.locked { opacity: 0.6; }
+.lesson-btn.locked { color: var(--text-3); }
 .lock-icon { font-size: 0.8rem; opacity: 0.7; }
 
 .video-locked {

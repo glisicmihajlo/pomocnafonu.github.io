@@ -251,6 +251,7 @@ export function startPlayer(cfg) {
         titleEl.textContent = l.title;
         titleEl.title = l.title;
         moduleTag.textContent = isFlat ? cfg.title : l.moduleTitle;
+        moduleTag.title = moduleTag.textContent;
 
         if (!isFlat) $(`module-${l.mIndex}`).classList.add("open");
         refresh();

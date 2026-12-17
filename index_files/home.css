@@ -1064,6 +1064,12 @@ button { font: inherit; color: inherit; }
     max-width: 680px;
 }
 
+/* Linkovi u tekstu (odgovori, poruke): ćilibar, podvučeni na hover */
+.faq-list details p a,
+.empty-state p a { color: var(--amber); font-weight: 600; }
+.faq-list details p a:hover,
+.empty-state p a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
 /* ---------------- Završni CTA ---------------- */
 
 .final {

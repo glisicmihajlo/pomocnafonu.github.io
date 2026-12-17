@@ -2,12 +2,29 @@
 <html lang="sr-Latn" translate="no">
 
 <head>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-C5JCE202MQ"></script>
+    <!-- Analitika (Google Analytics): učitava se na prvu interakciju ili 5 s posle učitavanja,
+         da ne usporava prikaz stranice na telefonu -->
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
         gtag('config', 'G-C5JCE202MQ');
+
+        (function () {
+            var loaded = false;
+            function loadAnalytics() {
+                if (loaded) return;
+                loaded = true;
+                var ga = document.createElement('script');
+                ga.async = true;
+                ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-C5JCE202MQ';
+                document.head.appendChild(ga);
+            }
+            ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach(function (ev) {
+                window.addEventListener(ev, loadAnalytics, { once: true, passive: true });
+            });
+            window.addEventListener('load', function () { setTimeout(loadAnalytics, 5000); });
+        })();
     </script>
 
     <meta charset="UTF-8">
@@ -34,7 +51,11 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Fontovi se učitavaju bez blokiranja prikaza -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+    </noscript>
     <link rel="stylesheet" href="/index_files/tokens.css">
     <link rel="stylesheet" href="/index_files/home.css">
     <link rel="stylesheet" href="/index_files/course.css">
@@ -322,7 +343,7 @@
             <button type="button" class="pay-close" id="pay-close" aria-label="Zatvori"><i class="ic ic-xmark" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-xmark"/></svg></i></button>
             <h2 id="pay-title">Podaci za uplatu</h2>
             <p class="pay-sub" id="pay-sub">AROS</p>
-            <img src="/images/uplatnica-2400.png" alt="Uplatnica" class="pay-img" id="pay-img">
+            <img src="/images/uplatnica-2400.png" alt="Uplatnica" class="pay-img" loading="lazy" id="pay-img">
             <p>Nakon uplate pošalji screenshot online uplate ili sliku uplatnice, uz mejl svog naloga, na WhatsApp:</p>
             <a href="https://wa.me/381659752402" target="_blank" rel="noopener" class="btn btn-wa" id="pay-wa">
                 <i class="ic ic-whatsapp" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-whatsapp"/></svg></i> +381 65 975 24 02

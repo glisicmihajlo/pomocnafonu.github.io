@@ -95,7 +95,7 @@
     bar.innerHTML =
         '<p>🖤 <b>' + NAME + ', produženo do ponedeljka:</b> do −30% na sve kurseve za FON' +
         '<span class="promo-time">Još <span id="promo-left"></span></span></p>' +
-        '<a href="' + (onCourse ? '#cena' : '/kursevi') + '">' + (onCourse ? 'Vidi cene' : 'Vidi kurseve') + '</a>' +
+        '<a href="' + (onCourse ? '#cena' : '/kursevi/') + '">' + (onCourse ? 'Vidi cene' : 'Vidi kurseve') + '</a>' +
         '<button type="button" aria-label="Zatvori obaveštenje o akciji">×</button>';
     document.body.appendChild(bar);
     document.body.classList.add('has-promo');

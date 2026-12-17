@@ -88,7 +88,7 @@
                     <div class="msg" id="msg" role="alert" hidden></div>
                 </form>
 
-                <p class="switch">Već imaš nalog? <a href="/login">Prijavi se</a></p>
+                <p class="switch">Već imaš nalog? <a href="/login/">Prijavi se</a></p>
                 <a href="/" class="back-home"><i class="ic ic-arrow-left" aria-hidden="true"><svg><use href="/index_files/icons.svg#i-arrow-left"/></svg></i> Nazad na početnu</a>
             </div>
         </main>
@@ -181,7 +181,7 @@
                     kursevi: []
                 });
 
-                window.location.href = zaPrijemni ? "/prijemni#cena" : "/kursevi/";
+                window.location.href = zaPrijemni ? "/prijemni/#cena" : "/kursevi/";
             } catch (err) {
                 busy(false);
                 if (err.code === "auth/email-already-in-use") show("Ovaj email je već registrovan. Prijavi se umesto toga.");

@@ -86,7 +86,7 @@ async function start() {
         if (auth.currentUser) {
             e.preventDefault();
             await signOut(auth);
-            window.location.href = "/login";
+            window.location.href = "/login/";
         }
     });
 
@@ -96,11 +96,11 @@ async function start() {
             auth, db, user,
             onRemoved: () => {
                 alert("Pristup ovom uređaju je uklonjen. Prijavi se ponovo.");
-                window.location.href = "/login";
+                window.location.href = "/login/";
             },
             onLimit: () => {
                 alert(`Dostignut je maksimalan broj uređaja za ovaj nalog (${MAX_DEVICES}). Javite se putem mejla pomocnafonu@gmail.com za sva dodatna pitanja.`);
-                window.location.href = "/login";
+                window.location.href = "/login/";
             }
         });
     }
@@ -117,7 +117,7 @@ async function start() {
         } else {
             // Stranice sa <body data-require-auth> su samo za prijavljene korisnike
             if (requireAuth) {
-                window.location.href = "/login";
+                window.location.href = "/login/";
                 return;
             }
             showLoggedIn(false);

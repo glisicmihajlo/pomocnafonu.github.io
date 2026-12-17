@@ -35,6 +35,6 @@ startPlayer({
     mode: "paid",
     courseId: "prijemni",
     title: "Priprema za prijemni — FON",
-    coursePage: "/prijemni",
+    coursePage: "/prijemni/",
     lessons
 });

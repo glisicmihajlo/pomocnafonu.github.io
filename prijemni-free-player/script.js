@@ -34,6 +34,6 @@ startPlayer({
     mode: "free",
     courseId: "prijemni-free",
     title: "Prijemni — besplatna lekcija",
-    coursePage: "/prijemni",
+    coursePage: "/prijemni/",
     lessons: courseData
 });

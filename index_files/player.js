@@ -335,15 +335,15 @@ export function startPlayer(cfg) {
             user,
             onRemoved: () => {
                 player.src = "";
-                deny("Pristup ovom uređaju je uklonjen. Prijavi se ponovo.", "/login");
+                deny("Pristup ovom uređaju je uklonjen. Prijavi se ponovo.", "/login/");
             },
-            onLimit: () => deny(`Dostignut je maksimalan broj uređaja (${MAX_DEVICES}).`, "/login")
+            onLimit: () => deny(`Dostignut je maksimalan broj uređaja (${MAX_DEVICES}).`, "/login/")
         });
     }
 
     onAuthStateChanged(firebase.auth, async user => {
         if (!user) {
-            window.location.href = "/login";
+            window.location.href = "/login/";
             return;
         }
         try {
@@ -369,7 +369,7 @@ export function startPlayer(cfg) {
             startAt();
         } catch (err) {
             console.error(err);
-            deny("Greška pri proveri pristupa. Pokušaj ponovo.", "/login");
+            deny("Greška pri proveri pristupa. Pokušaj ponovo.", "/login/");
         }
     });
 }

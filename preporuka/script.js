@@ -38,7 +38,7 @@
         if (!user || !R) return;
 
         var code = R.code(user.uid);
-        var link = location.origin + '/prijemni?ref=' + code;
+        var link = location.origin + '/prijemni/?ref=' + code;
         var message =
             'Spremaš prijemni za FON? Ovaj kurs ti preporučujem: 427 rešenih zadataka i više od 64 sata videa, ' +
             'od nule do najtežih zadataka. Preko mog linka dobijaš ' + R.fmt(R.DISCOUNT) + ' RSD popusta: ' + link +

@@ -57,6 +57,24 @@
         ],
         "createdAt": "2026-12-17T11:03:56.686Z",
         "reason": "user confirmed: keep icon tiles on the empty and error states after seeing screenshots"
+      },
+      {
+        "rule": "numbered-section-labels",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-17T11:06:18.649Z",
+        "reason": "user confirmed: 01/02/03 are real sequential steps (signup, pay, learn)"
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-17T11:06:18.768Z",
+        "reason": "user confirmed: flagged items are topic pills in the prijemni block and parts of the player mockup, not nested cards"
       }
     ]
   }

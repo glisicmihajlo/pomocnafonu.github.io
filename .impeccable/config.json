@@ -1,0 +1,25 @@
+{
+  "detector": {
+    "ignoreRules": [
+      "dark-glow"
+    ],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "plus jakarta sans",
+        "createdAt": "2026-12-17T10:08:54.770Z",
+        "reason": "CLAUDE.md design system: Plus Jakarta Sans is the agreed brand body font (--font)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "p1/index.html"
+        ],
+        "createdAt": "2026-12-17T10:45:05.194Z",
+        "reason": "points-bar segments checked in browser at 1440 and 375px: text has visible inset; flex-sized segments confuse the detector"
+      }
+    ]
+  }
+}

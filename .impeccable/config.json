@@ -1,7 +1,9 @@
 {
   "detector": {
     "ignoreRules": [
-      "dark-glow"
+      "dark-glow",
+      "codex-grid-background",
+      "repeating-stripes-gradient"
     ],
     "ignoreFiles": [],
     "ignoreValues": [

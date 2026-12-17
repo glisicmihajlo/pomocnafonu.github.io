@@ -21,6 +21,42 @@
         ],
         "createdAt": "2026-12-17T10:45:05.194Z",
         "reason": "points-bar segments checked in browser at 1440 and 375px: text has visible inset; flex-sized segments confuse the detector"
+      },
+      {
+        "rule": "icon-tile-stack",
+        "value": "*",
+        "files": [
+          "aros/index.html",
+          "dms/index.html",
+          "mat1/index.html",
+          "mat2/index.html",
+          "oikt/index.html",
+          "p1/index.html",
+          "pp/index.html",
+          "prijemni/index.html"
+        ],
+        "createdAt": "2026-12-17T11:01:52.026Z",
+        "reason": "user confirmed: the flagged tile is the 44px close (X) button of the payment modal, not a decorative icon"
+      },
+      {
+        "rule": "ai-color-palette",
+        "value": "*",
+        "files": [
+          "materijali/index.html",
+          "materijali2/index.html",
+          "materijali2mio/index.html"
+        ],
+        "createdAt": "2026-12-17T11:01:57.795Z",
+        "reason": "user confirmed: subject color (--c) on materials pages is content, per CLAUDE.md"
+      },
+      {
+        "rule": "icon-tile-stack",
+        "value": "*",
+        "files": [
+          "kupljeni-kursevi/index.html"
+        ],
+        "createdAt": "2026-12-17T11:03:56.686Z",
+        "reason": "user confirmed: keep icon tiles on the empty and error states after seeing screenshots"
       }
     ]
   }

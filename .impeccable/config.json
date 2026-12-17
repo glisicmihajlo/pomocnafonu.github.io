@@ -75,6 +75,16 @@
         ],
         "createdAt": "2026-12-17T11:06:18.768Z",
         "reason": "user confirmed: flagged items are topic pills in the prijemni block and parts of the player mockup, not nested cards"
+      },
+      {
+        "rule": "em-dash-overuse",
+        "value": "*",
+        "files": [
+          "materijali2/index.html",
+          "materijali2mio/index.html"
+        ],
+        "createdAt": "2026-12-17T11:09:01.750Z",
+        "reason": "user confirmed: remaining dashes are labels (2. godina — ISIT/MIO in menu, filters, h1)"
       }
     ]
   }

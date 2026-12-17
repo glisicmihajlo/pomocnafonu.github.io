@@ -427,7 +427,32 @@ const courseData = [
         ]
     },
     {
-        moduleTitle: "16. Ispravka koda",
+        moduleTitle: "16. Rok sa GUI - Kosačice",
+        lessons: [
+            { 
+                id: "p1",
+                title: "Enum i klase",
+                vdoId: "eb2a074a4cae498d88e715258b3348a9"
+            },
+            { 
+                id: "p2",
+                title: "KosaciceGUI",
+                vdoId: "e53901043f594ef8b8b1176c75da14c9"
+            },
+            { 
+                id: "p3",
+                title: "Dugme pronadji",
+                vdoId: "ed3eb6594b7748cb8338e43c923a1c46"
+            },
+            { 
+                id: "p4",
+                title: "Dugme unesi",
+                vdoId: "4a845677176249048568104982bb231c"
+            },
+        ]
+    },
+    {
+        moduleTitle: "17. Ispravka koda",
         lessons: [
             { 
                 id: "u1",
